@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.tar
+*.zip
+*.bak
+outputs/data/pie_val/contact_sheets/

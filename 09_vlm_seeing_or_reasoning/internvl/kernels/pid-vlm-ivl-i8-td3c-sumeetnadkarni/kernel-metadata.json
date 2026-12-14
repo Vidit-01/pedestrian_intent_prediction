@@ -1,0 +1,18 @@
+{
+ "id": "sumeetnadkarni/pid-vlm-ivl-i8-td3c",
+ "title": "pid-vlm-ivl-i8-td3c",
+ "code_file": "pid-vlm-ivl-i8-td3c.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": true,
+ "enable_gpu": true,
+ "enable_internet": true,
+ "dataset_sources": [],
+ "kernel_sources": [
+  "sumeetnadkarni/pid-vlm-pilot-data-test",
+  "sumeetnadkarni/pid-vlm-sor-crops-test"
+ ],
+ "competition_sources": [],
+ "model_sources": [],
+ "machine_shape": "NvidiaTeslaT4"
+}

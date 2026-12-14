@@ -1,0 +1,15 @@
+{
+ "id": "sumeetnadkarni/pid-vlm-pilot-data-test",
+ "title": "pid-vlm-pilot-data-test",
+ "code_file": "script.py",
+ "language": "python",
+ "kernel_type": "script",
+ "is_private": true,
+ "enable_gpu": false,
+ "enable_internet": true,
+ "dataset_sources": [
+  "trnhuminhtr/pedestrian-intention-estimation-pie"
+ ],
+ "competition_sources": [],
+ "kernel_sources": []
+}

@@ -1,0 +1,225 @@
+{
+ "study": "SCR (soft-cue route), prereg_scr.md",
+ "models": {
+  "qwen3b": "Qwen2.5-VL-3B rev 6628554",
+  "qwen7b": "Qwen2.5-VL-7B rev cc594898"
+ },
+ "bootstrap": {
+  "B": 2000,
+  "seed": 0,
+  "unit": "clip",
+  "draws": "probe/stage5_eval.boot_draws over np.unique(clip) of rows sorted by (clip, track_id)"
+ },
+ "reader": {
+  "model": "StandardScaler + L2 LogisticRegression (seeing_or_reasoning/src/stageB.fit_lr_grouped)",
+  "C_grid": [
+   0.001,
+   0.0031622776601683794,
+   0.01,
+   0.03162277660168379,
+   0.1,
+   0.31622776601683794,
+   1.0,
+   3.1622776601683795,
+   10.0,
+   31.622776601683793,
+   100.0
+  ],
+  "cv": "GroupKFold(5) by clip, rows sorted by (clip, track_id), scoring roc_auc, first max",
+  "inputs_order": [
+   "walking",
+   "signal",
+   "crosswalk",
+   "looking",
+   "intersection"
+  ],
+  "probe_to_logit": "log(p/(1-p)), p clipped to [1e-6, 1-1e-6]",
+  "native": "s = logP(Yes)-logP(No), averaged over YN/NY, frozen view"
+ },
+ "views": {
+  "qwen3b": {
+   "walking": "person",
+   "looking": "person",
+   "crosswalk": "full",
+   "signal": "scene",
+   "intersection": "full"
+  },
+  "qwen7b": {
+   "walking": "person",
+   "looking": "person",
+   "crosswalk": "full",
+   "signal": "full",
+   "intersection": "full"
+  }
+ },
+ "anchored_probe": {
+  "cues": [
+   "walking",
+   "signal",
+   "crosswalk"
+  ],
+  "form": "logit p = a*s_native + b + beta . PC (PC = frozen probe scaler+PCA, 256 comps)",
+  "objective": "sum_i logloss_i + (lambda/2)*||beta||^2 ; a, b unpenalised ; scipy L-BFGS-B",
+  "lambda_grid": [
+   0.01,
+   0.03593813663804628,
+   0.1291549665014884,
+   0.464158883361278,
+   1.6681005372000592,
+   5.994842503189409,
+   21.544346900318846,
+   77.42636826811278,
+   278.2559402207126,
+   1000.0
+  ],
+  "selection": "max PIE val AUC (fit on all PIE train, frozen PCs); ties -> larger lambda",
+  "cross_fit": "GroupKFold(5) by clip on sorted PIE train; scaler+PCA(256) refitted on each fold's training part (as A3); selected lambda"
+ },
+ "phase": {
+  "position": "(f1 - track_start) / (track_end - track_start + 1), PIE test S1 windows",
+  "edges": [
+   0.40375,
+   0.6434195725534309,
+   0.758332456048005,
+   0.8475370762711865
+  ],
+  "bins": [
+   {
+    "bin": 0,
+    "n": 139,
+    "crossers": 100,
+    "non_crossers": 39,
+    "qualifies": true
+   },
+   {
+    "bin": 1,
+    "n": 139,
+    "crossers": 44,
+    "non_crossers": 95,
+    "qualifies": true
+   },
+   {
+    "bin": 2,
+    "n": 138,
+    "crossers": 32,
+    "non_crossers": 106,
+    "qualifies": true
+   },
+   {
+    "bin": 3,
+    "n": 139,
+    "crossers": 16,
+    "non_crossers": 123,
+    "qualifies": true
+   },
+   {
+    "bin": 4,
+    "n": 139,
+    "crossers": 5,
+    "non_crossers": 134,
+    "qualifies": true
+   }
+  ],
+  "qualifying_bins": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "stratified_auc": "sum over qualifying bins of concordant crosser x non-crosser pairs (ties 0.5) / sum of pairs, i.e. within-bin AUCs weighted by n_pos*n_neg; bins fixed per track in every bootstrap draw"
+ },
+ "terciles": {
+  "pie": "frozen `tercile` column of analysis_predictions_test.csv (main-study frozen edges)",
+  "jaad_edges_from_jaad_val_box_h": [
+   121.99999999999999,
+   179.0
+  ]
+ },
+ "tests": {
+  "F1": {
+   "members": [
+    "H1",
+    "H2",
+    "H3"
+   ],
+   "correction": "Holm",
+   "alpha": 0.05,
+   "one_sided_p": "(1 + #{delta* <= 0}) / (B + 1)",
+   "also_reported": "SCR-probe-3B - G (phase-stratified), two-sided, not in the Holm set; Holm with m = 4 as a sensitivity line"
+  },
+  "F2": {
+   "members": [
+    "H4"
+   ],
+   "rule": "lower 2.5th percentile of the JAAD clip-bootstrap difference > -0.03"
+  }
+ },
+ "reference_columns": {
+  "pie_3B": {
+   "R0_C2": "C2",
+   "R0_C1": "C1",
+   "R4a": "R4_sp1",
+   "R4a_speed_off": "R4_sp0",
+   "R3a": "R3",
+   "R1": "R1_cues",
+   "G": "G"
+  },
+  "pie_7B": {
+   "R0_C2": "C2",
+   "R0_C1": "C1",
+   "R4a": "R4_sp1",
+   "R4a_speed_off": "R4_sp0",
+   "R3a": "R3",
+   "R1": "R1_cues",
+   "G": "G"
+  },
+  "jaad": {
+   "R0_C2": "C2",
+   "R0_C1": "C1",
+   "R4a": "R4_a",
+   "R4a_speed_off": "R4_a_sp0",
+   "R3a": "R3_a",
+   "R1": "R1",
+   "G": "G"
+  }
+ },
+ "input_sha256": {
+  "pie_test_3B_predictions": "d7fdb04e931f8ce4a2124e89c3846edcb82cb4cd5a3d5174e1fe00929c19fb62",
+  "pie_test_7B_predictions": "0a67bfa53c1b5bb22cb820a80a42b63fb6f0adff8cfbaa2f9059b9b49a71fa07",
+  "jaad_test_3B_predictions": "fb2daa41c31714a3eee6f433b398996095736a0fef611c164e5c60f6f2694dab",
+  "jaad_test_7B_predictions": "cd6fe74ba484c643c8554817710208cbfc00fe92c032001e305ca2803d3def96",
+  "pie_val_7B_native_scores": "6e3a93e3d8d60790bc201680a7b0b666d7bc16b1df0a852675a1ebe6cdfc1a45",
+  "probe_predictions_pie_test": "89ea75a86a26e0348285d777f5e4841b37b486025949fae779ac03823fe4ba2b",
+  "probe_predictions_jaad_test": "f9fae3fce8bcb485b9c6997dac1df114bb580966c74438474db76a79bdc9f73d",
+  "probe_oof_train_A3": "dcc22be5514e9a0e53386b392c68b39d73d0c13405126d40fae45634e603806d",
+  "frozen_probe": "12f91ada10c127522be54b392a3497f8e54197ee3bf52f9035683b20a2c0d3f4",
+  "frozen_7b": "ceb374cf01574e634ca3ccfed1b9476e6e71ef57d932b37d749ca9035b94555d",
+  "stageB_models": "784908c00a026bf99c8e5c76b27f67624deaadb1362d9e4fca95a5add6b17941",
+  "samples_test_S1": "cb02d817eb8c5fd42a3b831ed8732ca8418551eb258c505ca604c8b0eb9e3619",
+  "probe_model_walking_primary": "260bf0db6c4292c1445ed782eedac150f17ae945840a8b46d65f95017120ad6b",
+  "probe_model_signal_primary": "4c81eb6b9a2f9abaa15b9c4def6d5eb7ee8c83c7cc0e857b3aec74222a7f570c",
+  "probe_model_crosswalk_primary": "ab0b60146c6117c00b61f1bf07f4210128d99fc6333e9ca663449cc1632daf6b",
+  "probe_model_looking_primary": "eb9f7fa336197f23fa20fd4158f9bd7095415de1fcac52bf65876988ef1e1ca2",
+  "probe_model_intersection_primary": "e5ba51c11c09b04fb14aa296529be650445cc4a70d2617c6ce7fa865dd7a4927"
+ },
+ "input_paths": {
+  "pie_test_3B_predictions": "seeing_or_reasoning/analysis_predictions_test.csv",
+  "pie_test_7B_predictions": "scale_7b/val_rushabh/study7b/analysis_predictions_test.csv",
+  "jaad_test_3B_predictions": "jaad/results/predictions_test.csv",
+  "jaad_test_7B_predictions": "scale_7b/jaad7b/results/predictions_test.csv",
+  "pie_val_7B_native_scores": "scale_7b/val_rushabh/outputs/merged/scores_V7_D3.parquet",
+  "probe_predictions_pie_test": "probe/outputs/stage5/predictions_pie_probe.csv",
+  "probe_predictions_jaad_test": "probe/outputs/stage5/predictions_jaad_probe.csv",
+  "probe_oof_train_A3": "probe/outputs/stage6/oof_probe_train.csv",
+  "frozen_probe": "probe/frozen_probe.json",
+  "frozen_7b": "scale_7b/frozen_7b.json",
+  "stageB_models": "seeing_or_reasoning/stageB_models.pkl",
+  "samples_test_S1": "seeing_or_reasoning/outputs/samples_all/samples_test_S1.jsonl",
+  "probe_model_walking_primary": "probe/outputs/stage4/models/walking_primary.pkl",
+  "probe_model_signal_primary": "probe/outputs/stage4/models/signal_primary.pkl",
+  "probe_model_crosswalk_primary": "probe/outputs/stage4/models/crosswalk_primary.pkl",
+  "probe_model_looking_primary": "probe/outputs/stage4/models/looking_primary.pkl",
+  "probe_model_intersection_primary": "probe/outputs/stage4/models/intersection_primary.pkl"
+ }
+}

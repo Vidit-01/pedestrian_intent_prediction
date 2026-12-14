@@ -1,0 +1,26 @@
+{
+ "n": 70,
+ "max_abs_ds": 0.0,
+ "worst": [
+  [
+   "5_1_1739|R2|oracle|sp1|NY",
+   0.0
+  ],
+  [
+   "5_1_1739|R2|oracle|sp1|YN",
+   0.0
+  ],
+  [
+   "5_1_1739|R4|perceived|sp0|NY",
+   0.0
+  ],
+  [
+   "5_1_1739|R4|perceived|sp0|YN",
+   0.0
+  ],
+  [
+   "5_1_1739|R4|perceived|sp1|NY",
+   0.0
+  ]
+ ]
+}

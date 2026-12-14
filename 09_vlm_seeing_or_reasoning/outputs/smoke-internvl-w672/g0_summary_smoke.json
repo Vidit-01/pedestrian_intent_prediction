@@ -1,0 +1,28 @@
+{
+ "mode": "smoke",
+ "width": 672,
+ "model": "OpenGVLab/InternVL3-2B",
+ "revision": "899155015275a9b7338c7f4677e19c784e0e5a21",
+ "n_passes": 800,
+ "expected_passes": 800,
+ "worker_exit_codes": [
+  0,
+  0
+ ],
+ "secs_per_pass_mean": 2.1841259083151816,
+ "secs_per_pass_p95": 2.405305063724518,
+ "n_tok_mean": 4301.575,
+ "any_nan": false,
+ "n_nan": 0,
+ "n_fp32_vision_retry": 0,
+ "yes_no_mass_median": 0.9997818470001221,
+ "yes_no_mass_min": 0.9986040592193604,
+ "top_tokens": {
+  "No": 730,
+  "Yes": 70
+ },
+ "C1_sd_s_final": 0.68252451889945,
+ "C1_yes_rate": 0.125,
+ "order_effect_mean_abs": 0.3049218757450581,
+ "determinism_max_abs_ds": 0.0
+}

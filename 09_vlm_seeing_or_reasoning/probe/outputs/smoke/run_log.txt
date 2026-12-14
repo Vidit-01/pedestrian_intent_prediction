@@ -1,0 +1,157 @@
+SMOKE: 50 jobs, 10 tracks; views {'person': 20, 'scene': 10, 'full': 20}
+data gate passed: samples sha256 c273fd6eecd6…, 239 rows
+torch 2.11.0+cu130 GPU 0: Tesla T4 (UUID: GPU-2fae85d6-1fa2-4864-c1f9-d470b117a2a4)
+GPU 1: Tesla T4 (UUID: GPU-dfe90c7c-6360-e548-7db7-42cbc78b0397)
+
+transformers 4.51.3
+[gpu0] 25 passes, 5 tracks; LM layers 36; hooked layers [4, 9, 14, 18, 23, 27, 32, 36]
+[gpu1] 25 passes, 5 tracks; LM layers 36; hooked layers [4, 9, 14, 18, 23, 27, 32, 36]
+[gpu0] track 1/5 0.6 min s=-0.281 3.60s/pass
+[gpu1] track 1/5 1.0 min s=-0.700 2.19s/pass
+worker exit codes [0, 0]
+{
+ "run": "SMOKE",
+ "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+ "revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+ "layers": [
+  4,
+  9,
+  14,
+  18,
+  23,
+  27,
+  32,
+  36
+ ],
+ "smoke": true,
+ "n_passes": 50,
+ "expected": 50,
+ "n_missing": 0,
+ "n_nan_logits": 0,
+ "n_retry": 2,
+ "n_feat_nonfinite": 0,
+ "secs_by_view": {
+  "full": 6.733,
+  "person": 0.583,
+  "scene": 3.08
+ },
+ "n_tok_by_view": {
+  "full": {
+   "mean": 2749.0,
+   "min": 2749.0,
+   "max": 2749.0
+  },
+  "person": {
+   "mean": 479.4,
+   "min": 342.0,
+   "max": 828.0
+  },
+  "scene": {
+   "mean": 1750.6,
+   "min": 1213.0,
+   "max": 2941.0
+  }
+ },
+ "grid_by_view": {
+  "full": [
+   [
+    8,
+    28,
+    48
+   ]
+  ],
+  "person": [
+   [
+    8,
+    24,
+    6
+   ],
+   [
+    8,
+    24,
+    8
+   ],
+   [
+    8,
+    24,
+    10
+   ],
+   [
+    8,
+    24,
+    12
+   ],
+   [
+    8,
+    24,
+    16
+   ]
+  ],
+  "scene": [
+   [
+    8,
+    48,
+    12
+   ],
+   [
+    8,
+    48,
+    14
+   ],
+   [
+    8,
+    48,
+    16
+   ],
+   [
+    8,
+    48,
+    18
+   ],
+   [
+    8,
+    48,
+    20
+   ]
+  ]
+ },
+ "T_by_view": {
+  "full": [
+   8
+  ],
+  "person": [
+   8
+  ],
+  "scene": [
+   8
+  ]
+ },
+ "vis_start": [
+  23
+ ],
+ "feat_mb_per_pass": {
+  "vis": 0.3277
+ },
+ "feat_mb_total": 16.4,
+ "max_d_hook": 0.0,
+ "max_d_cached": 0.010601043701171875,
+ "d_cached_by_view": {
+  "full": 0.009624481201171875,
+  "person": 0.010601043701171875,
+  "scene": 0.0019779205322265625
+ },
+ "determinism": {
+  "n": 20,
+  "max_ds": 0.0014858245849609375,
+  "Q": 0.375,
+  "ENC": 0.00390625,
+  "VIS": 0.125
+ },
+ "qindep": {
+  "n": 20,
+  "max_abs_ENC": 0.00390625,
+  "max_abs_VIS": 0.125
+ },
+ "kernel_hours": 0.1075980242093404
+}
+DONE

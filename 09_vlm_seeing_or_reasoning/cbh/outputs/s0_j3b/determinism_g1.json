@@ -1,0 +1,72 @@
+[
+ {
+  "key": "0_120_701b|PR|crosswalk|full|YN",
+  "ds": 0.0,
+  "max_abs_Q": 0.0,
+  "max_abs_ENC": 0.0,
+  "max_abs_VIS": 0.0
+ },
+ {
+  "key": "0_120_701b|PR|intersection|full|YN",
+  "ds": 0.0,
+  "max_abs_Q": 0.0,
+  "max_abs_ENC": 0.0,
+  "max_abs_VIS": 0.0
+ },
+ {
+  "key": "0_120_701b|PR|looking|person|YN",
+  "ds": 0.0,
+  "max_abs_Q": 0.0,
+  "max_abs_ENC": 0.0,
+  "max_abs_VIS": 0.0
+ },
+ {
+  "key": "0_120_701b|PR|walking|person|YN",
+  "ds": 0.0,
+  "max_abs_Q": 0.0,
+  "max_abs_ENC": 0.0,
+  "max_abs_VIS": 0.0
+ },
+ {
+  "key": "0_120_701b|PR|signal|scene|YN",
+  "ds": 0.0,
+  "max_abs_Q": 0.0,
+  "max_abs_ENC": 0.0,
+  "max_abs_VIS": 0.0
+ },
+ {
+  "key": "0_147_949b|PR|crosswalk|full|YN",
+  "ds": 0.0,
+  "max_abs_Q": 0.0,
+  "max_abs_ENC": 0.0,
+  "max_abs_VIS": 0.0
+ },
+ {
+  "key": "0_147_949b|PR|intersection|full|YN",
+  "ds": 0.0,
+  "max_abs_Q": 0.0,
+  "max_abs_ENC": 0.0,
+  "max_abs_VIS": 0.0
+ },
+ {
+  "key": "0_147_949b|PR|looking|person|YN",
+  "ds": 0.0,
+  "max_abs_Q": 0.0,
+  "max_abs_ENC": 0.0,
+  "max_abs_VIS": 0.0
+ },
+ {
+  "key": "0_147_949b|PR|walking|person|YN",
+  "ds": 0.0,
+  "max_abs_Q": 0.0,
+  "max_abs_ENC": 0.0,
+  "max_abs_VIS": 0.0
+ },
+ {
+  "key": "0_147_949b|PR|signal|scene|YN",
+  "ds": 0.0,
+  "max_abs_Q": 0.0,
+  "max_abs_ENC": 0.0,
+  "max_abs_VIS": 0.0
+ }
+]

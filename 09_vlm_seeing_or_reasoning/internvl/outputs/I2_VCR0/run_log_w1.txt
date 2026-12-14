@@ -1,0 +1,24 @@
+I2_VCR0: 3332/6692 jobs, 119 peds; conds {'R2': 2856, 'R0': 476}; views {None: 2856, 'full': 476}; GPUs ['GPU-779c17bf-b7d5-f4bc-ec93-93035a00a170', 'GPU-bd92a2ea-c056-f230-4102-7071ec24e03e']
+data: /kaggle/input/notebooks/siddheshnadkarni/pid-vlm-pilot-data/pie_val/samples_val_S1.jsonl sha256 c273fd6eecd60b6f rows 239
+torch 2.11.0+cu130 transformers 4.51.3
+loaded; params by device {'cuda:0': 685} template internvl2_5 num_image_token 256
+3332 jobs to score, 0 already done
+0/3332 0.0 min s=-1.319 mass=0.990 top='No' 0.08s/pass
+200/3332 1.5 min s=0.327 mass=0.990 top='Yes' 0.06s/pass
+400/3332 3.0 min s=-1.914 mass=0.993 top='No' 0.09s/pass
+600/3332 4.5 min s=0.347 mass=0.986 top='Yes' 0.06s/pass
+800/3332 6.1 min s=-2.341 mass=0.993 top='No' 0.07s/pass
+1000/3332 7.6 min s=-2.341 mass=0.993 top='No' 0.07s/pass
+1200/3332 9.2 min s=-1.316 mass=1.000 top='No' 2.63s/pass
+1400/3332 10.8 min s=-2.318 mass=0.994 top='No' 0.06s/pass
+1600/3332 12.4 min s=-1.731 mass=0.994 top='No' 0.06s/pass
+1800/3332 13.9 min s=-1.747 mass=0.991 top='No' 0.06s/pass
+2000/3332 15.4 min s=-2.318 mass=0.994 top='No' 0.07s/pass
+2200/3332 16.9 min s=-0.899 mass=0.988 top='No' 0.06s/pass
+2400/3332 18.5 min s=-1.662 mass=0.992 top='No' 0.06s/pass
+2600/3332 20.0 min s=-0.542 mass=1.000 top='No' 2.64s/pass
+2800/3332 21.7 min s=-2.318 mass=0.994 top='No' 0.06s/pass
+3000/3332 23.2 min s=-1.731 mass=0.994 top='No' 0.06s/pass
+3200/3332 24.8 min s=-1.813 mass=0.992 top='No' 0.07s/pass
+determinism max |ds| = 0.0
+DONE

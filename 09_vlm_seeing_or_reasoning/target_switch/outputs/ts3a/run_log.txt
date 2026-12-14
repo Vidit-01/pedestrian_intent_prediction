@@ -1,0 +1,67 @@
+TTS3A_qwen: 70 jobs from /kaggle/input/datasets/siddheshnadkarni/pid-vlm-sor-jobs/jobs_TS3A.jsonl; kinds {'text': 70}; views {None: 70}
+torch 2.11.0+cu130 GPU 0: Tesla T4 (UUID: GPU-de7c89b3-0279-8190-8d3c-53a8afcb2575)
+GPU 1: Tesla T4 (UUID: GPU-3c3b05ac-625f-1e95-bf7a-5cd87d8ff7cb)
+
+transformers 4.51.3
+[gpu1] 34 jobs, 0 already done; deterministic settings True
+[gpu0] 36 jobs, 0 already done; deterministic settings True
+[gpu0] warm-up done
+[gpu1] warm-up done
+=== [gpu0] example prompt ===
+<|im_start|>system
+You are the perception module of a car with a front-facing camera.<|im_end|>
+<|im_start|>user
+A pedestrian is visible from the car's front camera. What is known about the pedestrian and the place:
+The pedestrian is standing still. The pedestrian does not look towards the car. The pedestrian is at a road intersection. There is a marked crosswalk or pedestrian-crossing sign here. The crossing is not controlled by a traffic light or a stop sign.
+Over the last 0.5 seconds, the car's speed changed from 10 km/h to 6 km/h.
+Will this pedestrian start crossing the road in front of the car within the next 2 seconds?
+Options: Yes / No. Answer with one word.<|im_end|>
+<|im_start|>assistant
+
+=== n_tok 154 logits dtype torch.float32
+[gpu0] 0/36 0.0 min s=-0.789 mass=0.997 top='No' 0.10s/pass
+=== [gpu1] example prompt ===
+<|im_start|>system
+You are the perception module of a car with a front-facing camera.<|im_end|>
+<|im_start|>user
+A pedestrian is visible from the car's front camera. What is known about the pedestrian and the place:
+The pedestrian is standing still. The pedestrian does not look towards the car. The pedestrian is in the middle of a block, not at an intersection. There is a marked crosswalk or pedestrian-crossing sign here. The crossing is controlled by a traffic light or a stop sign.
+Over the last 0.5 seconds, the car's speed changed from 10 km/h to 12 km/h.
+Will this pedestrian start crossing the road in front of the car within the next 2 seconds?
+Options: No / Yes. Answer with one word.<|im_end|>
+<|im_start|>assistant
+
+=== n_tok 161 logits dtype torch.float32
+[gpu1] 0/34 0.0 min s=-0.200 mass=0.995 top='No' 0.10s/pass
+determinism max |ds| = 0.0
+progress 70/70 passes (01:18:15)
+worker exit codes [0, 0]
+{
+ "run": "TTS3A_qwen",
+ "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+ "revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+ "family": "qwen",
+ "n_passes": 70,
+ "expected": 70,
+ "exit_codes": [
+  0,
+  0
+ ],
+ "secs_mean": 0.09990862097058978,
+ "n_tok_mean": 156.74285714285713,
+ "n_nan": 0,
+ "n_retry": 0,
+ "mass_median": 0.9956495761871338,
+ "mass_min": 0.9946901798248291,
+ "top_tokens": {
+  "No": 62,
+  "Yes": 8
+ },
+ "logits_dtype": {
+  "torch.float32": 70
+ },
+ "sd_s": 0.39019140768250005,
+ "yes_rate": 0.11428571428571428,
+ "determinism_max_abs_ds": 0.0
+}
+DONE /kaggle/working/sor_results_TTS3A_qwen.zip

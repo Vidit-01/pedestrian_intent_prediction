@@ -1,0 +1,12 @@
+{
+ "g6_static_maxdiff_train": 2.2737367544323206e-13,
+ "g6_static_maxdiff_val": 2.2737367544323206e-13,
+ "g6_static_maxdiff_test": 2.2737367544323206e-13,
+ "pm_anchor_enc_maxabs": 0.0625,
+ "pm_anchor_enc_meanabs": 0.000360622419975698,
+ "enc_abs_scale_test": 0.6549113988876343,
+ "g6_static_maxdiff_jaad": 0.0,
+ "pca_evr_person": 0.7620354294776917,
+ "pca_evr_scene": 0.8312540650367737,
+ "pca_evr_full": 0.8770428895950317
+}

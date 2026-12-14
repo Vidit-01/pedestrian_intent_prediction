@@ -1,0 +1,455 @@
+% draft.tex -- record of the paper reimplementations done on JAAD (work report, not a paper)
+% Sources: Siddhesh/Final.md, Siddhesh/docs/RESULTS.md, Siddhesh/docs/VITPED.md (local folder),
+% pedestrian_intent_prediction branches main (ACIT), Siddhesh, yash (VLFM, CLIP). State: 2026-11-19.
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=2.3cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage[hidelinks]{hyperref}
+\setlist{itemsep=2pt,topsep=4pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\setlength{\emergencystretch}{3em}
+\sloppy
+
+\newcommand{\file}[1]{\texttt{\small #1}}
+\newcommand{\status}[1]{\textbf{Status:} #1}
+\newcommand{\beh}{JAAD\textsubscript{beh}}
+\newcommand{\all}{JAAD\textsubscript{all}}
+
+\title{Pedestrian Crossing Intention on JAAD\\[2pt]\large Paper reimplementations: what was done}
+\date{State as of 19 November 2026}
+\author{}
+
+\begin{document}
+\maketitle
+\vspace{-1.5em}
+
+\section*{At a glance}
+
+Five published methods were reimplemented and run on the JAAD dataset. All use the same data and
+the same test split, so their numbers can be compared with each other.
+
+\begin{table}[h]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\linewidth}{lXlll}
+\toprule
+\# & Paper & Built from & Where & Status \\
+\midrule
+1 & GTransPDM (Xie et al., IEEE SPL 2025, arXiv 2409.20223) & paper text & \file{Siddhesh} + local & done, matches paper \\
+2 & Pedestrian Graph+ (Cadena et al., IEEE T-ITS 2022) & authors' code & \file{Siddhesh} + local & \beh{} done, \all{} paused \\
+3 & VIT-Ped (Elkammar et al., arXiv 2601.01989) & paper text & local only & done, does not match paper \\
+4 & ACIT (Li \& Mueller, arXiv 2511.20020) & paper text & \file{main} & code written, not run \\
+5 & VLFM (Azarmi et al., arXiv 2507.04141) & paper text & \file{yash} & small run done \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+``Siddhesh'', ``main'' and ``yash'' are branches of the shared repository
+\file{pedestrian\_intent\_prediction}. ``Local'' means the folder \file{Sweden/Siddhesh/}, which has
+newer work than the pushed \file{Siddhesh} branch (VIT-Ped and the final GTransPDM run are only there).
+
+\section*{Headline results}
+
+Test AUC on the official JAAD test split (AUC computed on predicted probabilities).
+
+\begin{table}[h]
+\centering
+\small
+\begin{tabular}{lcc}
+\toprule
+Model & \beh & \all \\
+\midrule
+GTransPDM (5-fold CV ensemble) & \textbf{0.722} & \textbf{0.909} \\
+GTransPDM (paper's training protocol) & 0.703 & 0.892 \\
+Pedestrian Graph+ (regularised default) & 0.720 & not run \\
+Pedestrian Graph+ (authors' recipe) & 0.693 & not run \\
+VIT-Ped (best variant) & 0.546 & 0.849 \\
+ACIT & not run & not run \\
+VLFM with Qwen2.5-VL-3B (40-sample test) & 0.663 & 0.506 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{itemize}
+  \item GTransPDM is the best model on both subsets and reproduces the numbers in its paper.
+  \item VIT-Ped could not be brought to the paper's numbers.
+  \item On \beh{}, no model is clearly better than always predicting ``crosses'' when judged by
+        accuracy or F1. AUC is the more useful number there.
+\end{itemize}
+
+% =====================================================================
+\section{Shared setup (used by every model)}
+
+\subsection{Data}
+\begin{itemize}
+  \item \textbf{Dataset:} JAAD, downloaded with \file{download\_jaad.py} (repository root).
+  \item \textbf{Samples:} built with \file{build\_jaad\_samples.py}, following the standard PCPA
+        benchmark rules: 16 observed frames, the last one 30--60 frames (1--2\,s) before the
+        crossing event, stride 3. The label is ``will cross'' (1) or ``will not cross'' (0).
+  \item \textbf{Two subsets:}
+  \begin{itemize}
+    \item \beh{}: pedestrians with behaviour annotations.
+    \item \all{}: all pedestrians (adds many easy ``not crossing'' cases).
+  \end{itemize}
+  \item \textbf{Split:} the official JAAD train / validation / test video split.
+\end{itemize}
+
+\begin{table}[h]
+\centering
+\small
+\begin{tabular}{lrrrr}
+\toprule
+Subset & Train & Validation & Test & Test \% crossing \\
+\midrule
+\beh & 2134 windows / 194 peds & 242 / 22 & 1881 / 171 & 62.6\% \\
+\all & 8613 / 783 & 1265 / 115 & 6732 / 612 & 17.5\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Pose keypoints}
+The pose-based models (GTransPDM, Pedestrian Graph+, VIT-Ped's pose input) use keypoints from
+ViTPose-B, run on the annotated pedestrian boxes (\file{pedgraph/extract.py}). This gives 17 COCO
+joints, plus neck and pelvis. The papers used other pose estimators (AlphaPose, OpenPose).
+
+\subsection{Two ways of training}
+\begin{enumerate}
+  \item \textbf{Paper protocol:} train on the official train split with the paper's own settings;
+        repeat with 3--5 random seeds.
+  \item \textbf{Cross-validation (CV) protocol:} pool train and validation, split into 5 folds by
+        video, train a fixed number of epochs, use the 5 fold models together on the test set.
+        The test set is never used to choose anything.
+\end{enumerate}
+The CV protocol was added because the \beh{} validation set has only 22 pedestrians: choosing the
+best epoch on it was unreliable (validation AUC jumped between 0.47 and 0.88 from one epoch to the
+next).
+
+\subsection{Metrics}
+\begin{itemize}
+  \item Accuracy, F1, precision and recall, at threshold 0.5.
+  \item \textbf{AUC}: computed from the predicted probabilities.
+  \item \textbf{Benchmark AUC}: computed from the rounded 0/1 predictions, as the benchmark code
+        does. The papers appear to report this one, so it is used when comparing with them.
+  \item \textbf{Simple baselines to keep in mind:} on \beh{}, always saying ``crosses'' gives
+        accuracy 0.626 and F1 0.770. On \all{}, always saying ``does not cross'' gives
+        accuracy 0.825.
+\end{itemize}
+
+\subsection{Compute}
+Kaggle notebooks on 2$\times$ T4 GPUs (VIT-Ped, final GTransPDM run), a local RTX 3050
+(Pedestrian Graph+ search, first GTransPDM runs), and Google Colab T4 (VLFM, CLIP).
+
+% =====================================================================
+\section{GTransPDM}
+
+\textbf{Paper:} Xie, Lin, Zheng, Gong, L\'opez, \emph{GTransPDM: A Graph-embedded Transformer with
+Positional Decoupling for Pedestrian Crossing Intention Prediction}, IEEE Signal Processing Letters
+2025, arXiv 2409.20223.\\
+\status{done. Reproduces the paper on \all{}.}
+
+\subsection*{What the model does}
+\begin{itemize}
+  \item Takes the pedestrian's skeleton (20 keypoints) over the 16 frames and encodes it with
+        4 graph-convolution layers.
+  \item A ``positional decoupling'' module turns the bounding box into distances to two reference
+        lines, a depth cue (box area ratio), displacement and velocity.
+  \item Adds the ego-vehicle motion state.
+  \item A 4-layer transformer combines everything and outputs crossing / not crossing.
+\end{itemize}
+
+\subsection*{What was done}
+\begin{itemize}
+  \item No code is public, so the model was written from the paper:
+        \file{pedgraph/gtranspdm.py}, run with \file{pedgraph/run\_gtrans.py}.
+  \item Training follows the paper: AdamW, learning rate $5\times10^{-5}$, batch 64, 32 epochs,
+        weight decay $10^{-4}$, no augmentation.
+  \item Model size matches: 245,690 parameters (paper: 0.23\,M); 132,692 without the skeleton
+        encoder (paper: 0.13\,M).
+  \item Three rounds of runs:
+  \begin{enumerate}
+    \item v1 (local GPU): first version, 5 seeds plus CV, both subsets.
+    \item v2 (Kaggle): tested the details the paper does not specify, one at a time
+          (\file{pedgraph/gtrans\_ablation.py}).
+    \item v3 ``paper-literal'' (Kaggle notebook \file{kaggle/E}): final version, closest to the
+          paper text.
+  \end{enumerate}
+  \item Details the paper leaves open and that we had to choose: which point on the reference
+        lines to use, the convolution kernel size, the skeleton edges, the type of positional
+        encoding, the feed-forward width, and how to encode the ego state.
+  \item Of these, only removing BatchNorm on the inputs mattered (benchmark AUC on \all{} 0.763
+        $\rightarrow$ 0.781). The other choices changed it by less than 0.01.
+\end{itemize}
+
+\subsection*{Results on \all{} (mean over seeds)}
+\begin{table}[h]
+\centering
+\small
+\begin{tabular}{lcccccc}
+\toprule
+& Acc & Bench.\ AUC & F1 & Precision & Recall & AUC \\
+\midrule
+Paper & 0.874 & 0.782 & 0.640 & 0.641 & 0.639 & -- \\
+Ours, paper protocol (5 seeds) & 0.858 & 0.782 & 0.621 & 0.582 & 0.666 & 0.892 \\
+Ours, CV (3 seeds) & 0.874 & 0.791 & 0.648 & 0.635 & 0.662 & 0.909 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection*{Results on \beh{} (the paper does not report this subset)}
+\begin{table}[h]
+\centering
+\small
+\begin{tabular}{lcccccc}
+\toprule
+& Acc & Bench.\ AUC & F1 & Precision & Recall & AUC \\
+\midrule
+Ours, paper protocol (5 seeds) & 0.676 & 0.598 & 0.778 & 0.681 & 0.909 & 0.703 \\
+Ours, CV (3 seeds) & 0.672 & 0.585 & 0.780 & 0.672 & 0.929 & 0.722 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection*{Takeaways}
+\begin{itemize}
+  \item Benchmark AUC matches the paper exactly (0.782 vs.\ 0.7816), and the other metrics are within
+        about one point under CV.
+  \item The paper's ``AUC'' is the rounded-prediction version. The probability AUC of the same
+        model is much higher (0.89--0.91).
+  \item On \beh{}, recall is above 0.9: the model mostly predicts ``crosses''.
+\end{itemize}
+
+\textbf{Results:} \file{results/round2/gtranspdm/} (v1), \file{gtranspdm\_v2\_kaggle/},
+\file{gtranspdm\_v3\_literal/}.
+
+% =====================================================================
+\section{Pedestrian Graph+}
+
+\textbf{Paper:} Cadena, Qian, Wang, Yang, \emph{Pedestrian Graph+: A Fast Pedestrian Crossing
+Prediction Model Based on Graph Convolutional Networks}, IEEE T-ITS 2022.
+Code: \url{https://github.com/RodrigoGantier/Pedestrian_graph_plus}.\\
+\status{done on \beh{}. \all{} search paused (about 40 GPU hours left).}
+
+\subsection*{What the model does}
+A small graph network (70\,k parameters) over a 19-joint skeleton with learned connections between
+joints and convolutions over time. Its output is gated by an image branch (a crop around the
+pedestrian) and an ego-vehicle branch.
+
+\subsection*{What was done}
+\begin{itemize}
+  \item The paper is paywalled and could not be read, so the model was rebuilt from the authors'
+        public code (\file{pedgraph/model.py}). Layer names and shapes match their released
+        checkpoints.
+  \item The paper's best version (3D keypoints, segmentation map, pose forecasting) was not
+        reproduced.
+  \item Made a configurable version (\file{pedgraph/net.py}) and searched its settings with Optuna
+        (\file{pedgraph/hpo.py}): 120 trials, each scored by 5-fold CV. The top 8 were re-scored
+        with new seeds, and the image branch was tested on the winner.
+  \item Final evaluation with 3--5 seeds $\times$ 5 folds (\file{pedgraph/final.py}).
+\end{itemize}
+
+\subsection*{Results on \beh{}}
+\begin{table}[h]
+\centering
+\small
+\begin{tabular}{lcc}
+\toprule
+Setting & CV AUC (training videos) & Test AUC [95\% CI] \\
+\midrule
+Authors' recipe & 0.600 & 0.693 [0.618, 0.760] \\
+Regularised default (not tuned) & 0.690 & \textbf{0.720} [0.652, 0.784] \\
+Tuned by the search & \textbf{0.779} & 0.671 [0.595, 0.745] \\
+Ensemble of the top 3 settings & 0.771 & 0.666 [0.587, 0.739] \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection*{Takeaways}
+\begin{itemize}
+  \item Tuning raised the CV score a lot (0.600 $\rightarrow$ 0.779) but the test score went
+        \emph{down}. The untuned regularised default is best on test. The reason is not yet known.
+  \item The parts that mattered in CV were box-relative pose coordinates and data augmentation.
+        The image branch did not help, so it was dropped.
+  \item An earlier single-split run (round 1) scored 0.603 on test.
+\end{itemize}
+
+\textbf{Results:} \file{results/round2/pedgraph\_beh/}, \file{pedgraph\_all/} (partial).
+
+% =====================================================================
+\section{VIT-Ped}
+
+\textbf{Paper:} Elkammar, Gamaleldin, Elias, \emph{VIT-Ped: Visionary Intention Transformer for
+Pedestrian Behavior Analysis}, arXiv 2601.01989 (2026).\\
+\status{done. Does not reach the paper's numbers. Code is only in the local folder (not pushed).}
+
+\subsection*{What the model does}
+\begin{itemize}
+  \item A transformer over non-visual inputs: bounding box, box centre, 18 pose keypoints, vehicle
+        speed.
+  \item Separate video transformers (ViViT) over a crop around the pedestrian (pedestrian greyed out)
+        and over the whole frame.
+  \item The outputs are joined and passed to a final classifier.
+\end{itemize}
+
+\subsection*{What was done}
+\begin{itemize}
+  \item No code is public; written from the paper in \file{vitped/} (\file{cache.py} for image
+        crops, \file{data.py}, \file{model.py}, \file{train.py}). Notes in \file{docs/VITPED.md}.
+  \item Variants built: Ours~2 (non-visual only), Ours~4 (with both video transformers), Ours~6
+        (boxes only, the only one the paper fully specifies). Ours~3 is not described in the paper,
+        so it was approximated as Ours~4 with the ``large'' training recipe.
+  \item Both training recipes from the paper (``small'' and ``large'').
+  \item The paper gives almost no layer sizes, so widths, depths, number of heads and patch size
+        are our guesses.
+  \item Run on Kaggle (\file{kaggle/D}), 3 seeds, official split, 24 trained models saved.
+        Reloading them reproduces the saved predictions exactly.
+\end{itemize}
+
+\subsection*{Results (ours vs.\ paper)}
+\begin{table}[h]
+\centering
+\small
+\begin{tabular}{llcccc}
+\toprule
+Subset & Variant & Paper Acc / AUC / F1 & Our Acc & Our bench.\ AUC (AUC) & Our F1 \\
+\midrule
+\all & Ours~2 & .84 / .81 / .51 & .847 & .744 (.849) & .573 \\
+\all & Ours~4 small & .82 / .79 / .59 & .851 & .741 (.839) & .573 \\
+\all & Ours~3 (4 large) & .86 / .77 / .61 & .830 & .735 (.819) & .544 \\
+\all & Ours~6 & .78 / .73 / .51 & .825 & .500 (.549) & .000 \\
+\midrule
+\beh & Ours~2 & .64 / .58 / .77 & .507 & .472 (.472) & .594 \\
+\beh & Ours~4 small & .60 / .53 / .71 & .560 & .494 (.480) & .682 \\
+\beh & Ours~3 (4 large) & .62 / .55 / .73 & .629 & .524 (.546) & .760 \\
+\beh & Ours~6 & .63 / .56 / .74 & .626 & .500 (.536) & .770 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection*{Takeaways}
+\begin{itemize}
+  \item On \all{}, accuracy matches the paper, but AUC is 0.04--0.07 lower.
+  \item On \beh{}, nothing is above chance (the paper's own \beh{} numbers are also close to chance).
+  \item Ours~6 always predicts the same class. The suspected cause (very small input values compared
+        with the positional encoding) has not been tested.
+\end{itemize}
+
+\textbf{Results:} \file{results/round2/vitped/}, \file{vitped\_v2/}.
+
+% =====================================================================
+\section{ACIT}
+
+\textbf{Paper:} Li \& Mueller, \emph{ACIT: Attention-Guided Cross-Modal Interaction Transformer for
+Pedestrian Crossing Intention Prediction}, arXiv 2511.20020.\\
+\status{code and Kaggle notebook written; not run yet, so no results.}
+
+\subsection*{What the model does}
+\begin{itemize}
+  \item Six inputs: pedestrian crop (RGB), optical flow of the crop, segmentation map of the whole
+        frame, optical flow of the whole frame, vehicle speed, bounding box.
+  \item Image inputs go through a frozen Swin-V2-B network.
+  \item Attention modules combine image with flow (AVMI), speed with box (AMMI), and then all of
+        them per frame (MMFF).
+  \item A 2-layer transformer over the 16 frames gives the prediction.
+\end{itemize}
+
+\subsection*{What was done}
+\begin{itemize}
+  \item Written from the paper (no official code) in \file{models/acit.py} on the \file{main}
+        branch, with notebook \file{kaggle/baseline\_b\_acit/}.
+  \item 5.20\,M trainable parameters (paper: 5.15\,M).
+  \item Our own choices where the paper is silent: number of attention heads in AMMI, feed-forward
+        widths, head size in the temporal transformer, starting value of the mixing weight, learned
+        positional encodings, classifier hidden size.
+\end{itemize}
+
+\subsection*{Still to do}
+Generate and cache the optical flow (RAFT), segmentation maps (SegFormer) and Swin-V2 features,
+then train and evaluate on both subsets.
+
+% =====================================================================
+\section{VLFM (vision-language models)}
+
+\textbf{Paper:} Azarmi, Rezaei, Wang, \emph{Pedestrian Intention Prediction via Vision-Language
+Foundation Models}, arXiv 2507.04141.\\
+\status{pipeline built and run once at small scale; larger runs not done.}
+
+\subsection*{What the method does}
+\begin{itemize}
+  \item Shows a vision-language model the 16 frames with the pedestrian marked by a red box.
+  \item Asks ``will this pedestrian cross?'' using prompts built in levels: a role description, a
+        base question, then vehicle information (current state, or how it changed).
+  \item Automatically rewrites and scores the prompts to find better ones (APE-style search).
+\end{itemize}
+
+\subsection*{What was done}
+\begin{itemize}
+  \item Notebook \file{PIP\_Qwen.ipynb} on the \file{yash} branch (an earlier version is
+        \file{models/jaad\_qwen\_pedestrian\_intention.ipynb}).
+  \item Open models used instead of the paper's GPT-4V / LLaVA: Qwen2.5-VL-3B (run) and Gemma~3
+        (supported, not run yet).
+  \item The answer is read from the model's probability of ``Yes'' vs.\ ``No''.
+  \item The paper's numeric-speed prompts were dropped, since JAAD only has descriptive vehicle
+        states.
+  \item Version 2 fixed a labelling bug in version 1, where every sample came out as ``not
+        crossing''.
+  \item Run with the smallest setting (``tiny'': 24 validation samples, about 40 balanced test
+        samples per subset), about 2 hours on a Colab T4.
+  \item Extra baseline: CLIP (\file{PIP\_CLIP (1).ipynb}), both zero-shot and as a simple
+        classifier trained on CLIP image features.
+\end{itemize}
+
+\subsection*{Results (about 40 test samples per subset; chance = 0.5)}
+\begin{table}[h]
+\centering
+\small
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{llccc}
+\toprule
+Model & Setting & Subset & Accuracy & AUC \\
+\midrule
+Qwen2.5-VL-3B & best searched prompt & \all & 0.526 & 0.506 \\
+Qwen2.5-VL-3B & best searched prompt & \beh & 0.487 & 0.663 \\
+Qwen2.5-VL-3B & hand-written prompt (vehicle state) & \all & 0.605 & 0.578 \\
+Qwen2.5-VL-3B & hand-written prompt (vehicle state) & \beh & 0.744 & 0.747 \\
+CLIP & zero-shot & \all{} / \beh & 0.575 / 0.600 & 0.565 / 0.522 \\
+CLIP & classifier + vehicle state & \all{} / \beh & 0.775 / 0.525 & 0.857 / 0.582 \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\subsection*{Takeaways}
+\begin{itemize}
+  \item The searched prompts answer ``Yes'' to every sample, so the search did not work at this small
+        size.
+  \item Some hand-written prompts did better, but 40 samples is too few to trust the differences.
+  \item The full-size search (365 validation samples, 40 iterations) and Gemma~3 still need to be
+        run, and the paper's numbers still need to be added for comparison.
+\end{itemize}
+
+% =====================================================================
+\section{Open items}
+\begin{enumerate}
+  \item \textbf{ACIT:} prepare flow, segmentation and Swin features, then train and evaluate.
+  \item \textbf{VLFM:} full-size prompt search; run Gemma~3; add the paper's numbers.
+  \item \textbf{Pedestrian Graph+:} finish the \all{} search (about 40 GPU hours).
+  \item \textbf{Pedestrian Graph+:} find out why tuning improved CV but not test.
+  \item \textbf{VIT-Ped:} test the cause of the Ours~6 collapse.
+  \item \textbf{Repository:} push the local VIT-Ped code and the final GTransPDM run to the
+        \file{Siddhesh} branch.
+\end{enumerate}
+
+\section*{Not included in this report}
+Own-design models that are not reimplementations of a paper: the dense ViT and the routed ViT
+(\file{routed\_vit/}), and the GRU baseline on \file{main}. The research pilots (RP, ICE, Sukuna,
+Satoru\_Gojo) are also left out.
+
+\end{document}

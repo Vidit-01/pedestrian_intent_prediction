@@ -1,0 +1,304 @@
+{
+ "MT_Q7B_A": {
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+  "layers": [
+   3,
+   7,
+   11,
+   14,
+   18,
+   21,
+   25,
+   28
+  ],
+  "n_jobs": 1686,
+  "tracks": {
+   "train": 843
+  },
+  "jobs_sha256": "0571ab96eed209038e8a4db0ebd54122648ba403eea53eaefccac362c3fdfa35",
+  "splits": {
+   "train": {
+    "samples_file": "samples_train_S1.jsonl",
+    "sha256": "423044f629918fda3c19beb43c2b1ee53cc48e93a05e9c80c9ba5a30ee6490ab",
+    "data": "pid-vlm-pilot-data-train",
+    "crops": "pid-vlm-sor-crops-train"
+   }
+  },
+  "user": "siddheshnadkarni",
+  "cap_h": 10.5
+ },
+ "MT_Q7B_B": {
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+  "layers": [
+   3,
+   7,
+   11,
+   14,
+   18,
+   21,
+   25,
+   28
+  ],
+  "n_jobs": 2874,
+  "tracks": {
+   "val": 239,
+   "test": 694,
+   "pm": 504
+  },
+  "jobs_sha256": "5dea395109c3989550b83614c0462baa9572b3b39c121c593198d27cb50883b8",
+  "splits": {
+   "val": {
+    "samples_file": "samples_val_S1.jsonl",
+    "sha256": "c273fd6eecd60b6fa73c8c14650d2ca3ceed53900023fb06921ae0307cb141af",
+    "data": "pid-vlm-pilot-data",
+    "crops": "pid-vlm-sor-crops"
+   },
+   "test": {
+    "samples_file": "samples_test_S1.jsonl",
+    "sha256": "cb02d817eb8c5fd42a3b831ed8732ca8418551eb258c505ca604c8b0eb9e3619",
+    "data": "pid-vlm-pilot-data-test",
+    "crops": "pid-vlm-sor-crops-test"
+   },
+   "pm": {
+    "samples_file": "samples_test_PM.jsonl",
+    "sha256": "f11306647656fa6714e9421074effdaffa537aabda46c0768131e5149a3a9efc",
+    "data": "pid-vlm-scr-pm-data",
+    "crops": "pid-vlm-scr-pm-data"
+   }
+  },
+  "user": "siddheshnadkarni",
+  "cap_h": 10.5
+ },
+ "MT_I2B_A": {
+  "model": "OpenGVLab/InternVL3-2B",
+  "revision": "899155015275a9b7338c7f4677e19c784e0e5a21",
+  "layers": [
+   3,
+   7,
+   11,
+   14,
+   18,
+   21,
+   25,
+   28
+  ],
+  "n_jobs": 1686,
+  "tracks": {
+   "train": 843
+  },
+  "jobs_sha256": "0571ab96eed209038e8a4db0ebd54122648ba403eea53eaefccac362c3fdfa35",
+  "splits": {
+   "train": {
+    "samples_file": "samples_train_S1.jsonl",
+    "sha256": "423044f629918fda3c19beb43c2b1ee53cc48e93a05e9c80c9ba5a30ee6490ab",
+    "data": "pid-vlm-pilot-data-train",
+    "crops": "pid-vlm-sor-crops-train"
+   }
+  },
+  "user": "siddheshnadkarni",
+  "cap_h": 10.5
+ },
+ "MT_I2B_B": {
+  "model": "OpenGVLab/InternVL3-2B",
+  "revision": "899155015275a9b7338c7f4677e19c784e0e5a21",
+  "layers": [
+   3,
+   7,
+   11,
+   14,
+   18,
+   21,
+   25,
+   28
+  ],
+  "n_jobs": 2874,
+  "tracks": {
+   "val": 239,
+   "test": 694,
+   "pm": 504
+  },
+  "jobs_sha256": "5dea395109c3989550b83614c0462baa9572b3b39c121c593198d27cb50883b8",
+  "splits": {
+   "val": {
+    "samples_file": "samples_val_S1.jsonl",
+    "sha256": "c273fd6eecd60b6fa73c8c14650d2ca3ceed53900023fb06921ae0307cb141af",
+    "data": "pid-vlm-pilot-data",
+    "crops": "pid-vlm-sor-crops"
+   },
+   "test": {
+    "samples_file": "samples_test_S1.jsonl",
+    "sha256": "cb02d817eb8c5fd42a3b831ed8732ca8418551eb258c505ca604c8b0eb9e3619",
+    "data": "pid-vlm-pilot-data-test",
+    "crops": "pid-vlm-sor-crops-test"
+   },
+   "pm": {
+    "samples_file": "samples_test_PM.jsonl",
+    "sha256": "f11306647656fa6714e9421074effdaffa537aabda46c0768131e5149a3a9efc",
+    "data": "pid-vlm-scr-pm-data",
+    "crops": "pid-vlm-scr-pm-data"
+   }
+  },
+  "user": "siddheshnadkarni",
+  "cap_h": 10.5
+ },
+ "MT_I8B_A": {
+  "model": "OpenGVLab/InternVL3-8B",
+  "revision": "853e3a797a661694b1b8ece0cb72dc2b23e3dac9",
+  "layers": [
+   3,
+   7,
+   11,
+   14,
+   18,
+   21,
+   25,
+   28
+  ],
+  "n_jobs": 1686,
+  "tracks": {
+   "train": 843
+  },
+  "jobs_sha256": "0571ab96eed209038e8a4db0ebd54122648ba403eea53eaefccac362c3fdfa35",
+  "splits": {
+   "train": {
+    "samples_file": "samples_train_S1.jsonl",
+    "sha256": "423044f629918fda3c19beb43c2b1ee53cc48e93a05e9c80c9ba5a30ee6490ab",
+    "data": "pid-vlm-pilot-data-train",
+    "crops": "pid-vlm-sor-crops-train"
+   }
+  },
+  "user": "siddheshnadkarni",
+  "cap_h": 10.5
+ },
+ "MT_I8B_B": {
+  "model": "OpenGVLab/InternVL3-8B",
+  "revision": "853e3a797a661694b1b8ece0cb72dc2b23e3dac9",
+  "layers": [
+   3,
+   7,
+   11,
+   14,
+   18,
+   21,
+   25,
+   28
+  ],
+  "n_jobs": 2874,
+  "tracks": {
+   "val": 239,
+   "test": 694,
+   "pm": 504
+  },
+  "jobs_sha256": "5dea395109c3989550b83614c0462baa9572b3b39c121c593198d27cb50883b8",
+  "splits": {
+   "val": {
+    "samples_file": "samples_val_S1.jsonl",
+    "sha256": "c273fd6eecd60b6fa73c8c14650d2ca3ceed53900023fb06921ae0307cb141af",
+    "data": "pid-vlm-pilot-data",
+    "crops": "pid-vlm-sor-crops"
+   },
+   "test": {
+    "samples_file": "samples_test_S1.jsonl",
+    "sha256": "cb02d817eb8c5fd42a3b831ed8732ca8418551eb258c505ca604c8b0eb9e3619",
+    "data": "pid-vlm-pilot-data-test",
+    "crops": "pid-vlm-sor-crops-test"
+   },
+   "pm": {
+    "samples_file": "samples_test_PM.jsonl",
+    "sha256": "f11306647656fa6714e9421074effdaffa537aabda46c0768131e5149a3a9efc",
+    "data": "pid-vlm-scr-pm-data",
+    "crops": "pid-vlm-scr-pm-data"
+   }
+  },
+  "user": "siddheshnadkarni",
+  "cap_h": 10.5
+ },
+ "MT_I2B_B_SMOKE": {
+  "model": "OpenGVLab/InternVL3-2B",
+  "revision": "899155015275a9b7338c7f4677e19c784e0e5a21",
+  "layers": [
+   3,
+   7,
+   11,
+   14,
+   18,
+   21,
+   25,
+   28
+  ],
+  "n_jobs": 36,
+  "tracks": {
+   "val": 6,
+   "test": 6,
+   "pm": 6
+  },
+  "jobs_sha256": "85d6aa359c3804e6cc97a0e761657eaf645550302f464c5cb253d907ce93b39a",
+  "splits": {
+   "val": {
+    "samples_file": "samples_val_S1.jsonl",
+    "sha256": "c273fd6eecd60b6fa73c8c14650d2ca3ceed53900023fb06921ae0307cb141af",
+    "data": "pid-vlm-pilot-data",
+    "crops": "pid-vlm-sor-crops"
+   },
+   "test": {
+    "samples_file": "samples_test_S1.jsonl",
+    "sha256": "cb02d817eb8c5fd42a3b831ed8732ca8418551eb258c505ca604c8b0eb9e3619",
+    "data": "pid-vlm-pilot-data-test",
+    "crops": "pid-vlm-sor-crops-test"
+   },
+   "pm": {
+    "samples_file": "samples_test_PM.jsonl",
+    "sha256": "f11306647656fa6714e9421074effdaffa537aabda46c0768131e5149a3a9efc",
+    "data": "pid-vlm-scr-pm-data",
+    "crops": "pid-vlm-scr-pm-data"
+   }
+  },
+  "user": "siddheshnadkarni",
+  "cap_h": 10.5
+ },
+ "MT_Q7B_B_SMOKE": {
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+  "layers": [
+   3,
+   7,
+   11,
+   14,
+   18,
+   21,
+   25,
+   28
+  ],
+  "n_jobs": 36,
+  "tracks": {
+   "val": 6,
+   "test": 6,
+   "pm": 6
+  },
+  "jobs_sha256": "85d6aa359c3804e6cc97a0e761657eaf645550302f464c5cb253d907ce93b39a",
+  "splits": {
+   "val": {
+    "samples_file": "samples_val_S1.jsonl",
+    "sha256": "c273fd6eecd60b6fa73c8c14650d2ca3ceed53900023fb06921ae0307cb141af",
+    "data": "pid-vlm-pilot-data",
+    "crops": "pid-vlm-sor-crops"
+   },
+   "test": {
+    "samples_file": "samples_test_S1.jsonl",
+    "sha256": "cb02d817eb8c5fd42a3b831ed8732ca8418551eb258c505ca604c8b0eb9e3619",
+    "data": "pid-vlm-pilot-data-test",
+    "crops": "pid-vlm-sor-crops-test"
+   },
+   "pm": {
+    "samples_file": "samples_test_PM.jsonl",
+    "sha256": "f11306647656fa6714e9421074effdaffa537aabda46c0768131e5149a3a9efc",
+    "data": "pid-vlm-scr-pm-data",
+    "crops": "pid-vlm-scr-pm-data"
+   }
+  },
+  "user": "siddheshnadkarni",
+  "cap_h": 10.5
+ }
+}

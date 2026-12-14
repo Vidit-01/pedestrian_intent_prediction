@@ -1,0 +1,48 @@
+rule from TRAIN positives: n=757 floor=82 quantiles(0,25,50,75,100)=[  82.  220.  292.  415. 2210.]
+negative pedestrians dropped (track too short for floor): 133, kept 1166
+orig n 10290 {('test', 0): 2875, ('test', 1): 1122, ('train', 0): 1766, ('train', 1): 757, ('val', 0): 2956, ('val', 1): 814}
+  AUC of r alone by split: {'train': 1.0, 'val': 1.0, 'test': 0.9998} | r median pos 297 neg 44
+match n 9681 {('test', 0): 2544, ('test', 1): 1122, ('train', 0): 1638, ('train', 1): 757, ('val', 0): 2806, ('val', 1): 814}
+  AUC of r alone by split: {'train': 0.759, 'val': 0.7274, 'test': 0.8232} | r median pos 297 neg 190
+F0 LR 0 {'orig->orig': 0.869, 'orig->match': 0.549, 'match->orig': 0.536, 'match->match': 0.832}
+F0 LR 1 {'orig->orig': 0.866, 'orig->match': 0.564, 'match->orig': 0.539, 'match->match': 0.833}
+F0 LR 2 {'orig->orig': 0.869, 'orig->match': 0.553, 'match->orig': 0.539, 'match->match': 0.833}
+F0 GRU 0 {'orig->orig': 0.866, 'orig->match': 0.518, 'match->orig': 0.476, 'match->match': 0.862}
+F0 GRU 1 {'orig->orig': 0.869, 'orig->match': 0.545, 'match->orig': 0.461, 'match->match': 0.863}
+F0 GRU 2 {'orig->orig': 0.864, 'orig->match': 0.531, 'match->orig': 0.493, 'match->match': 0.863}
+F1 LR 0 {'orig->orig': 0.902, 'orig->match': 0.591, 'match->orig': 0.557, 'match->match': 0.878}
+F1 LR 1 {'orig->orig': 0.9, 'orig->match': 0.591, 'match->orig': 0.557, 'match->match': 0.878}
+F1 LR 2 {'orig->orig': 0.902, 'orig->match': 0.596, 'match->orig': 0.567, 'match->match': 0.879}
+F1 GRU 0 {'orig->orig': 0.927, 'orig->match': 0.489, 'match->orig': 0.521, 'match->match': 0.882}
+F1 GRU 1 {'orig->orig': 0.92, 'orig->match': 0.513, 'match->orig': 0.567, 'match->match': 0.884}
+F1 GRU 2 {'orig->orig': 0.927, 'orig->match': 0.45, 'match->orig': 0.556, 'match->match': 0.883}
+F2 LR 0 {'orig->orig': 0.868, 'orig->match': 0.581, 'match->orig': 0.548, 'match->match': 0.845}
+F2 LR 1 {'orig->orig': 0.874, 'orig->match': 0.571, 'match->orig': 0.56, 'match->match': 0.852}
+F2 LR 2 {'orig->orig': 0.869, 'orig->match': 0.61, 'match->orig': 0.56, 'match->match': 0.846}
+F2 GRU 0 {'orig->orig': 0.885, 'orig->match': 0.645, 'match->orig': 0.582, 'match->match': 0.857}
+F2 GRU 1 {'orig->orig': 0.869, 'orig->match': 0.552, 'match->orig': 0.571, 'match->match': 0.855}
+F2 GRU 2 {'orig->orig': 0.869, 'orig->match': 0.567, 'match->orig': 0.554, 'match->match': 0.859}
+        train_orig__test_orig  train_orig__test_match  train_match__test_orig  train_match__test_match
+fs enc                                                                                                
+F0 GRU                  0.866                   0.531                   0.477                    0.863
+   LR                   0.868                   0.555                   0.538                    0.833
+F1 GRU                  0.925                   0.484                   0.548                    0.883
+   LR                   0.901                   0.593                   0.560                    0.878
+F2 GRU                  0.874                   0.588                   0.569                    0.857
+   LR                   0.870                   0.587                   0.556                    0.848
+F0 GRU orig -> orig AUC 0.866 [0.832, 0.896] (seed-ensemble)
+F0 GRU orig -> match AUC 0.531 [0.485, 0.578] (seed-ensemble)
+F0 GRU match -> match AUC 0.863 [0.832, 0.890] (seed-ensemble)
+F1 GRU orig -> orig AUC 0.926 [0.901, 0.946] (seed-ensemble)
+F1 GRU orig -> match AUC 0.485 [0.442, 0.529] (seed-ensemble)
+F1 GRU match -> match AUC 0.884 [0.858, 0.907] (seed-ensemble)
+F2 GRU orig -> orig AUC 0.879 [0.850, 0.908] (seed-ensemble)
+F2 GRU orig -> match AUC 0.587 [0.543, 0.630] (seed-ensemble)
+F2 GRU match -> match AUC 0.858 [0.827, 0.885] (seed-ensemble)
+stratified AUC of r alone (sanity, should be ~0.5): 0.566 within-stratum r spread is what is left
+F0 LR matched-trained, r-stratified AUC 0.806 [0.766, 0.850]; per stratum [0.73, 0.806, 0.837, 0.833, 0.774, 0.802]
+F0 GRU matched-trained, r-stratified AUC 0.840 [0.802, 0.874]; per stratum [0.753, 0.83, 0.846, 0.868, 0.818, 0.847]
+F1 LR matched-trained, r-stratified AUC 0.865 [0.829, 0.896]; per stratum [0.95, 0.913, 0.858, 0.902, 0.872, 0.793]
+F1 GRU matched-trained, r-stratified AUC 0.864 [0.830, 0.893]; per stratum [0.947, 0.905, 0.863, 0.904, 0.857, 0.804]
+F2 LR matched-trained, r-stratified AUC 0.826 [0.782, 0.866]; per stratum [0.832, 0.84, 0.851, 0.867, 0.816, 0.768]
+F2 GRU matched-trained, r-stratified AUC 0.826 [0.785, 0.864]; per stratum [0.838, 0.838, 0.856, 0.871, 0.808, 0.769]

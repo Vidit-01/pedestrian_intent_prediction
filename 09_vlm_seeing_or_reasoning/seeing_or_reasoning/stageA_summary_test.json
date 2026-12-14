@@ -1,0 +1,167 @@
+{
+ "control_levels": {
+  "test": {
+   "0": 168,
+   "1": 6,
+   "2": 520
+  }
+ },
+ "test": {
+  "n": 694,
+  "pos": 197,
+  "clips": 19,
+  "sets": [
+   "set03"
+  ],
+  "problems": {},
+  "box_maxdiff_px": 0.0,
+  "prevalence": {
+   "walking": 0.3126801152737752,
+   "looking": 0.25504322766570603,
+   "crosswalk_C": 0.7550432276657061,
+   "signal_S": 0.7492795389048992,
+   "intersection": 0.7507204610951008,
+   "gesture_any": 0.002881844380403458,
+   "scene_crosswalk_box": 0.6613832853025937,
+   "scene_traffic_light_box": 0.7161383285302594,
+   "scene_stop_sign_box": 0.021613832853025938,
+   "scene_ped_sign_box": 0.018731988472622477
+  },
+  "missing": {
+   "walking": 0,
+   "looking": 0,
+   "crosswalk_C": 0,
+   "signal_S": 0,
+   "intersection": 0
+  },
+  "designated_present": 0,
+  "signalized_counts": {
+   "CS": 518,
+   "none": 168,
+   "C": 6,
+   "S": 2
+  },
+  "intersection_counts": {
+   "four-way": 403,
+   "midblock": 173,
+   "T": 57,
+   "T-left": 49,
+   "T-right": 12
+  },
+  "num_lanes_counts": {
+   "4": 378,
+   "2": 176,
+   "3": 118,
+   "6": 11,
+   "1": 11
+  },
+  "traffic_direction_counts": {
+   "TW": 510,
+   "OW": 184
+  },
+  "walking_frames_hist": {
+   "0": 469,
+   "1": 2,
+   "3": 1,
+   "4": 1,
+   "5": 1,
+   "6": 1,
+   "7": 2,
+   "9": 1,
+   "10": 2,
+   "11": 1,
+   "12": 1,
+   "13": 4,
+   "14": 3,
+   "15": 1,
+   "16": 204
+  },
+  "looking_frames_hist": {
+   "0": 517,
+   "1": 3,
+   "2": 4,
+   "3": 2,
+   "4": 2,
+   "5": 3,
+   "6": 5,
+   "7": 2,
+   "8": 4,
+   "9": 8,
+   "10": 6,
+   "11": 7,
+   "12": 2,
+   "13": 2,
+   "14": 4,
+   "15": 4,
+   "16": 119
+  },
+  "cue_by_label": {
+   "walking": {
+    "0": 0.2052313883299799,
+    "1": 0.583756345177665
+   },
+   "looking": {
+    "0": 0.2837022132796781,
+    "1": 0.18274111675126903
+   },
+   "crosswalk_C": {
+    "0": 0.6901408450704225,
+    "1": 0.9187817258883249
+   },
+   "signal_S": {
+    "0": 0.6901408450704225,
+    "1": 0.8984771573604061
+   },
+   "intersection": {
+    "0": 0.6800804828973843,
+    "1": 0.9289340101522843
+   }
+  },
+  "crosswalk_C_vs_scene_box": {
+   "0": {
+    "0": 158,
+    "1": 77
+   },
+   "1": {
+    "0": 12,
+    "1": 447
+   }
+  },
+  "signal_S_vs_scene_light": {
+   "0": {
+    "0": 156,
+    "1": 41
+   },
+   "1": {
+    "0": 18,
+    "1": 479
+   }
+  },
+  "cue_phi": {
+   "walking~looking": -0.04524053418506003,
+   "walking~crosswalk_C": -0.042239501653523234,
+   "walking~signal_S": -0.05445594046669087,
+   "walking~intersection": -0.042437222197717596,
+   "looking~crosswalk_C": -0.22016621554321533,
+   "looking~signal_S": -0.22592935425626987,
+   "looking~intersection": -0.20538790843030164,
+   "crosswalk_C~signal_S": 0.9691985395317502,
+   "crosswalk_C~intersection": 0.8490378854458528,
+   "signal_S~intersection": 0.8194109678594431
+  },
+  "cue_label_auc": {
+   "walking": 0.6892624784238425,
+   "looking": 0.44951945173579555,
+   "crosswalk_C": 0.6143204404089512,
+   "signal_S": 0.6041681561449919,
+   "intersection": 0.62442676362745
+  },
+  "box_h_terciles": [
+   100.93000000000004,
+   159.78999999999985
+  ]
+ },
+ "clip_overlap": {
+  "test_with_train_or_val": []
+ }
+}

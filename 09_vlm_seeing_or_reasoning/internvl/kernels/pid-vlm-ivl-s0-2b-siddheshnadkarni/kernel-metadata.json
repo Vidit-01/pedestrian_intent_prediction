@@ -1,0 +1,18 @@
+{
+ "id": "siddheshnadkarni/pid-vlm-ivl-s0-2b",
+ "title": "pid-vlm-ivl-s0-2b",
+ "code_file": "pid-vlm-ivl-s0-2b.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": true,
+ "enable_gpu": true,
+ "enable_internet": true,
+ "dataset_sources": [],
+ "kernel_sources": [
+  "siddheshnadkarni/pid-vlm-pilot-data",
+  "siddheshnadkarni/pid-vlm-sor-crops"
+ ],
+ "competition_sources": [],
+ "model_sources": [],
+ "machine_shape": "NvidiaTeslaT4"
+}

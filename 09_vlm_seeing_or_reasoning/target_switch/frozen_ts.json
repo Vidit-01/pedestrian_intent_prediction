@@ -1,0 +1,30 @@
+{
+ "created": "2026-12-08, before any Stage 3a pass is scored",
+ "gate": {
+  "pie_test": "STOP (12 encounters, 4 clips)",
+  "jaad_test": "STOP (6 encounters, 2 clips)"
+ },
+ "pair_lists": {
+  "primary_pie_test_sha256_key_cols": "00bc8172c5fec932e4e30b47332333f46632cba8e6e52d06cd40216996a5e892",
+  "sensitivity_pie_test_sha256_key_cols": "00bc8172c5fec932e4e30b47332333f46632cba8e6e52d06cd40216996a5e892",
+  "primary_file_sha256": "80d1c2e91ff6253095e20b8bdcb6da6d55da3c9aae707a282d975356be02106b",
+  "sensitivity_file_sha256": "80d1c2e91ff6253095e20b8bdcb6da6d55da3c9aae707a282d975356be02106b"
+ },
+ "stage3a": {
+  "jobs_TS3A_sha256": "6bcfb140f097d81de06ce050121347d88fbddc8ab585acb484c10d10f527e328",
+  "map_TS3A_sha256": "4d473daef06660ffdcc12c1567cf0fc6451f6e1e025d0ca16e78077f14ac8b70",
+  "cached_text_scores_sha256": "1e5e519d8f5f9a4c42bfb3e981127564dfd31e6d67ecc312c70830fe6bef6dd5",
+  "n_new_passes": 70,
+  "frozen_inputs": [
+   "seeing_or_reasoning/frozen.json (views)",
+   "seeing_or_reasoning/frozen_calib.json (a/b/c)",
+   "outputs/t_td3{a,b,c} (test perception)",
+   "outputs/t_td5 (R4 a)",
+   "outputs/t_tc (R2)",
+   "src/prompts.py"
+  ],
+  "code_sha256": {
+   "src/stage3a_jobs.py": "abae1b2ab88c2eee0d09dea8ebfae5140022f6f72cd4f33d1688607507e5548f"
+  }
+ }
+}

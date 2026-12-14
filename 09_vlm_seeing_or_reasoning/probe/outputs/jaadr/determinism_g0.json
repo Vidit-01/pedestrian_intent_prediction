@@ -1,0 +1,95 @@
+[
+ {
+  "key": "0_100_554b|PR|crosswalk|full|YN",
+  "ds": 0.017450332641601562,
+  "max_abs_Q": 0.5,
+  "max_abs_ENC": 0.0390625,
+  "max_abs_VIS": 0.8125
+ },
+ {
+  "key": "0_100_554b|PR|intersection|full|YN",
+  "ds": 0.0042629241943359375,
+  "max_abs_Q": 0.28125
+ },
+ {
+  "key": "0_100_554b|PR|looking|person|YN",
+  "ds": 0.007196366786956787,
+  "max_abs_Q": 0.5
+ },
+ {
+  "key": "0_100_554b|PR|walking|person|YN",
+  "ds": 0.0055446624755859375,
+  "max_abs_Q": 0.5,
+  "max_abs_ENC": 0.0234375,
+  "max_abs_VIS": 1.5625
+ },
+ {
+  "key": "0_100_554b|PR|signal|scene|YN",
+  "ds": 0.000213623046875,
+  "max_abs_Q": 0.5,
+  "max_abs_ENC": 0.0166015625,
+  "max_abs_VIS": 0.6875
+ },
+ {
+  "key": "0_103_572b|PR|crosswalk|full|YN",
+  "ds": 0.0072612762451171875,
+  "max_abs_Q": 0.5,
+  "max_abs_ENC": 0.015625,
+  "max_abs_VIS": 0.5
+ },
+ {
+  "key": "0_103_572b|PR|intersection|full|YN",
+  "ds": 0.01500508189201355,
+  "max_abs_Q": 0.5
+ },
+ {
+  "key": "0_103_572b|PR|looking|person|YN",
+  "ds": 0.0040760040283203125,
+  "max_abs_Q": 0.25
+ },
+ {
+  "key": "0_103_572b|PR|walking|person|YN",
+  "ds": 0.0042877197265625,
+  "max_abs_Q": 0.25,
+  "max_abs_ENC": 0.015625,
+  "max_abs_VIS": 1.4375
+ },
+ {
+  "key": "0_103_572b|PR|signal|scene|YN",
+  "ds": 0.004119873046875,
+  "max_abs_Q": 0.5,
+  "max_abs_ENC": 0.021484375,
+  "max_abs_VIS": 0.6875
+ },
+ {
+  "key": "0_105_580b|PR|crosswalk|full|YN",
+  "ds": 0.0131683349609375,
+  "max_abs_Q": 0.5,
+  "max_abs_ENC": 0.0234375,
+  "max_abs_VIS": 0.8125
+ },
+ {
+  "key": "0_105_580b|PR|intersection|full|YN",
+  "ds": 0.014646589756011963,
+  "max_abs_Q": 0.1875
+ },
+ {
+  "key": "0_105_580b|PR|looking|person|YN",
+  "ds": 0.0011615753173828125,
+  "max_abs_Q": 0.5
+ },
+ {
+  "key": "0_105_580b|PR|walking|person|YN",
+  "ds": 0.011125564575195312,
+  "max_abs_Q": 0.375,
+  "max_abs_ENC": 0.0234375,
+  "max_abs_VIS": 0.9375
+ },
+ {
+  "key": "0_105_580b|PR|signal|scene|YN",
+  "ds": 0.01757049560546875,
+  "max_abs_Q": 0.1875,
+  "max_abs_ENC": 0.01953125,
+  "max_abs_VIS": 1.8125
+ }
+]

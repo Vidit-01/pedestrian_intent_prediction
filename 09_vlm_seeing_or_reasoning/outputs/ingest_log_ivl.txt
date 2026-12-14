@@ -1,0 +1,70 @@
+outputs/pid_vlm_results_smoke-internvl-w672.zip -> outputs/smoke-internvl-w672/ (8 files)
+> C:\Program Files\Python313\python.exe C:\Users\Siddhesh\OneDrive\Desktop\Sweden\VLM\PID_vlm_audit\pilot\src\analysis.py --data C:\Users\Siddhesh\OneDrive\Desktop\Sweden\VLM\PID_vlm_audit\pilot\outputs\data\pie_val --scores C:\Users\Siddhesh\OneDrive\Desktop\Sweden\VLM\PID_vlm_audit\pilot\outputs\smoke-internvl-w672\scores_smoke.parquet --out C:\Users\Siddhesh\OneDrive\Desktop\Sweden\VLM\PID_vlm_audit\pilot\outputs\smoke-internvl-w672\analysis --label InternVL3-2B, 672 px (smoke subset) --smoke_summary C:\Users\Siddhesh\OneDrive\Desktop\Sweden\VLM\PID_vlm_audit\pilot\outputs\smoke-internvl-w672\g0_summary_smoke.json
+{
+ "n_S1": {
+  "n": 40,
+  "pos": 12,
+  "pos_rate": 0.3,
+  "clips": 10
+ },
+ "n_S2": {
+  "n": 40,
+  "pos": 12,
+  "pos_rate": 0.3,
+  "clips": 10
+ },
+ "n_S3": {
+  "n": 21,
+  "pos": 5,
+  "pos_rate": 0.2381,
+  "clips": 10
+ },
+ "auc_point": {
+  "C1": 0.29315476190476186,
+  "C2": 0.34672619047619047,
+  "C3": 0.40327380952380953,
+  "C4": 0.5,
+  "C5": 0.36011904761904756,
+  "C6": 0.2901785714285714,
+  "BLR": 0.9285714285714286,
+  "C7": 0.4494047619047619,
+  "C8": 0.4375,
+  "C1@S3": 0.35625,
+  "C2@S3": 0.4375
+ },
+ "contrasts_point": {
+  "A": 0.11011904761904767,
+  "B": -0.06994047619047616,
+  "V": -0.15327380952380953,
+  "G_S1": -0.0535714285714286,
+  "G_S2": 0.011904761904761918,
+  "G_S3": -0.08124999999999999,
+  "D": 0.6354166666666667
+ },
+ "gates": {
+  "G1": false,
+  "G1_auc": 0.29315476190476186,
+  "G1_ci_lo_cluster": 0.03403409090909089,
+  "signals": {
+   "A": true,
+   "B+": false,
+   "B-": false,
+   "C": false,
+   "D": true
+  },
+  "n_story_signals": 1,
+  "borderline": {
+   "G1_auc": false,
+   "A": false,
+   "B+": false,
+   "B-_V": false,
+   "B-_B": false,
+   "C_G_S1": false,
+   "C_half_S2": false,
+   "C_half_S3": false
+  },
+  "decision_provisional": "NO-GO (G1 failed) - remediations (a) InternVL3-2B / (b) 896 px are allowed before final NO-GO"
+ }
+}
+> C:\Program Files\Python313\python.exe C:\Users\Siddhesh\OneDrive\Desktop\Sweden\VLM\PID_vlm_audit\pilot\src\make_report.py --out C:\Users\Siddhesh\OneDrive\Desktop\Sweden\VLM\PID_vlm_audit\pilot\pilot_report.md --deviations C:\Users\Siddhesh\OneDrive\Desktop\Sweden\VLM\PID_vlm_audit\pilot\deviations.md --render_checks C:\Users\Siddhesh\OneDrive\Desktop\Sweden\VLM\PID_vlm_audit\pilot\outputs\qa_review\render_checks.json --run C:\Users\Siddhesh\OneDrive\Desktop\Sweden\VLM\PID_vlm_audit\pilot\outputs\full-qwen-w672/analysis --smoke C:\Users\Siddhesh\OneDrive\Desktop\Sweden\VLM\PID_vlm_audit\pilot\outputs\smoke-internvl-w672\analysis
+wrote C:\Users\Siddhesh\OneDrive\Desktop\Sweden\VLM\PID_vlm_audit\pilot\pilot_report.md | PENDING: G1 failed; 2 remediation(s) still allowed ((a) InternVL3-2B, (b) 896 px, chosen on the smoke subset)

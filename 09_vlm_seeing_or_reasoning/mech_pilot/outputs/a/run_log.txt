@@ -1,0 +1,35 @@
+torch 2.11.0+cu130 GPU 0: Tesla T4 (UUID: GPU-646adb2c-48c4-4dd4-c4a1-4e4467c4971c)
+GPU 1: Tesla T4 (UUID: GPU-d24ba356-33d1-1323-4dbe-16f56462cf67)
+
+transformers 4.51.3 | stage A | gpus 2
+data gate passed: train 843 rows, frames /kaggle/input/datasets/siddheshnadkarni242/walk-pilot-s1/frames/frames
+data gate passed: train 843 rows, frames /kaggle/input/datasets/siddheshnadkarni242/walk-pilot-s1/frames/frames
+data gate passed: val 239 rows, frames /kaggle/input/datasets/siddheshnadkarni242/walk-pilot-s1v/frames/frames
+data gate passed: val 239 rows, frames /kaggle/input/datasets/siddheshnadkarni242/walk-pilot-s1v/frames/frames
+[gpu1] A 1/541 0.2 min
+[gpu0] A 1/541 0.2 min
+[gpu0] A 51/541 7.5 min
+[gpu1] A 51/541 7.5 min
+[gpu1] A 101/541 15.0 min
+[gpu0] A 101/541 15.0 min
+[gpu0] A 151/541 22.3 min
+[gpu1] A 151/541 22.3 min
+[gpu0] A 201/541 29.5 min
+[gpu1] A 201/541 29.7 min
+[gpu0] A 251/541 36.8 min
+[gpu1] A 251/541 37.0 min
+[gpu0] A 301/541 44.3 min
+[gpu1] A 301/541 44.7 min
+[gpu0] A 351/541 51.6 min
+[gpu1] A 351/541 51.8 min
+[gpu0] A 401/541 58.9 min
+[gpu1] A 401/541 59.0 min
+[gpu1] A 451/541 66.3 min
+[gpu0] A 451/541 66.5 min
+[gpu1] A 501/541 73.8 min
+[gpu0] A 501/541 73.8 min
+[gpu0] A done
+[gpu1] A done
+worker exit codes [0, 0]
+stage A wall 1.355 h, exit [0, 0]
+DONE

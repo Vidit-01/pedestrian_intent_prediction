@@ -1,0 +1,191 @@
+TRAIN: 4215 jobs, 843 tracks; views {'person': 1686, 'scene': 843, 'full': 1686}
+data gate passed: samples sha256 423044f62991…, 843 rows
+torch 2.11.0+cu130 GPU 0: Tesla T4 (UUID: GPU-84258bc9-1d49-c9b2-d2bb-a68a4b86658d)
+GPU 1: Tesla T4 (UUID: GPU-48d19b66-ad83-207a-121e-6d748f7619cb)
+
+transformers 4.51.3
+[gpu0] 2110 passes, 422 tracks; LM layers 36; hooked layers [4, 9, 14, 18, 23, 27, 32, 36]
+[gpu1] 2105 passes, 421 tracks; LM layers 36; hooked layers [4, 9, 14, 18, 23, 27, 32, 36]
+[gpu1] track 1/421 0.2 min s=0.012 1.37s/pass
+[gpu0] track 1/422 0.3 min s=0.347 2.69s/pass
+[gpu1] track 26/421 8.0 min s=-2.122 6.82s/pass
+[gpu0] track 26/422 8.8 min s=0.566 4.01s/pass
+[gpu1] track 51/421 15.8 min s=-0.337 4.27s/pass
+[gpu0] track 51/422 17.8 min s=0.504 5.76s/pass
+[gpu1] track 76/421 23.4 min s=-0.229 4.28s/pass
+[gpu0] track 76/422 25.7 min s=0.568 4.60s/pass
+[gpu1] track 101/421 31.0 min s=0.033 4.29s/pass
+[gpu0] track 101/422 33.7 min s=-0.055 4.06s/pass
+[gpu1] track 126/421 38.9 min s=-0.934 2.79s/pass
+[gpu0] track 126/422 41.7 min s=0.294 2.05s/pass
+[gpu1] track 151/421 47.4 min s=-0.191 2.28s/pass
+[gpu0] track 151/422 50.3 min s=-0.736 2.44s/pass
+[gpu1] track 176/421 56.2 min s=0.345 3.26s/pass
+[gpu0] track 176/422 59.3 min s=0.047 2.43s/pass
+[gpu1] track 201/421 64.2 min s=-1.104 3.25s/pass
+[gpu0] track 201/422 66.9 min s=-1.372 3.42s/pass
+[gpu1] track 226/421 71.7 min s=0.346 2.29s/pass
+[gpu0] track 226/422 76.1 min s=0.219 2.46s/pass
+[gpu1] track 251/421 79.7 min s=-0.769 2.78s/pass
+[gpu0] track 251/422 85.3 min s=-1.062 2.97s/pass
+[gpu1] track 276/421 87.7 min s=-0.049 8.25s/pass
+[gpu0] track 276/422 94.2 min s=-0.634 8.02s/pass
+[gpu1] track 301/421 96.0 min s=-1.467 2.80s/pass
+[gpu0] track 301/422 102.5 min s=-0.278 5.73s/pass
+[gpu1] track 326/421 104.1 min s=0.730 3.77s/pass
+[gpu0] track 326/422 110.5 min s=0.345 2.99s/pass
+[gpu1] track 351/421 111.9 min s=0.192 5.39s/pass
+[gpu0] track 351/422 118.9 min s=0.567 11.33s/pass
+[gpu1] track 376/421 119.3 min s=-1.065 3.76s/pass
+[gpu1] track 401/421 126.6 min s=-0.508 2.79s/pass
+[gpu0] track 376/422 127.2 min s=-0.599 8.51s/pass
+[gpu0] track 401/422 157.7 min s=-0.964 8.72s/pass
+worker exit codes [-9, -9]
+{
+ "run": "TRAIN",
+ "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+ "revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+ "layers": [
+  4,
+  9,
+  14,
+  18,
+  23,
+  27,
+  32,
+  36
+ ],
+ "smoke": false,
+ "n_passes": 4215,
+ "expected": 4215,
+ "n_missing": 0,
+ "n_oom_skipped": 0,
+ "n_nan_logits": 0,
+ "n_retry": 31,
+ "n_feat_nonfinite": 0,
+ "secs_by_view": {
+  "full": 7.104,
+  "person": 0.596,
+  "scene": 3.989
+ },
+ "n_tok_by_view": {
+  "full": {
+   "mean": 2749.0,
+   "min": 2749.0,
+   "max": 2749.0
+  },
+  "person": {
+   "mean": 453.2,
+   "min": 150.0,
+   "max": 924.0
+  },
+  "scene": {
+   "mean": 1891.7,
+   "min": 637.0,
+   "max": 4669.0
+  }
+ },
+ "grid_by_view": {
+  "full": [
+   [
+    8,
+    28,
+    48
+   ]
+  ],
+  "person": [
+   [
+    8,
+    24,
+    2
+   ],
+   [
+    8,
+    24,
+    4
+   ],
+   [
+    8,
+    24,
+    6
+   ],
+   [
+    8,
+    24,
+    8
+   ],
+   [
+    8,
+    24,
+    10
+   ]
+  ],
+  "scene": [
+   [
+    8,
+    36,
+    48
+   ],
+   [
+    8,
+    38,
+    48
+   ],
+   [
+    8,
+    46,
+    48
+   ],
+   [
+    8,
+    48,
+    6
+   ],
+   [
+    8,
+    48,
+    10
+   ]
+  ]
+ },
+ "T_by_view": {
+  "full": [
+   8
+  ],
+  "person": [
+   8
+  ],
+  "scene": [
+   8
+  ]
+ },
+ "vis_start": [
+  23
+ ],
+ "feat_mb_per_pass": {
+  "q_only": 0.0328,
+  "vis": 0.3277
+ },
+ "feat_mb_total": 884.81,
+ "max_d_hook": 0.0,
+ "max_d_cached": 0.06661045551300049,
+ "d_cached_by_view": {
+  "full": 0.06661045551300049,
+  "person": 0.030664443969726562,
+  "scene": 0.0341949462890625
+ },
+ "determinism": {
+  "n": 0,
+  "max_ds": null,
+  "Q": null,
+  "ENC": null,
+  "VIS": null
+ },
+ "qindep": {
+  "n": 0,
+  "max_abs_ENC": null,
+  "max_abs_VIS": null
+ },
+ "kernel_hours": 2.8709041498767007
+}
+DONE

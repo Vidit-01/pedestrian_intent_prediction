@@ -1,0 +1,321 @@
+TD3a_qwen: 4620 jobs from /kaggle/input/datasets/rushabh26/pid-vlm-sor-jobs/jobs_D3_test_a.jsonl; kinds {'video': 4620}; views {'full': 2310, 'person': 924, 'scene': 1386}
+torch 2.11.0+cu130 GPU 0: Tesla T4 (UUID: GPU-5c9f78d2-d469-5d8e-df63-1b84fd8cef25)
+GPU 1: Tesla T4 (UUID: GPU-13da073a-5432-dfa0-fec7-b6ef30bd6999)
+
+transformers 4.51.3
+[gpu1] 2300 jobs, 0 already done; deterministic settings True
+[gpu0] 2320 jobs, 0 already done; deterministic settings True
+progress 0/4620 passes (15:56:22)
+[gpu0] warm-up done
+[gpu1] warm-up done
+=== [gpu0] example prompt ===
+<|im_start|>system
+You are the perception module of a car with a front-facing camera.<|im_end|>
+<|im_start|>user
+<|vision_start|><|video_pad|><|vision_end|>Is there a marked crosswalk or a pedestrian-crossing sign where the person in the red box is?
+Options: No / Yes. Answer with one word.<|im_end|>
+<|im_start|>assistant
+
+=== n_tok 2749 logits dtype torch.float32
+=== [gpu1] example prompt ===
+<|im_start|>system
+You are the perception module of a car with a front-facing camera.<|im_end|>
+<|im_start|>user
+<|vision_start|><|video_pad|><|vision_end|>Is there a marked crosswalk or a pedestrian-crossing sign where the person in the red box is?
+Options: No / Yes. Answer with one word.<|im_end|>
+<|im_start|>assistant
+
+=== n_tok 2749 logits dtype torch.float32
+[gpu0] 0/2320 0.1 min s=0.363 mass=0.996 top='Yes' 5.33s/pass
+[gpu1] 0/2300 0.1 min s=0.354 mass=0.995 top='Yes' 5.33s/pass
+progress 20/4620 passes (15:57:22)
+[gpu1] NaN at 3_10_631|P|crosswalk|scene|NY -> retry s=1.1051673889160156 nan=False
+[gpu1] NaN at 3_10_631|P|crosswalk|scene|YN -> retry s=1.3560848236083984 nan=False
+[gpu1] NaN at 3_10_631|P|intersection|scene|NY -> retry s=1.4546527862548828 nan=False
+progress 39/4620 passes (15:58:22)
+[gpu1] NaN at 3_10_631|P|intersection|scene|YN -> retry s=1.3887672424316406 nan=False
+[gpu1] NaN at 3_10_631|P|signal|scene|NY -> retry s=-0.965972900390625 nan=False
+[gpu1] NaN at 3_10_631|P|signal|scene|YN -> retry s=-0.5340633392333984 nan=False
+progress 61/4620 passes (15:59:22)
+progress 88/4620 passes (16:00:22)
+progress 113/4620 passes (16:01:22)
+progress 146/4620 passes (16:02:22)
+progress 177/4620 passes (16:03:22)
+progress 206/4620 passes (16:04:22)
+progress 233/4620 passes (16:05:22)
+progress 266/4620 passes (16:06:22)
+progress 296/4620 passes (16:07:22)
+progress 323/4620 passes (16:08:22)
+progress 350/4620 passes (16:09:22)
+progress 379/4620 passes (16:10:22)
+[gpu0] 200/2320 15.0 min s=1.140 mass=0.996 top='Yes' 6.02s/pass
+progress 398/4620 passes (16:11:22)
+[gpu1] 200/2300 15.4 min s=1.281 mass=0.997 top='Yes' 6.18s/pass
+progress 420/4620 passes (16:12:22)
+progress 444/4620 passes (16:13:22)
+progress 470/4620 passes (16:14:22)
+progress 489/4620 passes (16:15:22)
+progress 520/4620 passes (16:16:22)
+progress 543/4620 passes (16:17:22)
+progress 572/4620 passes (16:18:22)
+progress 606/4620 passes (16:19:22)
+progress 637/4620 passes (16:20:22)
+progress 661/4620 passes (16:21:22)
+progress 687/4620 passes (16:22:22)
+progress 715/4620 passes (16:23:22)
+progress 735/4620 passes (16:24:22)
+progress 766/4620 passes (16:25:22)
+[gpu0] 400/2320 30.0 min s=1.391 mass=0.997 top='Yes' 6.01s/pass
+progress 797/4620 passes (16:26:22)
+[gpu1] 400/2300 30.3 min s=1.937 mass=0.998 top='Yes' 6.13s/pass
+progress 822/4620 passes (16:27:22)
+progress 850/4620 passes (16:28:22)
+progress 882/4620 passes (16:29:22)
+progress 909/4620 passes (16:30:22)
+progress 938/4620 passes (16:31:22)
+progress 964/4620 passes (16:32:22)
+progress 990/4620 passes (16:33:22)
+progress 1024/4620 passes (16:34:22)
+progress 1056/4620 passes (16:35:22)
+progress 1085/4620 passes (16:36:22)
+progress 1113/4620 passes (16:37:22)
+progress 1148/4620 passes (16:38:22)
+progress 1183/4620 passes (16:39:22)
+[gpu0] 600/2320 43.1 min s=0.890 mass=0.996 top='Yes' 6.02s/pass
+progress 1207/4620 passes (16:40:22)
+[gpu1] 600/2300 44.2 min s=0.595 mass=0.996 top='Yes' 6.11s/pass
+progress 1233/4620 passes (16:41:22)
+progress 1265/4620 passes (16:42:22)
+progress 1300/4620 passes (16:43:22)
+progress 1322/4620 passes (16:44:22)
+progress 1349/4620 passes (16:45:22)
+[gpu0] NaN at 3_11_703|P|crosswalk|scene|NY -> retry s=1.890325665473938 nan=False
+progress 1378/4620 passes (16:46:22)
+[gpu0] NaN at 3_11_703|P|crosswalk|scene|YN -> retry s=1.7647151947021484 nan=False
+[gpu0] NaN at 3_11_703|P|intersection|scene|NY -> retry s=2.749105453491211 nan=False
+[gpu0] NaN at 3_11_703|P|intersection|scene|YN -> retry s=2.524118423461914 nan=False
+[gpu0] NaN at 3_11_703|P|signal|scene|NY -> retry s=-0.03615760803222656 nan=False
+[gpu0] NaN at 3_11_703|P|signal|scene|YN -> retry s=0.06567955017089844 nan=False
+progress 1403/4620 passes (16:47:22)
+progress 1432/4620 passes (16:48:22)
+progress 1460/4620 passes (16:49:22)
+progress 1489/4620 passes (16:50:22)
+progress 1521/4620 passes (16:51:22)
+progress 1548/4620 passes (16:52:22)
+progress 1574/4620 passes (16:53:22)
+[gpu0] 800/2320 57.6 min s=0.581 mass=0.995 top='Yes' 6.01s/pass
+progress 1603/4620 passes (16:54:22)
+[gpu1] 800/2300 58.3 min s=0.518 mass=0.995 top='Yes' 6.17s/pass
+progress 1626/4620 passes (16:55:22)
+progress 1653/4620 passes (16:56:22)
+[gpu1] NaN at 3_11_718|P|crosswalk|scene|NY -> retry s=1.0510025024414062 nan=False
+[gpu1] NaN at 3_11_718|P|crosswalk|scene|YN -> retry s=1.2058238983154297 nan=False
+progress 1683/4620 passes (16:57:22)
+[gpu1] NaN at 3_11_718|P|intersection|scene|NY -> retry s=1.9701995849609375 nan=False
+[gpu1] NaN at 3_11_718|P|intersection|scene|YN -> retry s=1.7551860809326172 nan=False
+[gpu1] NaN at 3_11_718|P|signal|scene|NY -> retry s=-0.5987778306007385 nan=False
+[gpu1] NaN at 3_11_718|P|signal|scene|YN -> retry s=-0.6463356018066406 nan=False
+progress 1706/4620 passes (16:58:22)
+progress 1739/4620 passes (16:59:22)
+progress 1758/4620 passes (17:00:22)
+progress 1790/4620 passes (17:01:22)
+progress 1824/4620 passes (17:02:22)
+progress 1850/4620 passes (17:03:22)
+[gpu1] NaN at 3_12_726|P|crosswalk|scene|NY -> retry s=-0.41237449645996094 nan=False
+[gpu1] NaN at 3_12_726|P|crosswalk|scene|YN -> retry s=-0.7360343933105469 nan=False
+[gpu1] NaN at 3_12_726|P|intersection|scene|NY -> retry s=0.7745685577392578 nan=False
+progress 1864/4620 passes (17:04:22)
+[gpu1] NaN at 3_12_726|P|intersection|scene|YN -> retry s=0.6748123168945312 nan=False
+[gpu1] NaN at 3_12_726|P|signal|scene|NY -> retry s=-1.0104484558105469 nan=False
+progress 1883/4620 passes (17:05:22)
+[gpu1] NaN at 3_12_726|P|signal|scene|YN -> retry s=-1.0836029052734375 nan=False
+progress 1908/4620 passes (17:06:22)
+progress 1938/4620 passes (17:07:22)
+[gpu0] 1000/2320 71.4 min s=0.108 mass=0.995 top='Yes' 6.04s/pass
+progress 1968/4620 passes (17:08:22)
+progress 1998/4620 passes (17:09:22)
+progress 2024/4620 passes (17:10:22)
+[gpu1] 1000/2300 74.7 min s=0.176 mass=0.995 top='Yes' 6.16s/pass
+progress 2052/4620 passes (17:11:22)
+progress 2082/4620 passes (17:12:22)
+progress 2106/4620 passes (17:13:22)
+progress 2133/4620 passes (17:14:22)
+progress 2158/4620 passes (17:15:22)
+progress 2176/4620 passes (17:16:22)
+progress 2205/4620 passes (17:17:22)
+progress 2230/4620 passes (17:18:22)
+progress 2257/4620 passes (17:19:22)
+progress 2282/4620 passes (17:20:22)
+progress 2309/4620 passes (17:21:22)
+progress 2340/4620 passes (17:22:22)
+[gpu0] 1200/2320 86.0 min s=0.747 mass=0.996 top='Yes' 6.02s/pass
+progress 2365/4620 passes (17:23:22)
+progress 2394/4620 passes (17:24:22)
+progress 2427/4620 passes (17:25:22)
+progress 2458/4620 passes (17:26:22)
+[gpu1] 1200/2300 90.2 min s=0.784 mass=0.997 top='Yes' 6.18s/pass
+progress 2479/4620 passes (17:27:22)
+progress 2512/4620 passes (17:28:22)
+progress 2546/4620 passes (17:29:22)
+progress 2579/4620 passes (17:30:22)
+progress 2598/4620 passes (17:31:22)
+progress 2631/4620 passes (17:32:22)
+progress 2661/4620 passes (17:33:22)
+progress 2687/4620 passes (17:34:22)
+progress 2714/4620 passes (17:35:22)
+progress 2745/4620 passes (17:36:22)
+[gpu0] 1400/2320 100.0 min s=0.522 mass=0.995 top='Yes' 6.02s/pass
+progress 2776/4620 passes (17:37:22)
+progress 2802/4620 passes (17:38:22)
+progress 2829/4620 passes (17:39:22)
+[gpu1] 1400/2300 103.7 min s=-0.011 mass=0.994 top='No' 6.14s/pass
+progress 2863/4620 passes (17:40:22)
+progress 2890/4620 passes (17:41:22)
+progress 2920/4620 passes (17:42:22)
+progress 2945/4620 passes (17:43:22)
+[gpu0] NaN at 3_12_792|P|crosswalk|full|NY -> retry s=0.7316378951072693 nan=False
+[gpu0] NaN at 3_12_792|P|crosswalk|full|YN -> retry s=0.7011966705322266 nan=False
+[gpu0] NaN at 3_12_792|P|intersection|full|NY -> retry s=1.0823230743408203 nan=False
+progress 2965/4620 passes (17:44:22)
+[gpu0] NaN at 3_12_792|P|intersection|full|YN -> retry s=0.9857006072998047 nan=False
+[gpu0] NaN at 3_12_792|P|looking|full|NY -> retry s=-1.260671615600586 nan=False
+[gpu0] NaN at 3_12_792|P|looking|full|YN -> retry s=-1.2413520812988281 nan=False
+progress 2982/4620 passes (17:45:22)
+[gpu0] NaN at 3_12_792|P|signal|full|NY -> retry s=-0.34308433532714844 nan=False
+[gpu0] NaN at 3_12_792|P|signal|full|YN -> retry s=0.15694046020507812 nan=False
+progress 2995/4620 passes (17:46:22)
+[gpu0] NaN at 3_12_792|P|walking|full|NY -> retry s=0.4203052520751953 nan=False
+[gpu0] NaN at 3_12_792|P|walking|full|YN -> retry s=0.2525501251220703 nan=False
+progress 3024/4620 passes (17:47:22)
+progress 3052/4620 passes (17:48:22)
+[gpu1] NaN at 3_12_795|P|crosswalk|full|NY -> retry s=0.2764720916748047 nan=False
+[gpu1] NaN at 3_12_795|P|crosswalk|full|YN -> retry s=0.25778961181640625 nan=False
+[gpu0] NaN at 3_12_796|P|crosswalk|full|NY -> retry s=1.0625991821289062 nan=False
+progress 3063/4620 passes (17:49:22)
+[gpu1] NaN at 3_12_795|P|intersection|full|NY -> retry s=0.7411403656005859 nan=False
+[gpu0] NaN at 3_12_796|P|crosswalk|full|YN -> retry s=1.1237659454345703 nan=False
+[gpu1] NaN at 3_12_795|P|intersection|full|YN -> retry s=0.7763366103172302 nan=False
+[gpu0] NaN at 3_12_796|P|intersection|full|NY -> retry s=1.117034912109375 nan=False
+[gpu1] NaN at 3_12_795|P|looking|full|NY -> retry s=-1.8121414184570312 nan=False
+progress 3068/4620 passes (17:50:22)
+[gpu0] NaN at 3_12_796|P|intersection|full|YN -> retry s=1.1864242553710938 nan=False
+[gpu1] NaN at 3_12_795|P|looking|full|YN -> retry s=-1.7012615203857422 nan=False
+[gpu0] NaN at 3_12_796|P|looking|full|NY -> retry s=-1.3644485473632812 nan=False
+[gpu1] NaN at 3_12_795|P|signal|full|NY -> retry s=-0.36286354064941406 nan=False
+[gpu0] NaN at 3_12_796|P|looking|full|YN -> retry s=-1.2293434143066406 nan=False
+progress 3073/4620 passes (17:51:22)
+[gpu1] NaN at 3_12_795|P|signal|full|YN -> retry s=0.33388710021972656 nan=False
+[gpu0] NaN at 3_12_796|P|signal|full|NY -> retry s=-0.6515426635742188 nan=False
+[gpu1] NaN at 3_12_795|P|walking|full|NY -> retry s=0.2352008819580078 nan=False
+[gpu0] NaN at 3_12_796|P|signal|full|YN -> retry s=-0.10799217224121094 nan=False
+[gpu1] NaN at 3_12_795|P|walking|full|YN -> retry s=0.04240989685058594 nan=False
+[gpu0] NaN at 3_12_796|P|walking|full|NY -> retry s=0.09495925903320312 nan=False
+progress 3086/4620 passes (17:52:22)
+[gpu0] NaN at 3_12_796|P|walking|full|YN -> retry s=0.10970115661621094 nan=False
+progress 3112/4620 passes (17:53:22)
+progress 3143/4620 passes (17:54:22)
+progress 3170/4620 passes (17:55:22)
+[gpu0] 1600/2320 119.6 min s=-0.259 mass=0.994 top='No' 6.00s/pass
+progress 3199/4620 passes (17:56:22)
+[gpu1] 1600/2300 120.3 min s=0.660 mass=0.996 top='Yes' 6.18s/pass
+progress 3228/4620 passes (17:57:22)
+progress 3258/4620 passes (17:58:22)
+progress 3286/4620 passes (17:59:22)
+progress 3306/4620 passes (18:00:22)
+progress 3329/4620 passes (18:01:22)
+progress 3351/4620 passes (18:02:22)
+progress 3365/4620 passes (18:03:22)
+progress 3393/4620 passes (18:04:22)
+progress 3412/4620 passes (18:05:22)
+progress 3442/4620 passes (18:06:22)
+progress 3465/4620 passes (18:07:22)
+progress 3490/4620 passes (18:08:22)
+progress 3522/4620 passes (18:09:22)
+progress 3548/4620 passes (18:10:22)
+progress 3573/4620 passes (18:11:22)
+progress 3598/4620 passes (18:12:22)
+[gpu1] 1800/2300 136.1 min s=-0.436 mass=0.995 top='No' 6.10s/pass
+[gpu0] 1800/2320 136.5 min s=-0.862 mass=0.996 top='No' 6.02s/pass
+progress 3614/4620 passes (18:13:22)
+progress 3641/4620 passes (18:14:22)
+progress 3661/4620 passes (18:15:22)
+progress 3680/4620 passes (18:16:22)
+progress 3700/4620 passes (18:17:22)
+progress 3721/4620 passes (18:18:22)
+progress 3737/4620 passes (18:19:22)
+progress 3755/4620 passes (18:20:22)
+progress 3781/4620 passes (18:21:22)
+progress 3805/4620 passes (18:22:22)
+progress 3829/4620 passes (18:23:22)
+progress 3858/4620 passes (18:24:22)
+progress 3883/4620 passes (18:25:22)
+progress 3907/4620 passes (18:26:22)
+progress 3929/4620 passes (18:27:22)
+progress 3959/4620 passes (18:28:22)
+[gpu1] 2000/2300 153.0 min s=0.476 mass=0.996 top='Yes' 6.18s/pass
+progress 3987/4620 passes (18:29:22)
+[gpu0] 2000/2320 153.7 min s=0.405 mass=0.996 top='Yes' 6.00s/pass
+progress 4017/4620 passes (18:30:22)
+progress 4047/4620 passes (18:31:22)
+progress 4076/4620 passes (18:32:22)
+progress 4102/4620 passes (18:33:22)
+progress 4130/4620 passes (18:34:22)
+progress 4163/4620 passes (18:35:22)
+progress 4189/4620 passes (18:36:22)
+progress 4215/4620 passes (18:37:22)
+progress 4248/4620 passes (18:38:22)
+progress 4278/4620 passes (18:39:22)
+progress 4303/4620 passes (18:40:22)
+progress 4331/4620 passes (18:41:22)
+progress 4365/4620 passes (18:42:22)
+progress 4395/4620 passes (18:43:22)
+[gpu1] 2200/2300 167.1 min s=0.442 mass=0.996 top='Yes' 6.17s/pass
+[gpu0] 2200/2320 167.5 min s=0.890 mass=0.996 top='Yes' 5.97s/pass
+progress 4414/4620 passes (18:44:22)
+progress 4443/4620 passes (18:45:22)
+progress 4470/4620 passes (18:46:22)
+progress 4501/4620 passes (18:47:22)
+progress 4529/4620 passes (18:48:22)
+progress 4565/4620 passes (18:49:22)
+[gpu1] NaN at 3_15_874|P|crosswalk|scene|NY -> retry s=-0.13428497314453125 nan=False
+[gpu1] NaN at 3_15_874|P|crosswalk|scene|YN -> retry s=-0.3971061706542969 nan=False
+[gpu1] NaN at 3_15_874|P|intersection|scene|NY -> retry s=0.34631919860839844 nan=False
+progress 4591/4620 passes (18:50:22)
+[gpu1] NaN at 3_15_874|P|intersection|scene|YN -> retry s=0.2608356475830078 nan=False
+[gpu1] NaN at 3_15_874|P|signal|scene|NY -> retry s=-0.08157539367675781 nan=False
+[gpu1] NaN at 3_15_874|P|signal|scene|YN -> retry s=-0.3341407775878906 nan=False
+progress 4608/4620 passes (18:51:22)
+progress 4620/4620 passes (18:52:22)
+progress 4620/4620 passes (18:53:22)
+determinism max |ds| = 0.028081953525543213
+progress 4620/4620 passes (18:54:22)
+worker exit codes [0, 0]
+{
+ "run": "TD3a_qwen",
+ "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+ "revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+ "family": "qwen",
+ "n_passes": 4620,
+ "expected": 4620,
+ "exit_codes": [
+  0,
+  0
+ ],
+ "secs_mean": 4.2934357167322394,
+ "n_tok_mean": 2005.3324675324675,
+ "n_nan": 0,
+ "n_retry": 60,
+ "mass_median": 0.9963600039482117,
+ "mass_min": 0.9116922616958618,
+ "top_tokens": {
+  "Yes": 2571,
+  "No": 2049
+ },
+ "logits_dtype": {
+  "torch.float32": 4620
+ },
+ "sd_s": 0.9936876885063489,
+ "yes_rate": 0.5564935064935065,
+ "determinism_max_abs_ds": 0.028081953525543213
+}
+DONE /kaggle/working/sor_results_TD3a_qwen.zip

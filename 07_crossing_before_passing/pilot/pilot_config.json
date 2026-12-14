@@ -1,0 +1,117 @@
+{
+ "frozen_on": "2026-11-20",
+ "note": "Frozen before any P2 model is trained. Changes go to deviations.md.",
+ "time": {
+  "bin_frames": 6,
+  "horizon_bins": 20,
+  "obs_frames": 16,
+  "landmark_stride_frames": 15,
+  "fps": 30
+ },
+ "event_rules": {
+  "border_margin": 0.03,
+  "border_edges": "all four image edges",
+  "pie_ego_speed_pass_kmh": 5.0,
+  "censored": "clip end (<=2 frames from last), full occlusion over last 3 frames, interior disappearance",
+  "irrelevant": "K=2 at track end (main); excluded in sensitivity",
+  "variants": [
+   "main",
+   "2b",
+   "2c"
+  ],
+  "margins": [
+   0.02,
+   0.03,
+   0.05
+  ],
+  "jaad_onset": "crossing_point for attribute-crossers (per-frame cross label only if missing); attribute non-crossers stay non-crossers"
+ },
+ "splits": {
+  "pie": {
+   "train": [
+    "set01",
+    "set02",
+    "set06"
+   ],
+   "val": [
+    "set04",
+    "set05"
+   ],
+   "test": [
+    "set03"
+   ]
+  },
+  "jaad": "WACV default split (split_ids/default)"
+ },
+ "features": {
+  "F0": [
+   "ego_speed",
+   "ego_acc",
+   "box_h",
+   "box_h_growth"
+  ],
+  "F1": [
+   "cx",
+   "cy",
+   "w",
+   "h",
+   "dcx",
+   "dcy",
+   "dh/h"
+  ],
+  "F2": "F1 + ego_speed + ego_acc (PIE only)",
+  "jaad": "F1 only"
+ },
+ "models": {
+  "encoders": [
+   "E-LR",
+   "E-GRU(128)"
+  ],
+  "heads": [
+   "B-std",
+   "B-lm",
+   "B-lm-2s (extra)",
+   "S-cens",
+   "CR",
+   "Naive-cens (JAAD)"
+  ],
+  "seeds": 3,
+  "optimiser": "AdamW",
+  "early_stop": "val NLL (hazard heads) / val AUC (binary)"
+ },
+ "eval": {
+  "AUC_horizon_s": 2.0,
+  "controls": "event-free or cause-2 within t (primary); event-free only (secondary)",
+  "ipcw": "Kaplan-Meier of censoring on landmark time",
+  "bootstrap": "pedestrian-clustered, B=1000",
+  "ci": 0.95
+ },
+ "gates": {
+  "G0": {
+   "agreement_pass_vs_censored": 0.9,
+   "kappa": 0.8
+  },
+  "G1": {
+   "a_F0_Bstd_AUC_Pstd_min": 0.8,
+   "b_drop_Pstd_to_Plm_min": 0.05,
+   "b_ci_excludes_0": true,
+   "primary_encoder_features": "E-GRU,F2"
+  },
+  "G2": {
+   "noninferior_margin_vs_Bstd_Pstd": 0.02,
+   "gain_vs_Blm_Plm_auc2s_min": 0.02,
+   "or_brier_lower_ci_excl_0": true,
+   "primary_encoder_features": "E-GRU,F2"
+  },
+  "G3": {
+   "cause2_loss_over_cause1_loss_min": 2.0,
+   "primary_encoder": "E-GRU",
+   "metric": "Wolbers-type competing-risks concordance at tau=H"
+  },
+  "G4": {
+   "jaad_cif_diff_pp_min": 3.0,
+   "ci_excludes_0": true,
+   "horizon_s": 3.0
+  }
+ }
+}

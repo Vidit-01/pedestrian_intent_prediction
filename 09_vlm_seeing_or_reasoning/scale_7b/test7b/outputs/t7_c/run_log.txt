@@ -1,0 +1,128 @@
+T7_C: 16656 jobs; conds {'R2': 16656}; views {None: 16656}; GPUs GPU 0: Tesla T4 (UUID: GPU-5d808132-cdfd-1f58-3569-40af38ed9ce2)
+GPU 1: Tesla T4 (UUID: GPU-8ade9b46-c366-567f-6fe2-8dfbfa3e043b)
+torch 2.11.0+cu130 transformers 4.51.3
+device map {'0': 13, '1': 20} head on cuda:1 inputs to cuda:0
+16656 jobs to score, 0 already done
+0/16656 0.0 min s=-1.233 mass=0.847 top='No' 0.17s/pass
+200/16656 0.7 min s=-3.082 mass=0.958 top='No' 0.21s/pass
+400/16656 1.3 min s=-1.964 mass=0.845 top='No' 0.24s/pass
+600/16656 2.1 min s=-1.539 mass=0.926 top='No' 0.25s/pass
+800/16656 2.9 min s=-2.010 mass=0.882 top='No' 0.17s/pass
+1000/16656 3.7 min s=-1.912 mass=0.833 top='No' 0.17s/pass
+1200/16656 4.5 min s=-2.214 mass=0.861 top='No' 0.25s/pass
+1400/16656 5.2 min s=-3.082 mass=0.958 top='No' 0.25s/pass
+1600/16656 6.0 min s=-1.964 mass=0.845 top='No' 0.25s/pass
+1800/16656 6.7 min s=-2.214 mass=0.861 top='No' 0.25s/pass
+2000/16656 7.5 min s=-3.082 mass=0.958 top='No' 0.25s/pass
+2200/16656 8.3 min s=-2.223 mass=0.906 top='No' 0.25s/pass
+2400/16656 9.0 min s=-2.906 mass=0.938 top='No' 0.17s/pass
+2600/16656 9.8 min s=-1.652 mass=0.880 top='No' 0.25s/pass
+2800/16656 10.5 min s=-3.411 mass=0.950 top='No' 0.17s/pass
+3000/16656 11.3 min s=-2.906 mass=0.938 top='No' 0.17s/pass
+3200/16656 12.0 min s=-3.082 mass=0.958 top='No' 0.24s/pass
+3400/16656 12.8 min s=-2.010 mass=0.882 top='No' 0.17s/pass
+3600/16656 13.5 min s=-2.214 mass=0.861 top='No' 0.24s/pass
+3800/16656 14.3 min s=-3.411 mass=0.950 top='No' 0.17s/pass
+4000/16656 15.1 min s=-2.684 mass=0.890 top='No' 0.25s/pass
+4200/16656 15.9 min s=-1.588 mass=0.869 top='No' 0.17s/pass
+4400/16656 16.6 min s=-3.082 mass=0.958 top='No' 0.25s/pass
+4600/16656 17.4 min s=-3.411 mass=0.950 top='No' 0.17s/pass
+4800/16656 18.1 min s=-2.751 mass=0.958 top='No' 0.24s/pass
+5000/16656 19.0 min s=-2.214 mass=0.861 top='No' 0.25s/pass
+5200/16656 19.8 min s=-3.411 mass=0.950 top='No' 0.17s/pass
+5400/16656 20.5 min s=-2.214 mass=0.861 top='No' 0.25s/pass
+5600/16656 21.3 min s=-2.906 mass=0.938 top='No' 0.17s/pass
+5800/16656 22.1 min s=-3.411 mass=0.950 top='No' 0.18s/pass
+6000/16656 22.9 min s=-2.214 mass=0.861 top='No' 0.24s/pass
+6200/16656 23.6 min s=-2.906 mass=0.938 top='No' 0.17s/pass
+6400/16656 24.4 min s=-2.010 mass=0.882 top='No' 0.18s/pass
+6600/16656 25.2 min s=-1.398 mass=0.801 top='No' 0.17s/pass
+6800/16656 25.9 min s=-1.840 mass=0.922 top='No' 0.25s/pass
+7000/16656 26.7 min s=-3.411 mass=0.950 top='No' 0.17s/pass
+7200/16656 27.4 min s=-2.223 mass=0.906 top='No' 0.25s/pass
+7400/16656 28.2 min s=-2.226 mass=0.912 top='No' 0.25s/pass
+7600/16656 29.0 min s=-2.010 mass=0.882 top='No' 0.17s/pass
+7800/16656 29.8 min s=-2.906 mass=0.938 top='No' 0.17s/pass
+8000/16656 30.5 min s=-3.082 mass=0.958 top='No' 0.25s/pass
+8200/16656 31.2 min s=-2.569 mass=0.892 top='No' 0.17s/pass
+8400/16656 32.0 min s=-1.588 mass=0.869 top='No' 0.17s/pass
+8600/16656 32.8 min s=-3.082 mass=0.958 top='No' 0.25s/pass
+8800/16656 33.5 min s=-2.010 mass=0.882 top='No' 0.17s/pass
+9000/16656 34.3 min s=-2.214 mass=0.861 top='No' 0.25s/pass
+9200/16656 35.1 min s=-3.082 mass=0.958 top='No' 0.24s/pass
+9400/16656 35.9 min s=-1.912 mass=0.833 top='No' 0.17s/pass
+9600/16656 36.6 min s=-2.906 mass=0.938 top='No' 0.17s/pass
+9800/16656 37.3 min s=-2.906 mass=0.938 top='No' 0.17s/pass
+10000/16656 38.1 min s=-1.964 mass=0.845 top='No' 0.25s/pass
+10200/16656 38.9 min s=-2.906 mass=0.938 top='No' 0.17s/pass
+10400/16656 39.7 min s=-1.840 mass=0.922 top='No' 0.25s/pass
+10600/16656 40.4 min s=-2.569 mass=0.892 top='No' 0.17s/pass
+10800/16656 41.1 min s=-2.214 mass=0.861 top='No' 0.24s/pass
+11000/16656 41.9 min s=-1.840 mass=0.922 top='No' 0.25s/pass
+11200/16656 42.7 min s=-3.317 mass=0.960 top='No' 0.25s/pass
+11400/16656 43.5 min s=-2.906 mass=0.938 top='No' 0.17s/pass
+11600/16656 44.2 min s=-2.226 mass=0.912 top='No' 0.25s/pass
+11800/16656 45.0 min s=-2.010 mass=0.882 top='No' 0.17s/pass
+12000/16656 45.8 min s=-2.906 mass=0.938 top='No' 0.17s/pass
+12200/16656 46.6 min s=-1.840 mass=0.922 top='No' 0.25s/pass
+12400/16656 47.4 min s=-2.010 mass=0.882 top='No' 0.17s/pass
+12600/16656 48.1 min s=-1.588 mass=0.869 top='No' 0.17s/pass
+12800/16656 48.9 min s=-2.906 mass=0.938 top='No' 0.17s/pass
+13000/16656 49.7 min s=-1.840 mass=0.922 top='No' 0.25s/pass
+13200/16656 50.5 min s=-2.906 mass=0.938 top='No' 0.17s/pass
+13400/16656 51.2 min s=-3.317 mass=0.960 top='No' 0.25s/pass
+13600/16656 52.0 min s=-2.010 mass=0.882 top='No' 0.17s/pass
+13800/16656 52.7 min s=-1.184 mass=0.887 top='No' 0.25s/pass
+14000/16656 53.5 min s=-2.906 mass=0.938 top='No' 0.17s/pass
+14200/16656 54.3 min s=-2.223 mass=0.906 top='No' 0.25s/pass
+14400/16656 55.1 min s=-1.588 mass=0.869 top='No' 0.17s/pass
+14600/16656 55.9 min s=-1.840 mass=0.922 top='No' 0.25s/pass
+14800/16656 56.7 min s=-3.317 mass=0.960 top='No' 0.24s/pass
+15000/16656 57.4 min s=-1.799 mass=0.904 top='No' 0.25s/pass
+15200/16656 58.2 min s=-1.912 mass=0.833 top='No' 0.17s/pass
+15400/16656 59.0 min s=-2.010 mass=0.882 top='No' 0.17s/pass
+15600/16656 59.7 min s=-2.214 mass=0.861 top='No' 0.25s/pass
+15800/16656 60.5 min s=-3.082 mass=0.958 top='No' 0.25s/pass
+16000/16656 61.3 min s=-1.912 mass=0.833 top='No' 0.17s/pass
+16200/16656 62.0 min s=-2.906 mass=0.938 top='No' 0.17s/pass
+16400/16656 62.8 min s=-1.398 mass=0.801 top='No' 0.17s/pass
+16600/16656 63.5 min s=-3.411 mass=0.950 top='No' 0.17s/pass
+determinism max |ds| = 0.0
+{
+ "run": "T7_C",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+ "family": "qwen",
+ "n_passes": 16656,
+ "expected": 16656,
+ "n_missing": 0,
+ "stopped_by_time_guard": false,
+ "secs_mean": 0.22872418142304068,
+ "secs_by_view": {
+  "None": 0.22872418142304068
+ },
+ "n_tok_mean": 142.89289145052834,
+ "n_nan": 0,
+ "n_retry": 0,
+ "mass_median": 0.9133615493774414,
+ "mass_min": 0.8007778525352478,
+ "top_tokens": {
+  "No": 16656
+ },
+ "logits_dtype": {
+  "torch.float32": 16656
+ },
+ "sd_s": 0.6961197082102593,
+ "yes_rate": 0.0,
+ "peak_alloc_gb": {
+  "cuda:0": 7.18,
+  "cuda:1": 11.44
+ },
+ "device_map_counts": {
+  "0": 13,
+  "1": 20
+ },
+ "kernel_hours": 1.1131368837091657,
+ "determinism_max_abs_ds": 0.0
+}
+DONE

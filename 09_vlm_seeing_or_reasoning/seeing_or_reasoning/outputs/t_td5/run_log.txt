@@ -1,0 +1,80 @@
+TD5_qwen: 2776 jobs from /kaggle/input/datasets/siddheshnadkarni/pid-vlm-sor-jobs/jobs_D5_test.jsonl; kinds {'text': 2776}; views {None: 2776}
+torch 2.11.0+cu130 GPU 0: Tesla T4 (UUID: GPU-d98397d9-c03f-255e-d4f1-08c2f1a26a11)
+GPU 1: Tesla T4 (UUID: GPU-a9b691d9-7ed5-3f69-fae2-0cc8e02f6e53)
+
+transformers 4.51.3
+[gpu0] 1388 jobs, 0 already done; deterministic settings True
+[gpu1] 1388 jobs, 0 already done; deterministic settings True
+[gpu1] warm-up done
+[gpu0] warm-up done
+=== [gpu1] example prompt ===
+<|im_start|>system
+You are the perception module of a car with a front-facing camera.<|im_end|>
+<|im_start|>user
+A pedestrian is visible from the car's front camera. What is known about the pedestrian and the place:
+The pedestrian is walking. At some point the pedestrian looks towards the car. The pedestrian is at a road intersection. There is a marked crosswalk or pedestrian-crossing sign here. The crossing is not controlled by a traffic light or a stop sign.
+Will this pedestrian start crossing the road in front of the car within the next 2 seconds?
+Options: No / Yes. Answer with one word.<|im_end|>
+<|im_start|>assistant
+
+=== n_tok 128 logits dtype torch.float32
+[gpu1] 0/1388 0.0 min s=-0.145 mass=0.992 top='No' 0.09s/pass
+=== [gpu0] example prompt ===
+<|im_start|>system
+You are the perception module of a car with a front-facing camera.<|im_end|>
+<|im_start|>user
+A pedestrian is visible from the car's front camera. What is known about the pedestrian and the place:
+The pedestrian is walking. The pedestrian does not look towards the car. The pedestrian is at a road intersection. There is a marked crosswalk or pedestrian-crossing sign here. The crossing is not controlled by a traffic light or a stop sign.
+Will this pedestrian start crossing the road in front of the car within the next 2 seconds?
+Options: No / Yes. Answer with one word.<|im_end|>
+<|im_start|>assistant
+
+=== n_tok 127 logits dtype torch.float32
+[gpu0] 0/1388 0.0 min s=-0.325 mass=0.993 top='No' 0.09s/pass
+progress 6/2776 passes (02:36:37)
+[gpu0] 200/1388 0.3 min s=-0.325 mass=0.993 top='No' 0.08s/pass
+[gpu1] 200/1388 0.3 min s=-0.384 mass=0.991 top='No' 0.09s/pass
+[gpu0] 400/1388 0.6 min s=-1.114 mass=0.995 top='No' 0.09s/pass
+[gpu1] 400/1388 0.6 min s=-0.325 mass=0.993 top='No' 0.09s/pass
+[gpu0] 600/1388 0.9 min s=-0.647 mass=0.993 top='No' 0.09s/pass
+[gpu1] 600/1388 1.0 min s=-0.647 mass=0.993 top='No' 0.09s/pass
+progress 1278/2776 passes (02:37:37)
+[gpu0] 800/1388 1.2 min s=-1.141 mass=0.995 top='No' 0.09s/pass
+[gpu1] 800/1388 1.3 min s=-0.384 mass=0.991 top='No' 0.09s/pass
+[gpu0] 1000/1388 1.5 min s=-1.141 mass=0.995 top='No' 0.08s/pass
+[gpu1] 1000/1388 1.7 min s=-0.697 mass=0.994 top='No' 0.13s/pass
+[gpu0] 1200/1388 1.9 min s=-0.325 mass=0.993 top='No' 0.09s/pass
+progress 2439/2776 passes (02:38:37)
+[gpu1] 1200/1388 2.1 min s=-1.168 mass=0.994 top='No' 0.10s/pass
+determinism max |ds| = 0.0
+progress 2776/2776 passes (02:39:37)
+worker exit codes [0, 0]
+{
+ "run": "TD5_qwen",
+ "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+ "revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+ "family": "qwen",
+ "n_passes": 2776,
+ "expected": 2776,
+ "exit_codes": [
+  0,
+  0
+ ],
+ "secs_mean": 0.0994329535823734,
+ "n_tok_mean": 140.34582132564842,
+ "n_nan": 0,
+ "n_retry": 0,
+ "mass_median": 0.9948341846466064,
+ "mass_min": 0.9824990630149841,
+ "top_tokens": {
+  "No": 2389,
+  "Yes": 387
+ },
+ "logits_dtype": {
+  "torch.float32": 2776
+ },
+ "sd_s": 0.6203845281042476,
+ "yes_rate": 0.1394092219020173,
+ "determinism_max_abs_ds": 0.0
+}
+DONE /kaggle/working/sor_results_TD5_qwen.zip

@@ -1,0 +1,8 @@
+{
+ "stage": "SMOKE",
+ "kernel_hours": 0.10024858315785726,
+ "ngpu": 2,
+ "gpu_hours": 0.20049716843499077,
+ "torch": "2.11.0+cu130",
+ "transformers": "4.51.3"
+}

@@ -1,0 +1,17 @@
+[Parallel(n_jobs=8)]: Using backend LokyBackend with 8 concurrent workers.
+[Parallel(n_jobs=8)]: Done   4 out of  15 | elapsed:   19.5s remaining:   53.7s
+[Parallel(n_jobs=8)]: Done   8 out of  15 | elapsed:   20.3s remaining:   17.8s
+[Parallel(n_jobs=8)]: Done  12 out of  15 | elapsed:   23.6s remaining:    5.8s
+[Parallel(n_jobs=8)]: Done  15 out of  15 | elapsed:   24.7s finished
+arm                        ordered     pooled   shuffled
+seed                      2.000000   2.000000   2.000000
+val_auc                   0.759911   0.761169   0.761574
+epoch                    10.800000  20.200000  21.200000
+std                       0.752188   0.717626   0.717217
+pm                        0.609917   0.621924   0.624075
+std_reversed              0.643920        NaN        NaN
+std_permuted_mean_of_32   0.688292        NaN        NaN
+std_permuted_prob_avg     0.702990        NaN        NaN
+pm_reversed               0.568965        NaN        NaN
+pm_permuted_mean_of_32    0.587453        NaN        NaN
+pm_permuted_prob_avg      0.595706        NaN        NaN

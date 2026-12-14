@@ -1,0 +1,67 @@
+{
+ "model": "OpenGVLab/InternVL3-2B",
+ "revision": "899155015275a9b7338c7f4677e19c784e0e5a21",
+ "trust_remote_code": true,
+ "preprocessing": {
+  "canvas": "frozen 672x378 render with red box; person/scene crops from the frozen crop files (protocol D13, IV-01)",
+  "per_frame": "resize to 448x448, bicubic, ImageNet normalisation; one tile (max_num=1), no thumbnail",
+  "frames": "16 frames as 'Frame1: <image>' ... 'Frame16: <image>'",
+  "visual_tokens_per_frame": 256,
+  "visual_tokens_per_pass": 4096,
+  "precision": "fp16 with fp32 final norm and lm_head (D14); D12 fp32 retry (never triggered on val)",
+  "placement": "one copy per T4 ({'': 0}); two worker processes per kernel, jobs split by pedestrian (IV-07)"
+ },
+ "answer_token_ids": {
+  "Yes": [
+   9454
+  ],
+  "No": [
+   2753
+  ]
+ },
+ "score": "s = log P(Yes) - log P(No), mean over YN and NY answer orders",
+ "best_view": {
+  "walking": "person",
+  "looking": "person",
+  "crosswalk": "full",
+  "signal": "full",
+  "intersection": "full"
+ },
+ "tercile_edges_px": [
+  89.90999999999997,
+  132.35333333333335
+ ],
+ "t_balacc": 0.18269351153770308,
+ "U_frac": 0.3,
+ "combiners": {
+  "R2_sp1": {
+   "coef": [
+    0.9797532717353966,
+    1.8033004211283516
+   ],
+   "intercept": 1.9214035293126661
+  },
+  "R4_sp1": {
+   "coef": [
+    0.9552431155090835,
+    0.5253119874211831
+   ],
+   "intercept": 0.6059005095264358
+  },
+  "C1": {
+   "coef": [
+    0.933165921290644,
+    -0.17940218824353912
+   ],
+   "intercept": -0.1734657613465709
+  }
+ },
+ "perceived_control_rule": "2 if p_signal > 0.5 else (1 if p_crosswalk > 0.5 else 0)",
+ "note": "Frozen on val (Stage F). Never refit on test.",
+ "analysis_frozen_file": "internvl/study_2b/frozen.json",
+ "analysis_frozen_sha256": "bed3b9738935c9a2ea3bbf51fc0fcfeda84458ce34d30c86eaeba098041d118b",
+ "unchanged_from_qwen": "prompts, job texts, cue definitions, both answer orders, speed sentence (C1) and no-speed (C2), 3-level perceived-control rule, G and R1 models (fit on train), combiner form, U30 cut-off, estimands and slices, outcome rules, analysis code seeing_or_reasoning/src/analysis.py at 48b16c8",
+ "val_observations": [
+  "see freeze_addendum_2B.md section 3; recorded, not acted on"
+ ]
+}

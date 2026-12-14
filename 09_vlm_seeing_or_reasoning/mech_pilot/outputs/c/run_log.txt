@@ -1,0 +1,157 @@
+torch 2.11.0+cu130 GPU 0: Tesla T4 (UUID: GPU-bbbc754c-146e-c79c-786b-c69242f4dc65)
+GPU 1: Tesla T4 (UUID: GPU-bb160c0d-3536-484b-4d82-2109f7718e59)
+
+transformers 4.51.3 | stage C | gpus 2
+data gate passed: train 843 rows, frames /kaggle/input/datasets/siddheshnadkarni242/walk-pilot-s1/frames/frames
+data gate passed: train 843 rows, frames /kaggle/input/datasets/siddheshnadkarni242/walk-pilot-s1/frames/frames
+data gate passed: val 239 rows, frames /kaggle/input/datasets/siddheshnadkarni242/walk-pilot-s1v/frames/frames
+data gate passed: val 239 rows, frames /kaggle/input/datasets/siddheshnadkarni242/walk-pilot-s1v/frames/frames
+data gate passed: test 694 rows, frames /kaggle/input/datasets/siddheshnadkarni242/walk-pilot-test/frames/frames
+data gate passed: test 694 rows, frames /kaggle/input/datasets/siddheshnadkarni242/walk-pilot-test/frames/frames
+[gpu0] C site person@2 r_bar 111.66
+[gpu1] C site person@2 r_bar 111.66
+[gpu0] C val 1 3.8 min
+[gpu1] C val 1 3.9 min
+[gpu0] C val 2 4.4 min
+[gpu1] C val 2 4.5 min
+[gpu0] C val 3 5.0 min
+[gpu1] C val 3 5.1 min
+[gpu0] C val 4 5.6 min
+[gpu1] C val 4 5.7 min
+[gpu0] C val 5 6.2 min
+[gpu1] C val 5 6.3 min
+[gpu0] C val 6 6.8 min
+[gpu1] C val 6 6.9 min
+[gpu0] C val 7 7.4 min
+[gpu1] C val 7 7.5 min
+[gpu0] C val 8 8.0 min
+[gpu1] C val 8 8.2 min
+[gpu0] C val 9 8.6 min
+[gpu1] C val 9 8.8 min
+[gpu0] C val 10 9.2 min
+[gpu1] C val 10 9.4 min
+[gpu0] C val 11 9.8 min
+[gpu1] C val 11 10.0 min
+[gpu0] C val 12 10.4 min
+[gpu1] C val 12 10.6 min
+[gpu0] C val 13 11.0 min
+[gpu1] C val 13 11.2 min
+[gpu0] C val 14 11.6 min
+[gpu1] C val 14 11.8 min
+[gpu0] C val 15 12.2 min
+[gpu1] C val 15 12.5 min
+[gpu0] C val 16 12.8 min
+[gpu1] C val 16 13.1 min
+[gpu0] C val 17 13.4 min
+[gpu1] C val 17 13.7 min
+[gpu0] C val 18 14.0 min
+[gpu1] C val 18 14.3 min
+[gpu0] C val 19 14.6 min
+[gpu1] C val 19 14.9 min
+[gpu0] C val 20 15.2 min
+[gpu1] C val 20 15.5 min
+[gpu0] C val 21 15.8 min
+[gpu1] C val 21 16.1 min
+[gpu0] C val 22 16.4 min
+[gpu1] C val 22 16.8 min
+[gpu0] C val 23 17.0 min
+[gpu1] C val 23 17.4 min
+[gpu0] C val 24 17.6 min
+[gpu1] C val 24 18.0 min
+[gpu0] C val 25 18.2 min
+[gpu1] C val 25 18.6 min
+[gpu0] C val 26 18.8 min
+[gpu1] C val 26 19.2 min
+[gpu0] C val 27 19.4 min
+[gpu1] C val 27 19.8 min
+[gpu0] C val 28 20.0 min
+[gpu1] C val 28 20.4 min
+[gpu0] C val 29 20.6 min
+[gpu1] C val 29 21.1 min
+[gpu0] C val 30 21.2 min
+[gpu1] C val 30 21.7 min
+[gpu1] C alpha* = 2.0 shifts {'md|0.25': nan, 'lr|0.25': nan, 'md|0.5': nan, 'lr|0.5': nan, 'md|1.0': nan, 'lr|1.0': nan, 'md|2.0': nan, 'lr|2.0': nan}
+[gpu0] C alpha* = 2.0 shifts {'md|0.25': nan, 'lr|0.25': nan, 'md|0.5': nan, 'lr|0.5': nan, 'md|1.0': nan, 'lr|1.0': nan, 'md|2.0': nan, 'lr|2.0': nan}
+[gpu0] C test 1 22.2 min
+[gpu1] C test 1 22.2 min
+[gpu0] C test 2 22.7 min
+[gpu1] C test 2 22.7 min
+[gpu0] C test 3 23.2 min
+[gpu1] C test 3 23.3 min
+[gpu0] C test 4 23.7 min
+[gpu1] C test 4 23.8 min
+[gpu0] C test 5 24.2 min
+[gpu1] C test 5 24.3 min
+[gpu0] C test 6 24.7 min
+[gpu1] C test 6 24.8 min
+[gpu0] C test 7 25.2 min
+[gpu1] C test 7 25.4 min
+[gpu0] C test 8 25.7 min
+[gpu1] C test 8 25.9 min
+[gpu0] C test 9 26.2 min
+[gpu1] C test 9 26.4 min
+[gpu0] C test 10 26.7 min
+[gpu1] C test 10 27.0 min
+[gpu0] C test 11 27.2 min
+[gpu1] C test 11 27.5 min
+[gpu0] C test 12 27.7 min
+[gpu1] C test 12 28.0 min
+[gpu0] C test 13 28.2 min
+[gpu1] C test 13 28.5 min
+[gpu0] C test 14 28.7 min
+[gpu1] C test 14 29.0 min
+[gpu0] C test 15 29.2 min
+[gpu1] C test 15 29.6 min
+[gpu0] C test 16 29.7 min
+[gpu1] C test 16 30.1 min
+[gpu0] C test 17 30.3 min
+[gpu1] C test 17 30.6 min
+[gpu0] C test 18 30.8 min
+[gpu1] C test 18 31.1 min
+[gpu0] C test 19 31.3 min
+[gpu1] C test 19 31.7 min
+[gpu0] C test 20 31.8 min
+[gpu1] C test 20 32.2 min
+[gpu0] C test 21 32.3 min
+[gpu1] C test 21 32.7 min
+[gpu0] C test 22 32.8 min
+[gpu1] C test 22 33.2 min
+[gpu0] C test 23 33.3 min
+[gpu1] C test 23 33.7 min
+[gpu0] C test 24 33.8 min
+[gpu1] C test 24 34.3 min
+[gpu0] C test 25 34.3 min
+[gpu1] C test 25 34.8 min
+[gpu0] C test 26 34.8 min
+[gpu1] C test 26 35.3 min
+[gpu0] C test 27 35.4 min
+[gpu1] C test 27 35.8 min
+[gpu0] C test 28 35.9 min
+[gpu1] C test 28 36.4 min
+[gpu0] C test 29 36.4 min
+[gpu0] C test 30 36.9 min
+[gpu1] C test 29 36.9 min
+[gpu0] C test 31 37.4 min
+[gpu1] C test 30 37.4 min
+[gpu0] C test 32 37.9 min
+[gpu1] C test 31 37.9 min
+[gpu0] C test 33 38.4 min
+[gpu1] C test 32 38.4 min
+[gpu0] C test 34 38.9 min
+[gpu1] C test 33 39.0 min
+[gpu0] C test 35 39.4 min
+[gpu1] C test 34 39.5 min
+[gpu0] C test 36 39.9 min
+[gpu1] C test 35 40.0 min
+[gpu0] C test 37 40.4 min
+[gpu1] C test 36 40.5 min
+[gpu0] C test 38 41.0 min
+[gpu1] C test 37 41.1 min
+[gpu0] C test 39 41.5 min
+[gpu1] C test 38 41.6 min
+[gpu0] C test 40 42.0 min
+[gpu1] C test 39 42.1 min
+[gpu1] C test 40 42.6 min
+worker exit codes [0, 0]
+stage C wall 0.689 h, exit [0, 0]
+DONE

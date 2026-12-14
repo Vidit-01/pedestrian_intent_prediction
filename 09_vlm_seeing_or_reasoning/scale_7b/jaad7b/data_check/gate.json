@@ -1,0 +1,7 @@
+{
+ "samples_identical": true,
+ "frame_keys_identical": true,
+ "frame_mean_max_abs_diff": 0.0,
+ "validity_identical": true,
+ "n_frames": 6999
+}

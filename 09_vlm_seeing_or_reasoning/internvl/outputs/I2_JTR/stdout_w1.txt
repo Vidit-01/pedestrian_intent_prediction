@@ -1,0 +1,16 @@
+[w1] I2_JTR: 1110/2230 jobs, 111 peds; conds {'P': 1110}; views {'person': 444, 'full': 666}; GPUs ['GPU-d57607f3-a723-82c2-6e92-9885e88b6cd9', 'GPU-e74b00d8-aae0-f702-bfdd-d432c8048160']
+[w1] data: /kaggle/input/notebooks/sumeetnadkarni/pid-vlm-jaad-data/samples_jaad_all_S1.jsonl sha256 15227cd704bd0eaa rows 530
+[w1] torch 2.11.0+cu130 transformers 4.51.3
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797145596.777073     129 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+FlashAttention2 is not installed.
+[w1] loaded; params by device {'cuda:0': 685} template internvl2_5 num_image_token 256
+[w1] 1110 jobs to score, 0 already done
+[w1] 0/1110 0.0 min s=1.239 mass=1.000 top='Yes' 2.26s/pass
+[w1] 200/1110 9.0 min s=0.676 mass=1.000 top='Yes' 2.49s/pass
+[w1] 400/1110 17.9 min s=-6.449 mass=1.000 top='No' 2.49s/pass
+[w1] 600/1110 26.9 min s=-1.620 mass=1.000 top='No' 2.49s/pass
+[w1] 800/1110 35.9 min s=2.217 mass=1.000 top='Yes' 2.49s/pass
+[w1] 1000/1110 44.9 min s=-1.226 mass=1.000 top='No' 2.49s/pass
+[w1] determinism max |ds| = 0.0
+[w1] DONE

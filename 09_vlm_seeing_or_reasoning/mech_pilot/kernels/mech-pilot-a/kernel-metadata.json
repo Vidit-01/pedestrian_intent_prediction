@@ -1,0 +1,20 @@
+{
+ "id": "siddheshnadkarni242/mech-pilot-a",
+ "title": "mech-pilot-a",
+ "code_file": "mech-pilot-a.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": true,
+ "enable_gpu": true,
+ "enable_internet": true,
+ "dataset_sources": [
+  "siddheshnadkarni242/walk-pilot-s1",
+  "siddheshnadkarni242/walk-pilot-s1v",
+  "siddheshnadkarni242/walk-pilot-test",
+  "siddheshnadkarni242/mech-pilot-meta"
+ ],
+ "kernel_sources": [],
+ "competition_sources": [],
+ "model_sources": [],
+ "machine_shape": "NvidiaTeslaT4"
+}

@@ -1,0 +1,35 @@
+{
+ "chat": "<|im_start|>system\nYou are the perception module of a car with a front-facing camera.<|im_end|>\n<|im_start|>user\nFrame1: <image>\nFrame2: <image>\nFrame3: <image>\nFrame4: <image>\nFrame5: <image>\nFrame6: <image>\nFrame7: <image>\nFrame8: <image>\nFrame9: <image>\nFrame10: <image>\nFrame11: <image>\nFrame12: <image>\nFrame13: <image>\nFrame14: <image>\nFrame15: <image>\nFrame16: <image>\nThe pedestrian of interest is marked with a red box.\nOver the last 0.5 seconds, the car's speed changed from 18 km/h to 18 km/h.\nWill this pedestrian start crossing the road in front of the car within the next 2 seconds?\nOptions: Yes / No. Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+ "video_grid_thw": null,
+ "input_shapes": {
+  "input_ids": [
+   1,
+   4310
+  ],
+  "attention_mask": [
+   1,
+   4310
+  ],
+  "pixel_values": [
+   16,
+   3,
+   448,
+   448
+  ]
+ },
+ "token_ids": {
+  "Yes": [
+   9454
+  ],
+  "No": [
+   2753
+  ],
+  " Yes": [
+   7414
+  ],
+  " No": [
+   2308
+  ]
+ },
+ "n_tok": 4310
+}

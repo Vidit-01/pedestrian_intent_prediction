@@ -1,0 +1,1 @@
+{"id": "yashdave12/pid-vlm-sor-crops", "title": "pid-vlm-sor-crops", "code_file": "script.py", "language": "python", "kernel_type": "script", "is_private": true, "enable_gpu": false, "enable_internet": true, "dataset_sources": ["trnhuminhtr/pedestrian-intention-estimation-pie"], "kernel_sources": ["yashdave12/pid-vlm-pilot-data"], "competition_sources": [], "model_sources": []}

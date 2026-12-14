@@ -1,0 +1,146 @@
+630 runs
+[Parallel(n_jobs=8)]: Using backend LokyBackend with 8 concurrent workers.
+[Parallel(n_jobs=8)]: Done   2 tasks      | elapsed:   19.9s
+[Parallel(n_jobs=8)]: Done  56 tasks      | elapsed:   39.3s
+[Parallel(n_jobs=8)]: Done 146 tasks      | elapsed:  1.4min
+[Parallel(n_jobs=8)]: Done 272 tasks      | elapsed:  2.0min
+[Parallel(n_jobs=8)]: Done 434 tasks      | elapsed:  2.6min
+[Parallel(n_jobs=8)]: Done 630 out of 630 | elapsed:  4.3min finished
+{
+ "box": false,
+ "n_params": 32897,
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "grid": [
+  {
+   "wd": 0.001,
+   "p": 0.2
+  },
+  {
+   "wd": 0.001,
+   "p": 0.5
+  },
+  {
+   "wd": 0.01,
+   "p": 0.2
+  },
+  {
+   "wd": 0.01,
+   "p": 0.5
+  },
+  {
+   "wd": 0.1,
+   "p": 0.2
+  },
+  {
+   "wd": 0.1,
+   "p": 0.5
+  }
+ ],
+ "source_scores": {
+  "ENC": 0.7602556299452221,
+  "VIS@14": 0.7550821667681071,
+  "VIS@18": 0.7582809224318657,
+  "VIS@23": 0.7521471562859269,
+  "VIS@27": 0.7377358490566038,
+  "VIS@4": 0.7591600730371272,
+  "VIS@9": 0.7608845607628322
+ },
+ "per_source_arm": {
+  "ENC|ordered": {
+   "cfg": 4,
+   "val_auc_mean": 0.7801379590180565
+  },
+  "ENC|pooled": {
+   "cfg": 1,
+   "val_auc_mean": 0.7485494015013188
+  },
+  "ENC|shuffled": {
+   "cfg": 0,
+   "val_auc_mean": 0.7520795293162913
+  },
+  "VIS@14|ordered": {
+   "cfg": 1,
+   "val_auc_mean": 0.7564008926759992
+  },
+  "VIS@14|pooled": {
+   "cfg": 0,
+   "val_auc_mean": 0.7525664434976669
+  },
+  "VIS@14|shuffled": {
+   "cfg": 4,
+   "val_auc_mean": 0.7562791641306553
+  },
+  "VIS@18|ordered": {
+   "cfg": 0,
+   "val_auc_mean": 0.7551024548589977
+  },
+  "VIS@18|pooled": {
+   "cfg": 1,
+   "val_auc_mean": 0.7566240616757963
+  },
+  "VIS@18|shuffled": {
+   "cfg": 5,
+   "val_auc_mean": 0.7631162507608034
+  },
+  "VIS@23|ordered": {
+   "cfg": 5,
+   "val_auc_mean": 0.7467234733211605
+  },
+  "VIS@23|pooled": {
+   "cfg": 4,
+   "val_auc_mean": 0.7558734023128424
+  },
+  "VIS@23|shuffled": {
+   "cfg": 4,
+   "val_auc_mean": 0.7538445932237776
+  },
+  "VIS@27|ordered": {
+   "cfg": 5,
+   "val_auc_mean": 0.739622641509434
+  },
+  "VIS@27|pooled": {
+   "cfg": 1,
+   "val_auc_mean": 0.7349969567863665
+  },
+  "VIS@27|shuffled": {
+   "cfg": 0,
+   "val_auc_mean": 0.738587948874011
+  },
+  "VIS@4|ordered": {
+   "cfg": 3,
+   "val_auc_mean": 0.7704605396632177
+  },
+  "VIS@4|pooled": {
+   "cfg": 2,
+   "val_auc_mean": 0.7557313856766077
+  },
+  "VIS@4|shuffled": {
+   "cfg": 4,
+   "val_auc_mean": 0.7512882937715561
+  },
+  "VIS@9|ordered": {
+   "cfg": 5,
+   "val_auc_mean": 0.7599107324000812
+  },
+  "VIS@9|pooled": {
+   "cfg": 2,
+   "val_auc_mean": 0.7611685940353012
+  },
+  "VIS@9|shuffled": {
+   "cfg": 5,
+   "val_auc_mean": 0.7615743558531143
+  }
+ },
+ "source": "VIS@9",
+ "arm_cfg": {
+  "pooled": 2,
+  "ordered": 5,
+  "shuffled": 5
+ }
+}

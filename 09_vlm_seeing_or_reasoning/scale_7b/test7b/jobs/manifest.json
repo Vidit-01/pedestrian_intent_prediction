@@ -1,0 +1,65 @@
+{
+ "T7_D3a": {
+  "source": "seeing_or_reasoning/jobs/jobs_D3_test_a.jsonl",
+  "n": 4620,
+  "n_peds": 231,
+  "sha256": "5ee2f11f47bfdbf5600eef8cb9839a1a132f4e4b0a6d06683f0dcdea15f4605f",
+  "source_sha256": "272f2509e3c9a5241f7d8ba96ce6f1c59a52231563cdbe8302fe71d1d610e537",
+  "cap_h": 9.0,
+  "user": "yashdave12"
+ },
+ "T7_D3b": {
+  "source": "seeing_or_reasoning/jobs/jobs_D3_test_b.jsonl",
+  "n": 4620,
+  "n_peds": 231,
+  "sha256": "5cf59eba3f011ce3c19430518da5d2e15a5e016fc78ebbb2af645e68b1c54fcd",
+  "source_sha256": "5bae928f3ee709972599ed560cf7fed70d2fe8e2830e1510728900deebcdeb5e",
+  "cap_h": 9.0,
+  "user": "yashdave12"
+ },
+ "T7_C": {
+  "source": "seeing_or_reasoning/jobs/jobs_C_test.jsonl",
+  "n": 16656,
+  "n_peds": 694,
+  "sha256": "12980c114fd6e862b3eaa98016d76699a41894f654d7001b1d6045b5f5acebca",
+  "source_sha256": "340192a89904ffdecb87db61d1440ec6845f3000bc48f502567de2e3abf6c9ca",
+  "cap_h": 2.6,
+  "user": "siddheshnadkarni"
+ },
+ "T7_D3c": {
+  "source": "seeing_or_reasoning/jobs/jobs_D3_test_c.jsonl",
+  "n": 4640,
+  "n_peds": 232,
+  "sha256": "6a5567de99b5566527713d8303202f11fb8b5db8f069706b3d2ae0fed8eafc59",
+  "source_sha256": "e4959d08dc60bf1a2cb23936deb4453d7189c3c9e9a29f8682ac40b3adc6dfe4",
+  "cap_h": 9.0,
+  "user": "yashdave12"
+ },
+ "T7_R0": {
+  "source": "seeing_or_reasoning/jobs/jobs_R0_test.jsonl",
+  "n": 2776,
+  "n_peds": 694,
+  "sha256": "6b6914850eadc02b831de5352acdfdb0d1d82e7ef3ea69c3024b52909ea70374",
+  "source_sha256": "5c9e2a6db18de850968620b74d0b15d44becf72ab64a900a9f2b8f7f2f5d8845",
+  "cap_h": 4.52,
+  "user": "yashdave12"
+ },
+ "T7_R0r": {
+  "source": "seeing_or_reasoning/jobs/jobs_R0_test.jsonl",
+  "n": 710,
+  "n_peds": 178,
+  "sha256": "2839c61acb889a7be57f350ded296c6e06e08d0cb03c945e33306a5ad9833bfb",
+  "source_sha256": "5c9e2a6db18de850968620b74d0b15d44becf72ab64a900a9f2b8f7f2f5d8845",
+  "cap_h": 1.85,
+  "user": "siddheshnadkarni"
+ },
+ "T7_D5": {
+  "source": "scale_7b/val_rushabh/study7b/jobs/jobs_D5_test.jsonl",
+  "n": 2776,
+  "n_peds": 694,
+  "sha256": "90f3bd2035349afb98cccce01e13fb82f44cb64aa1d8696e04ac8480ca6f9448",
+  "source_sha256": "689424ed02c4a9ebda0d30273263fd0827db03d77c5dc7c785a7bb2232c02642",
+  "cap_h": 1.2,
+  "user": "rushabh26"
+ }
+}

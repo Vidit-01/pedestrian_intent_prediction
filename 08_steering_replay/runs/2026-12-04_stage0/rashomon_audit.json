@@ -1,0 +1,1811 @@
+{
+ "args": {
+  "synthetic": false,
+  "h8": "h8_trainval.npy",
+  "meta": "C:/Users/Siddhesh/OneDrive/Desktop/Sweden/Steer/steering_replay_project/runs/2026-12-04_stage0/meta.csv",
+  "label_col": "label",
+  "directions": "C:/Users/Siddhesh/OneDrive/Desktop/Sweden/Steer/steering_replay_project/runs/2026-12-04_stage0/r2_directions.npz",
+  "directions_meta": "C:/Users/Siddhesh/OneDrive/Desktop/Sweden/Steer/steering_replay_project/runs/2026-12-04_stage0/r2_directions_meta.json",
+  "nuisance": "C:/Users/Siddhesh/OneDrive/Desktop/Sweden/Steer/steering_replay_project/runs/2026-12-04_stage0/nuisance_raw_fields.npz",
+  "hf_model": "openai/clip-vit-base-patch16",
+  "start_layer": 8,
+  "pool": "roi_mean",
+  "edit_tokens": "roi",
+  "roi_json": "C:/Users/Siddhesh/OneDrive/Desktop/Sweden/Steer/steering_replay_project/runs/2026-12-04_stage0/rois_trainval.json",
+  "device": "cuda",
+  "eval_split": "val",
+  "eps": 0.01,
+  "n_boot": 8,
+  "wd": "1e-4,1e-3,1e-2",
+  "empirical": 50,
+  "alpha_frac": 0.05,
+  "n_random": 200,
+  "confounds": "action,box,vertical,context",
+  "bs": 32,
+  "seed": 0,
+  "out": "C:/Users/Siddhesh/OneDrive/Desktop/Sweden/Steer/steering_replay_project/runs/2026-12-04_stage0/rashomon_audit.json"
+ },
+ "geometry": {
+  "all": {
+   "n": 2,
+   "cos_median": 0.9591021801165427,
+   "cos_min": 0.9591021801165427,
+   "cos_q05": 0.9591021801165427,
+   "effective_rank": 1.0417334071055364
+  },
+  "A": {
+   "n": 3,
+   "cos_median": 0.9764893341612217,
+   "cos_min": 0.9604376283932984,
+   "cos_q05": 0.9620427989700907,
+   "effective_rank": 1.0330256220154512
+  },
+  "B": {
+   "n": 3,
+   "cos_median": 0.8514604427161891,
+   "cos_min": 0.8091226023951674,
+   "cos_q05": 0.8133563864272696,
+   "effective_rank": 1.182692728910733
+  },
+  "cross_fold_cos_median": 0.3082967316836946
+ },
+ "kill_flag": true,
+ "readouts": [
+  {
+   "name": "all|linear|wd0.01|b1",
+   "family": "all",
+   "kind": "linear",
+   "val_auroc": 0.88375
+  },
+  {
+   "name": "all|mlp|wd0.01|b1",
+   "family": "all",
+   "kind": "mlp",
+   "val_auroc": 0.8783928571428572
+  },
+  {
+   "name": "A|mlp|wd0.0001|b1",
+   "family": "A",
+   "kind": "mlp",
+   "val_auroc": 0.859107142857143
+  },
+  {
+   "name": "A|mlp|wd0.001|b1",
+   "family": "A",
+   "kind": "mlp",
+   "val_auroc": 0.8616071428571428
+  },
+  {
+   "name": "A|mlp|wd0.01|b1",
+   "family": "A",
+   "kind": "mlp",
+   "val_auroc": 0.8685714285714287
+  },
+  {
+   "name": "B|linear|wd0.01|b2",
+   "family": "B",
+   "kind": "linear",
+   "val_auroc": 0.8210714285714287
+  },
+  {
+   "name": "B|mlp|wd0.01|b2",
+   "family": "B",
+   "kind": "mlp",
+   "val_auroc": 0.8221428571428571
+  },
+  {
+   "name": "B|mlp|wd0.01|b3",
+   "family": "B",
+   "kind": "mlp",
+   "val_auroc": 0.8167857142857143
+  }
+ ],
+ "directions": {
+  "classmean_A": {
+   "built_on": "A",
+   "anchor": "A|mlp|wd0.01|b1",
+   "gradient_matched": {
+    "n_dims": 767,
+    "v_perp_norm": 0.989724073777586,
+    "cos_v_anchorgrad": 0.14299043238911918,
+    "self_eval_r_norm": 5.660834299174757e-15,
+    "per_evaluator": {
+     "all|linear|wd0.01|b1": {
+      "family": "all",
+      "cos": 0.037421039160273124,
+      "percentile": 84.98326424354413,
+      "p_one_sided": 0.1501673575645588,
+      "z": 1.0363668799210108,
+      "degenerate": false
+     },
+     "all|mlp|wd0.01|b1": {
+      "family": "all",
+      "cos": 0.06968030502863762,
+      "percentile": 97.32113541458577,
+      "p_one_sided": 0.026788645854142312,
+      "z": 1.929779662322622,
+      "degenerate": false
+     },
+     "A|mlp|wd0.0001|b1": {
+      "family": "A",
+      "cos": 0.06175429901717253,
+      "percentile": 95.6388354041718,
+      "p_one_sided": 0.04361164595828193,
+      "z": 1.7102707896492613,
+      "degenerate": false
+     },
+     "A|mlp|wd0.001|b1": {
+      "family": "A",
+      "cos": 0.08059690668211256,
+      "percentile": 98.72440937933732,
+      "p_one_sided": 0.01275590620662681,
+      "z": 2.2321123780576544,
+      "degenerate": false
+     },
+     "B|linear|wd0.01|b2": {
+      "family": "B",
+      "cos": 0.1316600003982854,
+      "percentile": 99.98732331184564,
+      "p_one_sided": 0.00012676688154356075,
+      "z": 3.646292750951339,
+      "degenerate": false
+     },
+     "B|mlp|wd0.01|b2": {
+      "family": "B",
+      "cos": 0.13807670460690893,
+      "percentile": 99.9938146754181,
+      "p_one_sided": 6.185324581908791e-05,
+      "z": 3.8240018651099597,
+      "degenerate": false
+     },
+     "B|mlp|wd0.01|b3": {
+      "family": "B",
+      "cos": 0.13557670212784642,
+      "percentile": 99.99178858576516,
+      "p_one_sided": 8.211414234837733e-05,
+      "z": 3.754764884332275,
+      "degenerate": false
+     }
+    },
+    "same_data_rashomon": {
+     "n_evaluators": 2,
+     "verdict_pass_rate_p05": 1.0,
+     "percentile_range": [
+      95.6388354041718,
+      98.72440937933732
+     ],
+     "caveat": "same training data as v -> shared sample noise; descriptive only"
+    },
+    "disjoint_consensus": {
+     "evaluator_family": "B",
+     "n_readouts": 3,
+     "cos": 0.1417342574838393,
+     "percentile": 99.99594913544588,
+     "p_one_sided": 4.050864554117073e-05,
+     "z": 3.925296931956596,
+     "degenerate": false
+    },
+    "disjoint_pass_rate_p05": 1.0
+   },
+   "gradient_and_nuisance_matched": {
+    "n_dims": 763,
+    "v_perp_norm": 0.6673560022604414,
+    "cos_v_anchorgrad": 0.14299043238911918,
+    "self_eval_r_norm": 4.11174091085776e-15,
+    "per_evaluator": {
+     "all|linear|wd0.01|b1": {
+      "family": "all",
+      "cos": 0.08265756801632665,
+      "percentile": 98.8839795017294,
+      "p_one_sided": 0.011160204982705979,
+      "z": 2.283204922676698,
+      "degenerate": false
+     },
+     "all|mlp|wd0.01|b1": {
+      "family": "all",
+      "cos": 0.10001656863948456,
+      "percentile": 99.71706298563895,
+      "p_one_sided": 0.00282937014361051,
+      "z": 2.762703129879134,
+      "degenerate": false
+     },
+     "A|mlp|wd0.0001|b1": {
+      "family": "A",
+      "cos": 0.06807409032717972,
+      "percentile": 96.99940695904503,
+      "p_one_sided": 0.030005930409549686,
+      "z": 1.8803734718042362,
+      "degenerate": false
+     },
+     "A|mlp|wd0.001|b1": {
+      "family": "A",
+      "cos": 0.060719310810293456,
+      "percentile": 95.3239980805737,
+      "p_one_sided": 0.04676001919426298,
+      "z": 1.6772164082569565,
+      "degenerate": false
+     },
+     "B|linear|wd0.01|b2": {
+      "family": "B",
+      "cos": 0.06516794160830106,
+      "percentile": 96.40888088993393,
+      "p_one_sided": 0.035911191100660766,
+      "z": 1.8000985106577416,
+      "degenerate": false
+     },
+     "B|mlp|wd0.01|b2": {
+      "family": "B",
+      "cos": 0.062352375821142086,
+      "percentile": 95.74931426124358,
+      "p_one_sided": 0.04250685738756421,
+      "z": 1.7223256724332772,
+      "degenerate": false
+     },
+     "B|mlp|wd0.01|b3": {
+      "family": "B",
+      "cos": 0.05916202325055048,
+      "percentile": 94.88731764571442,
+      "p_one_sided": 0.051126823542855804,
+      "z": 1.6342003032860717,
+      "degenerate": false
+     }
+    },
+    "same_data_rashomon": {
+     "n_evaluators": 2,
+     "verdict_pass_rate_p05": 1.0,
+     "percentile_range": [
+      95.3239980805737,
+      96.99940695904503
+     ],
+     "caveat": "same training data as v -> shared sample noise; descriptive only"
+    },
+    "disjoint_consensus": {
+     "evaluator_family": "B",
+     "n_readouts": 3,
+     "cos": 0.06542224591541407,
+     "percentile": 96.46408754978218,
+     "p_one_sided": 0.03535912450217826,
+     "z": 1.8071230198441677,
+     "degenerate": false
+    },
+    "disjoint_pass_rate_p05": 0.6666666666666666
+   },
+   "empirical_check": {
+    "alpha": 0.20534629821777345,
+    "n_controls": 50,
+    "effect_v": 0.34884967539045547,
+    "first_order_v": 0.3653607110079951,
+    "r2_first_order": 0.9982126527871307,
+    "ctrl_mean": 0.0947755251949032,
+    "ctrl_sd": 0.06713622199392649,
+    "empirical_percentile": 100.0,
+    "analytic_percentile": 99.9938146754181
+   }
+  },
+  "classmean_B": {
+   "built_on": "B",
+   "anchor": "B|mlp|wd0.01|b2",
+   "gradient_matched": {
+    "n_dims": 767,
+    "v_perp_norm": 0.9644338642672959,
+    "cos_v_anchorgrad": 0.26432430006825136,
+    "self_eval_r_norm": 9.323990985031125e-15,
+    "per_evaluator": {
+     "all|linear|wd0.01|b1": {
+      "family": "all",
+      "cos": 0.006087227652893968,
+      "percentile": 56.68739511634331,
+      "p_one_sided": 0.4331260488365669,
+      "z": 0.16858433842467818,
+      "degenerate": false
+     },
+     "all|mlp|wd0.01|b1": {
+      "family": "all",
+      "cos": 0.033217642392880435,
+      "percentile": 82.10329072974805,
+      "p_one_sided": 0.17896709270251943,
+      "z": 0.9199547948841658,
+      "degenerate": false
+     },
+     "A|mlp|wd0.0001|b1": {
+      "family": "A",
+      "cos": 0.04648580017782945,
+      "percentile": 90.09266528384339,
+      "p_one_sided": 0.09907334716156613,
+      "z": 1.287413304707839,
+      "degenerate": false
+     },
+     "A|mlp|wd0.001|b1": {
+      "family": "A",
+      "cos": 0.050429397491445725,
+      "percentile": 91.86657135246683,
+      "p_one_sided": 0.08133428647533159,
+      "z": 1.3966303049646418,
+      "degenerate": false
+     },
+     "A|mlp|wd0.01|b1": {
+      "family": "A",
+      "cos": 0.0389833690537653,
+      "percentile": 85.97037497983143,
+      "p_one_sided": 0.14029625020168568,
+      "z": 1.079635238936672,
+      "degenerate": false
+     },
+     "B|linear|wd0.01|b2": {
+      "family": "B",
+      "cos": 0.015845612166594625,
+      "percentile": 66.94658699151358,
+      "p_one_sided": 0.3305341300848641,
+      "z": 0.4388405028304463,
+      "degenerate": false
+     },
+     "B|mlp|wd0.01|b3": {
+      "family": "B",
+      "cos": 0.06611193287674173,
+      "percentile": 96.64621946381008,
+      "p_one_sided": 0.03353780536189921,
+      "z": 1.830954434684813,
+      "degenerate": false
+     }
+    },
+    "same_data_rashomon": {
+     "n_evaluators": 2,
+     "verdict_pass_rate_p05": 0.5,
+     "percentile_range": [
+      66.94658699151358,
+      96.64621946381008
+     ],
+     "caveat": "same training data as v -> shared sample noise; descriptive only"
+    },
+    "disjoint_consensus": {
+     "evaluator_family": "A",
+     "n_readouts": 3,
+     "cos": 0.04570153753375193,
+     "percentile": 89.7085177754055,
+     "p_one_sided": 0.10291482224594506,
+     "z": 1.2656933352008433,
+     "degenerate": false
+    },
+    "disjoint_pass_rate_p05": 0.0
+   },
+   "gradient_and_nuisance_matched": {
+    "n_dims": 763,
+    "v_perp_norm": 0.5122476486685923,
+    "cos_v_anchorgrad": 0.26432430006825136,
+    "self_eval_r_norm": 9.415006524851566e-15,
+    "per_evaluator": {
+     "all|linear|wd0.01|b1": {
+      "family": "all",
+      "cos": 0.03343640866449311,
+      "percentile": 82.19822090012786,
+      "p_one_sided": 0.17801779099872128,
+      "z": 0.9235956814543738,
+      "degenerate": false
+     },
+     "all|mlp|wd0.01|b1": {
+      "family": "all",
+      "cos": 0.03709695334130333,
+      "percentile": 84.70950624869853,
+      "p_one_sided": 0.1529049375130147,
+      "z": 1.0247089107248049,
+      "degenerate": false
+     },
+     "A|mlp|wd0.0001|b1": {
+      "family": "A",
+      "cos": -0.05399089470687459,
+      "percentile": 6.798309312344999,
+      "p_one_sided": 0.93201690687655,
+      "z": -1.4913610396824937,
+      "degenerate": false
+     },
+     "A|mlp|wd0.001|b1": {
+      "family": "A",
+      "cos": -0.066491027967781,
+      "percentile": 3.311436461846645,
+      "p_one_sided": 0.9668856353815336,
+      "z": -1.8366454035991637,
+      "degenerate": false
+     },
+     "A|mlp|wd0.01|b1": {
+      "family": "A",
+      "cos": -0.06852348077138583,
+      "percentile": 2.9168889655803034,
+      "p_one_sided": 0.970831110344197,
+      "z": -1.8927867389622124,
+      "degenerate": false
+     },
+     "B|linear|wd0.01|b2": {
+      "family": "B",
+      "cos": 0.005945645742790182,
+      "percentile": 56.51632731343346,
+      "p_one_sided": 0.43483672686566543,
+      "z": 0.1642333297992619,
+      "degenerate": false
+     },
+     "B|mlp|wd0.01|b3": {
+      "family": "B",
+      "cos": 0.04462838884143407,
+      "percentile": 89.10529822384383,
+      "p_one_sided": 0.10894701776156168,
+      "z": 1.232745646155056,
+      "degenerate": false
+     }
+    },
+    "same_data_rashomon": {
+     "n_evaluators": 2,
+     "verdict_pass_rate_p05": 0.0,
+     "percentile_range": [
+      56.51632731343346,
+      89.10529822384383
+     ],
+     "caveat": "same training data as v -> shared sample noise; descriptive only"
+    },
+    "disjoint_consensus": {
+     "evaluator_family": "A",
+     "n_readouts": 3,
+     "cos": -0.06356529046588351,
+     "percentile": 3.9554557480627506,
+     "p_one_sided": 0.9604454425193725,
+     "z": -1.755829352182399,
+     "degenerate": false
+    },
+    "disjoint_pass_rate_p05": 0.0
+   }
+  },
+  "random": {
+   "built_on": "A",
+   "anchor": "A|mlp|wd0.01|b1",
+   "gradient_matched": {
+    "n_dims": 767,
+    "v_perp_norm": 0.9998173829274613,
+    "cos_v_anchorgrad": -0.019110227525651505,
+    "self_eval_r_norm": 5.660834299174757e-15,
+    "per_evaluator": {
+     "all|linear|wd0.01|b1": {
+      "family": "all",
+      "cos": -0.04872788217345516,
+      "percentile": 8.867032285593478,
+      "p_one_sided": 0.9113296771440652,
+      "z": -1.3495072383471935,
+      "degenerate": false
+     },
+     "all|mlp|wd0.01|b1": {
+      "family": "all",
+      "cos": -0.06438935632119241,
+      "percentile": 3.7264301039419148,
+      "p_one_sided": 0.9627356989605809,
+      "z": -1.783248082045762,
+      "degenerate": false
+     },
+     "A|mlp|wd0.0001|b1": {
+      "family": "A",
+      "cos": 0.030902312986660012,
+      "percentile": 80.37796041016858,
+      "p_one_sided": 0.1962203958983142,
+      "z": 0.8558322914326472,
+      "degenerate": false
+     },
+     "A|mlp|wd0.001|b1": {
+      "family": "A",
+      "cos": 0.05150145722168812,
+      "percentile": 92.30473304241688,
+      "p_one_sided": 0.07695266957583113,
+      "z": 1.4263207470969859,
+      "degenerate": false
+     },
+     "B|linear|wd0.01|b2": {
+      "family": "B",
+      "cos": -0.10081950545279882,
+      "percentile": 0.25824141519402377,
+      "p_one_sided": 0.9974175858480597,
+      "z": -2.7921724956323697,
+      "degenerate": false
+     },
+     "B|mlp|wd0.01|b2": {
+      "family": "B",
+      "cos": -0.10012892045440276,
+      "percentile": 0.27404870684427624,
+      "p_one_sided": 0.9972595129315572,
+      "z": -2.77304690649406,
+      "degenerate": false
+     },
+     "B|mlp|wd0.01|b3": {
+      "family": "B",
+      "cos": -0.10182928050737212,
+      "percentile": 0.23660612624576233,
+      "p_one_sided": 0.9976339387375424,
+      "z": -2.820137978318409,
+      "degenerate": false
+     }
+    },
+    "same_data_rashomon": {
+     "n_evaluators": 2,
+     "verdict_pass_rate_p05": 0.0,
+     "percentile_range": [
+      80.37796041016858,
+      92.30473304241688
+     ],
+     "caveat": "same training data as v -> shared sample noise; descriptive only"
+    },
+    "disjoint_consensus": {
+     "evaluator_family": "B",
+     "n_readouts": 3,
+     "cos": -0.10588901918898488,
+     "percentile": 0.16518647076767054,
+     "p_one_sided": 0.9983481352923232,
+     "z": -2.9325714864510286,
+     "degenerate": false
+    },
+    "disjoint_pass_rate_p05": 0.0
+   },
+   "gradient_and_nuisance_matched": {
+    "n_dims": 763,
+    "v_perp_norm": 0.9976743768792049,
+    "cos_v_anchorgrad": -0.019110227525651505,
+    "self_eval_r_norm": 4.11174091085776e-15,
+    "per_evaluator": {
+     "all|linear|wd0.01|b1": {
+      "family": "all",
+      "cos": -0.05093531005379362,
+      "percentile": 7.9789659883120825,
+      "p_one_sided": 0.9202103401168792,
+      "z": -1.4069582912228265,
+      "degenerate": false
+     },
+     "all|mlp|wd0.01|b1": {
+      "family": "all",
+      "cos": -0.06941520357066494,
+      "percentile": 2.7565231104593657,
+      "p_one_sided": 0.9724347688954064,
+      "z": -1.917418311531284,
+      "degenerate": false
+     },
+     "A|mlp|wd0.0001|b1": {
+      "family": "A",
+      "cos": 0.026665043367601747,
+      "percentile": 76.91226414464735,
+      "p_one_sided": 0.23087735855352653,
+      "z": 0.7365539507316559,
+      "degenerate": false
+     },
+     "A|mlp|wd0.001|b1": {
+      "family": "A",
+      "cos": 0.045660958185629,
+      "percentile": 89.62888330546043,
+      "p_one_sided": 0.10371116694539573,
+      "z": 1.2612677460214015,
+      "degenerate": false
+     },
+     "B|linear|wd0.01|b2": {
+      "family": "B",
+      "cos": -0.11024582231907525,
+      "percentile": 0.11382317707149116,
+      "p_one_sided": 0.9988617682292851,
+      "z": -3.045260225581937,
+      "degenerate": false
+     },
+     "B|mlp|wd0.01|b2": {
+      "family": "B",
+      "cos": -0.10915787796713027,
+      "percentile": 0.12585590664090235,
+      "p_one_sided": 0.998741440933591,
+      "z": -3.0152085320761657,
+      "degenerate": false
+     },
+     "B|mlp|wd0.01|b3": {
+      "family": "B",
+      "cos": -0.11053374773903814,
+      "percentile": 0.11081974437151115,
+      "p_one_sided": 0.9988918025562848,
+      "z": -3.053213432432799,
+      "degenerate": false
+     }
+    },
+    "same_data_rashomon": {
+     "n_evaluators": 2,
+     "verdict_pass_rate_p05": 0.0,
+     "percentile_range": [
+      76.91226414464735,
+      89.62888330546043
+     ],
+     "caveat": "same training data as v -> shared sample noise; descriptive only"
+    },
+    "disjoint_consensus": {
+     "evaluator_family": "B",
+     "n_readouts": 3,
+     "cos": -0.11560941854919218,
+     "percentile": 0.06847227183149122,
+     "p_one_sided": 0.9993152772816851,
+     "z": -3.1934159191227183,
+     "degenerate": false
+    },
+    "disjoint_pass_rate_p05": 0.0
+   },
+   "empirical_check": {
+    "alpha": 0.20534629821777345,
+    "n_controls": 50,
+    "effect_v": -0.20970432096057467,
+    "first_order_v": -0.2122381609685628,
+    "r2_first_order": 0.9986712132971195,
+    "ctrl_mean": -0.009330040873752702,
+    "ctrl_sd": 0.06861556267403288,
+    "empirical_percentile": 2.0,
+    "analytic_percentile": 0.27404870684427624
+   }
+  },
+  "anchor_gradient_all": {
+   "built_on": "all",
+   "anchor": "all|linear|wd0.01|b1",
+   "gradient_matched": {
+    "n_dims": 767,
+    "v_perp_norm": 1.1694050308423348e-16,
+    "cos_v_anchorgrad": 1.0000000000000002,
+    "note": "v lies inside the matched subspace: controls == v, test undefined"
+   },
+   "gradient_and_nuisance_matched": {
+    "n_dims": 763,
+    "v_perp_norm": 1.206328193942219e-16,
+    "cos_v_anchorgrad": 1.0000000000000002,
+    "note": "v lies inside the matched subspace: controls == v, test undefined"
+   }
+  },
+  "v": {
+   "built_on": "all",
+   "anchor": "all|linear|wd0.01|b1",
+   "gradient_matched": {
+    "n_dims": 767,
+    "v_perp_norm": 0.9931697462341922,
+    "cos_v_anchorgrad": 0.11667842630542354,
+    "self_eval_r_norm": 2.4816859884507078e-15,
+    "per_evaluator": {
+     "all|mlp|wd0.01|b1": {
+      "family": "all",
+      "cos": 0.04034675412314905,
+      "percentile": 86.7950574855037,
+      "p_one_sided": 0.13204942514496298,
+      "z": 1.1173938678308732,
+      "degenerate": false
+     },
+     "A|mlp|wd0.0001|b1": {
+      "family": "A",
+      "cos": 0.039578011316625326,
+      "percentile": 86.33425796251638,
+      "p_one_sided": 0.1366574203748363,
+      "z": 1.096103716575413,
+      "degenerate": false
+     },
+     "A|mlp|wd0.001|b1": {
+      "family": "A",
+      "cos": 0.03906560091140165,
+      "percentile": 86.02108323396159,
+      "p_one_sided": 0.13978916766038407,
+      "z": 1.0819126308969456,
+      "degenerate": false
+     },
+     "A|mlp|wd0.01|b1": {
+      "family": "A",
+      "cos": 0.03546366362431606,
+      "percentile": 83.68283171623129,
+      "p_one_sided": 0.16317168283768713,
+      "z": 0.9821578247329577,
+      "degenerate": false
+     },
+     "B|linear|wd0.01|b2": {
+      "family": "B",
+      "cos": 0.047977841436452034,
+      "percentile": 90.79440094663016,
+      "p_one_sided": 0.0920559905336984,
+      "z": 1.328735036509282,
+      "degenerate": false
+     },
+     "B|mlp|wd0.01|b2": {
+      "family": "B",
+      "cos": 0.06151642153485167,
+      "percentile": 95.57748815770124,
+      "p_one_sided": 0.0442251184229876,
+      "z": 1.7036828287136905,
+      "degenerate": false
+     },
+     "B|mlp|wd0.01|b3": {
+      "family": "B",
+      "cos": 0.07320838190517945,
+      "percentile": 97.87314944002577,
+      "p_one_sided": 0.02126850559974225,
+      "z": 2.027488921785005,
+      "degenerate": false
+     }
+    },
+    "same_data_rashomon": {
+     "n_evaluators": 1,
+     "verdict_pass_rate_p05": 0.0,
+     "percentile_range": [
+      86.7950574855037,
+      86.7950574855037
+     ],
+     "caveat": "same training data as v -> shared sample noise; descriptive only"
+    },
+    "disjoint_consensus": "v built on all train data: no disjoint readouts exist"
+   },
+   "gradient_and_nuisance_matched": {
+    "n_dims": 763,
+    "v_perp_norm": 0.7693060150745715,
+    "cos_v_anchorgrad": 0.11667842630542354,
+    "self_eval_r_norm": 2.538755752398439e-15,
+    "per_evaluator": {
+     "all|mlp|wd0.01|b1": {
+      "family": "all",
+      "cos": 0.010993187540523908,
+      "percentile": 61.91958154740329,
+      "p_one_sided": 0.3808041845259671,
+      "z": 0.3036588241197055,
+      "degenerate": false
+     },
+     "A|mlp|wd0.0001|b1": {
+      "family": "A",
+      "cos": -0.025914388301032022,
+      "percentile": 23.723184856556156,
+      "p_one_sided": 0.7627681514344384,
+      "z": -0.7158190152096517,
+      "degenerate": false
+     },
+     "A|mlp|wd0.001|b1": {
+      "family": "A",
+      "cos": -0.03333858925522977,
+      "percentile": 17.872265002860637,
+      "p_one_sided": 0.8212773499713937,
+      "z": -0.9208936692596856,
+      "degenerate": false
+     },
+     "A|mlp|wd0.01|b1": {
+      "family": "A",
+      "cos": -0.039474804282839934,
+      "percentile": 13.791306692293468,
+      "p_one_sided": 0.8620869330770653,
+      "z": -1.0903909904834959,
+      "degenerate": false
+     },
+     "B|linear|wd0.01|b2": {
+      "family": "B",
+      "cos": 0.0021036891136960944,
+      "percentile": 52.31463880743803,
+      "p_one_sided": 0.4768536119256197,
+      "z": 0.0581090571068287,
+      "degenerate": false
+     },
+     "B|mlp|wd0.01|b2": {
+      "family": "B",
+      "cos": 0.003554584078647874,
+      "percentile": 53.90696244680265,
+      "p_one_sided": 0.46093037553197347,
+      "z": 0.09818633745471422,
+      "degenerate": false
+     },
+     "B|mlp|wd0.01|b3": {
+      "family": "B",
+      "cos": 0.01949220169517823,
+      "percentile": 70.46921843048956,
+      "p_one_sided": 0.29530781569510434,
+      "z": 0.5384224570392319,
+      "degenerate": false
+     }
+    },
+    "same_data_rashomon": {
+     "n_evaluators": 1,
+     "verdict_pass_rate_p05": 0.0,
+     "percentile_range": [
+      61.91958154740329,
+      61.91958154740329
+     ],
+     "caveat": "same training data as v -> shared sample noise; descriptive only"
+    },
+    "disjoint_consensus": "v built on all train data: no disjoint readouts exist"
+   }
+  },
+  "v_s": {
+   "built_on": "all",
+   "anchor": "all|linear|wd0.01|b1",
+   "gradient_matched": {
+    "n_dims": 767,
+    "v_perp_norm": 0.9951106288235808,
+    "cos_v_anchorgrad": 0.09876657532960133,
+    "self_eval_r_norm": 2.4816859884507078e-15,
+    "per_evaluator": {
+     "all|mlp|wd0.01|b1": {
+      "family": "all",
+      "cos": 0.053805262246675534,
+      "percentile": 93.1854439289108,
+      "p_one_sided": 0.06814556071089206,
+      "z": 1.4901240855202347,
+      "degenerate": false
+     },
+     "A|mlp|wd0.0001|b1": {
+      "family": "A",
+      "cos": 0.024623842278947292,
+      "percentile": 75.218691331994,
+      "p_one_sided": 0.24781308668006008,
+      "z": 0.6819515215759021,
+      "degenerate": false
+     },
+     "A|mlp|wd0.001|b1": {
+      "family": "A",
+      "cos": 0.02784771452421181,
+      "percentile": 77.95371392044441,
+      "p_one_sided": 0.22046286079555588,
+      "z": 0.7712359053093106,
+      "degenerate": false
+     },
+     "A|mlp|wd0.01|b1": {
+      "family": "A",
+      "cos": 0.031809912320368026,
+      "percentile": 81.06594618905629,
+      "p_one_sided": 0.18934053810943707,
+      "z": 0.8809680415561212,
+      "degenerate": false
+     },
+     "B|linear|wd0.01|b2": {
+      "family": "B",
+      "cos": 0.030418842359034907,
+      "percentile": 80.00537976404839,
+      "p_one_sided": 0.1999462023595161,
+      "z": 0.8424426860895329,
+      "degenerate": false
+     },
+     "B|mlp|wd0.01|b2": {
+      "family": "B",
+      "cos": 0.041636758488123045,
+      "percentile": 87.54405320482995,
+      "p_one_sided": 0.12455946795170048,
+      "z": 1.1531202353720473,
+      "degenerate": false
+     },
+     "B|mlp|wd0.01|b3": {
+      "family": "B",
+      "cos": 0.038772858583453515,
+      "percentile": 85.83999619632144,
+      "p_one_sided": 0.14160003803678567,
+      "z": 1.073805200963292,
+      "degenerate": false
+     }
+    },
+    "same_data_rashomon": {
+     "n_evaluators": 1,
+     "verdict_pass_rate_p05": 0.0,
+     "percentile_range": [
+      93.1854439289108,
+      93.1854439289108
+     ],
+     "caveat": "same training data as v -> shared sample noise; descriptive only"
+    },
+    "disjoint_consensus": "v built on all train data: no disjoint readouts exist"
+   },
+   "gradient_and_nuisance_matched": {
+    "n_dims": 763,
+    "v_perp_norm": 0.6577410412957566,
+    "cos_v_anchorgrad": 0.09876657532960133,
+    "self_eval_r_norm": 2.538755752398439e-15,
+    "per_evaluator": {
+     "all|mlp|wd0.01|b1": {
+      "family": "all",
+      "cos": 0.08059856306939711,
+      "percentile": 98.70519435993634,
+      "p_one_sided": 0.012948056400636565,
+      "z": 2.226330151939231,
+      "degenerate": false
+     },
+     "A|mlp|wd0.0001|b1": {
+      "family": "A",
+      "cos": -0.007064123802807806,
+      "percentile": 42.27203533408637,
+      "p_one_sided": 0.5772796466591363,
+      "z": -0.19512843927107346,
+      "degenerate": false
+     },
+     "A|mlp|wd0.001|b1": {
+      "family": "A",
+      "cos": -0.010409375236578863,
+      "percentile": 38.69575671177959,
+      "p_one_sided": 0.6130424328822042,
+      "z": -0.28753249523929053,
+      "degenerate": false
+     },
+     "A|mlp|wd0.01|b1": {
+      "family": "A",
+      "cos": -0.014309593050297234,
+      "percentile": 34.645922199979,
+      "p_one_sided": 0.65354077800021,
+      "z": -0.39526608486092335,
+      "degenerate": false
+     },
+     "B|linear|wd0.01|b2": {
+      "family": "B",
+      "cos": 0.018239427554363388,
+      "percentile": 69.2645885169113,
+      "p_one_sided": 0.3073541148308869,
+      "z": 0.503817760168093,
+      "degenerate": false
+     },
+     "B|mlp|wd0.01|b2": {
+      "family": "B",
+      "cos": 0.01969830655552183,
+      "percentile": 70.66530721716838,
+      "p_one_sided": 0.2933469278283163,
+      "z": 0.5441155791938922,
+      "degenerate": false
+     },
+     "B|mlp|wd0.01|b3": {
+      "family": "B",
+      "cos": 0.015858738840008633,
+      "percentile": 66.9181461190578,
+      "p_one_sided": 0.330818538809422,
+      "z": 0.4380572941584714,
+      "degenerate": false
+     }
+    },
+    "same_data_rashomon": {
+     "n_evaluators": 1,
+     "verdict_pass_rate_p05": 1.0,
+     "percentile_range": [
+      98.70519435993634,
+      98.70519435993634
+     ],
+     "caveat": "same training data as v -> shared sample noise; descriptive only"
+    },
+    "disjoint_consensus": "v built on all train data: no disjoint readouts exist"
+   }
+  },
+  "v_w": {
+   "built_on": "all",
+   "anchor": "all|linear|wd0.01|b1",
+   "gradient_matched": {
+    "n_dims": 767,
+    "v_perp_norm": 0.9999608375598136,
+    "cos_v_anchorgrad": -0.008850047834688051,
+    "self_eval_r_norm": 2.4816859884507078e-15,
+    "per_evaluator": {
+     "all|mlp|wd0.01|b1": {
+      "family": "all",
+      "cos": -0.02504258880625173,
+      "percentile": 24.416141147736614,
+      "p_one_sided": 0.7558385885226339,
+      "z": -0.6935486081806209,
+      "degenerate": false
+     },
+     "A|mlp|wd0.0001|b1": {
+      "family": "A",
+      "cos": -0.025471982483077363,
+      "percentile": 24.04471686545356,
+      "p_one_sided": 0.7595528313454645,
+      "z": -0.7054405650876333,
+      "degenerate": false
+     },
+     "A|mlp|wd0.001|b1": {
+      "family": "A",
+      "cos": -0.024993455289384202,
+      "percentile": 24.458837490762956,
+      "p_one_sided": 0.7554116250923704,
+      "z": -0.692187866984807,
+      "degenerate": false
+     },
+     "A|mlp|wd0.01|b1": {
+      "family": "A",
+      "cos": -0.019918096350864986,
+      "percentile": 29.076814572403816,
+      "p_one_sided": 0.7092318542759619,
+      "z": -0.5516269946620411,
+      "degenerate": false
+     },
+     "B|linear|wd0.01|b2": {
+      "family": "B",
+      "cos": 0.0005812880434574635,
+      "percentile": 50.641586791300575,
+      "p_one_sided": 0.49358413208699425,
+      "z": 0.01609863567265521,
+      "degenerate": false
+     },
+     "B|mlp|wd0.01|b2": {
+      "family": "B",
+      "cos": -0.007399296189109442,
+      "percentile": 41.88938394174681,
+      "p_one_sided": 0.5811061605825318,
+      "z": -0.20492176799995654,
+      "degenerate": false
+     },
+     "B|mlp|wd0.01|b3": {
+      "family": "B",
+      "cos": -0.005599687517368783,
+      "percentile": 43.84376437738269,
+      "p_one_sided": 0.5615623562261731,
+      "z": -0.15508202901722304,
+      "degenerate": false
+     }
+    },
+    "same_data_rashomon": {
+     "n_evaluators": 1,
+     "verdict_pass_rate_p05": 0.0,
+     "percentile_range": [
+      24.416141147736614,
+      24.416141147736614
+     ],
+     "caveat": "same training data as v -> shared sample noise; descriptive only"
+    },
+    "disjoint_consensus": "v built on all train data: no disjoint readouts exist"
+   },
+   "gradient_and_nuisance_matched": {
+    "n_dims": 763,
+    "v_perp_norm": 0.728216840378831,
+    "cos_v_anchorgrad": -0.008850047834688051,
+    "self_eval_r_norm": 2.538755752398439e-15,
+    "per_evaluator": {
+     "all|mlp|wd0.01|b1": {
+      "family": "all",
+      "cos": -0.09598584655037125,
+      "percentile": 0.3966716618068086,
+      "p_one_sided": 0.9960332833819319,
+      "z": -2.6513646918308784,
+      "degenerate": false
+     },
+     "A|mlp|wd0.0001|b1": {
+      "family": "A",
+      "cos": -0.03349761809573629,
+      "percentile": 17.757762416608337,
+      "p_one_sided": 0.8224223758339166,
+      "z": -0.9252864361920533,
+      "degenerate": false
+     },
+     "A|mlp|wd0.001|b1": {
+      "family": "A",
+      "cos": -0.03145373549110044,
+      "percentile": 19.26452055954578,
+      "p_one_sided": 0.8073547944045423,
+      "z": -0.8688293816685512,
+      "degenerate": false
+     },
+     "A|mlp|wd0.01|b1": {
+      "family": "A",
+      "cos": -0.012037459250495904,
+      "percentile": 36.98731827349514,
+      "p_one_sided": 0.6301268172650486,
+      "z": -0.3325041720538369,
+      "degenerate": false
+     },
+     "B|linear|wd0.01|b2": {
+      "family": "B",
+      "cos": -0.048611354984757,
+      "percentile": 8.975939702555113,
+      "p_one_sided": 0.9102406029744489,
+      "z": -1.342764947757219,
+      "degenerate": false
+     },
+     "B|mlp|wd0.01|b2": {
+      "family": "B",
+      "cos": -0.04925631918947247,
+      "percentile": 8.690417926764233,
+      "p_one_sided": 0.9130958207323576,
+      "z": -1.3605804422424397,
+      "degenerate": false
+     },
+     "B|mlp|wd0.01|b3": {
+      "family": "B",
+      "cos": -0.03881793982238698,
+      "percentile": 14.195069761864318,
+      "p_one_sided": 0.8580493023813568,
+      "z": -1.072246781724035,
+      "degenerate": false
+     }
+    },
+    "same_data_rashomon": {
+     "n_evaluators": 1,
+     "verdict_pass_rate_p05": 0.0,
+     "percentile_range": [
+      0.3966716618068086,
+      0.3966716618068086
+     ],
+     "caveat": "same training data as v -> shared sample noise; descriptive only"
+    },
+    "disjoint_consensus": "v built on all train data: no disjoint readouts exist"
+   }
+  },
+  "d_action_r2": {
+   "built_on": "all",
+   "anchor": "all|linear|wd0.01|b1",
+   "gradient_matched": {
+    "n_dims": 767,
+    "v_perp_norm": 0.999809274803104,
+    "cos_v_anchorgrad": 0.019529823800821793,
+    "self_eval_r_norm": 2.4816859884507078e-15,
+    "per_evaluator": {
+     "all|mlp|wd0.01|b1": {
+      "family": "all",
+      "cos": -0.038217821058949,
+      "percentile": 14.507681472519124,
+      "p_one_sided": 0.8549231852748087,
+      "z": -1.0584335672401832,
+      "degenerate": false
+     },
+     "A|mlp|wd0.0001|b1": {
+      "family": "A",
+      "cos": -0.11286286697599963,
+      "percentile": 0.08661281488400187,
+      "p_one_sided": 0.99913387185116,
+      "z": -3.1257105609999076,
+      "degenerate": false
+     },
+     "A|mlp|wd0.001|b1": {
+      "family": "A",
+      "cos": -0.11023362958162022,
+      "percentile": 0.11095121061805646,
+      "p_one_sided": 0.9988904878938194,
+      "z": -3.0528944496323382,
+      "degenerate": false
+     },
+     "A|mlp|wd0.01|b1": {
+      "family": "A",
+      "cos": -0.11192824838020056,
+      "percentile": 0.09463869177073751,
+      "p_one_sided": 0.9990536130822927,
+      "z": -3.0998265187664487,
+      "degenerate": false
+     },
+     "B|linear|wd0.01|b2": {
+      "family": "B",
+      "cos": -0.029057053783166063,
+      "percentile": 21.066647347203528,
+      "p_one_sided": 0.7893335265279647,
+      "z": -0.8047282717078086,
+      "degenerate": false
+     },
+     "B|mlp|wd0.01|b2": {
+      "family": "B",
+      "cos": -0.05783036324626684,
+      "percentile": 5.46472800331101,
+      "p_one_sided": 0.9453527199668899,
+      "z": -1.601598311194382,
+      "degenerate": false
+     },
+     "B|mlp|wd0.01|b3": {
+      "family": "B",
+      "cos": -0.05869966289003107,
+      "percentile": 5.202964045479259,
+      "p_one_sided": 0.9479703595452074,
+      "z": -1.6256733604111018,
+      "degenerate": false
+     }
+    },
+    "same_data_rashomon": {
+     "n_evaluators": 1,
+     "verdict_pass_rate_p05": 0.0,
+     "percentile_range": [
+      14.507681472519124,
+      14.507681472519124
+     ],
+     "caveat": "same training data as v -> shared sample noise; descriptive only"
+    },
+    "disjoint_consensus": "v built on all train data: no disjoint readouts exist"
+   },
+   "gradient_and_nuisance_matched": {
+    "n_dims": 763,
+    "v_perp_norm": 0.2388701966965588,
+    "cos_v_anchorgrad": 0.019529823800821793,
+    "self_eval_r_norm": 2.538755752398439e-15,
+    "per_evaluator": {
+     "all|mlp|wd0.01|b1": {
+      "family": "all",
+      "cos": -0.027890003883892362,
+      "percentile": 22.07144440102064,
+      "p_one_sided": 0.7792855559897937,
+      "z": -0.7703903670211707,
+      "degenerate": false
+     },
+     "A|mlp|wd0.0001|b1": {
+      "family": "A",
+      "cos": -0.08427220212231522,
+      "percentile": 0.9912029362916628,
+      "p_one_sided": 0.9900879706370834,
+      "z": -2.3278050800196604,
+      "degenerate": false
+     },
+     "A|mlp|wd0.001|b1": {
+      "family": "A",
+      "cos": -0.07830751727076879,
+      "percentile": 1.522285328206149,
+      "p_one_sided": 0.9847771467179385,
+      "z": -2.16304584330251,
+      "degenerate": false
+     },
+     "A|mlp|wd0.01|b1": {
+      "family": "A",
+      "cos": -0.05894984976409629,
+      "percentile": 5.174607256306516,
+      "p_one_sided": 0.9482539274369348,
+      "z": -1.6283395507819818,
+      "degenerate": false
+     },
+     "B|linear|wd0.01|b2": {
+      "family": "B",
+      "cos": 0.093932253498604,
+      "percentile": 99.53093054909542,
+      "p_one_sided": 0.004690694509045801,
+      "z": 2.5946394109220146,
+      "degenerate": false
+     },
+     "B|mlp|wd0.01|b2": {
+      "family": "B",
+      "cos": 0.05388871886897517,
+      "percentile": 93.16451724361593,
+      "p_one_sided": 0.0683548275638407,
+      "z": 1.4885386922354398,
+      "degenerate": false
+     },
+     "B|mlp|wd0.01|b3": {
+      "family": "B",
+      "cos": 0.02467877325945459,
+      "percentile": 75.21027571345653,
+      "p_one_sided": 0.24789724286543469,
+      "z": 0.6816882947787564,
+      "degenerate": false
+     }
+    },
+    "same_data_rashomon": {
+     "n_evaluators": 1,
+     "verdict_pass_rate_p05": 0.0,
+     "percentile_range": [
+      22.07144440102064,
+      22.07144440102064
+     ],
+     "caveat": "same training data as v -> shared sample noise; descriptive only"
+    },
+    "disjoint_consensus": "v built on all train data: no disjoint readouts exist"
+   }
+  },
+  "d_context_r2": {
+   "built_on": "all",
+   "anchor": "all|linear|wd0.01|b1",
+   "gradient_matched": {
+    "n_dims": 767,
+    "v_perp_norm": 0.9991690901746675,
+    "cos_v_anchorgrad": 0.040756953266006375,
+    "self_eval_r_norm": 2.4816859884507078e-15,
+    "per_evaluator": {
+     "all|mlp|wd0.01|b1": {
+      "family": "all",
+      "cos": 0.09510914353858145,
+      "percentile": 99.58231516767131,
+      "p_one_sided": 0.004176848323286908,
+      "z": 2.6340253652197028,
+      "degenerate": false
+     },
+     "A|mlp|wd0.0001|b1": {
+      "family": "A",
+      "cos": 0.07350984829582782,
+      "percentile": 97.91550507052295,
+      "p_one_sided": 0.020844949294770432,
+      "z": 2.0358379625836633,
+      "degenerate": false
+     },
+     "A|mlp|wd0.001|b1": {
+      "family": "A",
+      "cos": 0.08873968923066783,
+      "percentile": 99.30546117647872,
+      "p_one_sided": 0.006945388235212846,
+      "z": 2.4576248259503464,
+      "degenerate": false
+     },
+     "A|mlp|wd0.01|b1": {
+      "family": "A",
+      "cos": 0.0697072397366688,
+      "percentile": 97.32576365736003,
+      "p_one_sided": 0.026742363426399685,
+      "z": 1.9305256127278019,
+      "degenerate": false
+     },
+     "B|linear|wd0.01|b2": {
+      "family": "B",
+      "cos": 0.14195930777726626,
+      "percentile": 99.9960546061344,
+      "p_one_sided": 3.945393865600888e-05,
+      "z": 3.9315296469120855,
+      "degenerate": false
+     },
+     "B|mlp|wd0.01|b2": {
+      "family": "B",
+      "cos": 0.13449090429442664,
+      "percentile": 99.99072718426049,
+      "p_one_sided": 9.272815739513884e-05,
+      "z": 3.7246939686629728,
+      "degenerate": false
+     },
+     "B|mlp|wd0.01|b3": {
+      "family": "B",
+      "cos": 0.09994447590039217,
+      "percentile": 99.7215844671506,
+      "p_one_sided": 0.0027841553284939646,
+      "z": 2.7679387579431958,
+      "degenerate": false
+     }
+    },
+    "same_data_rashomon": {
+     "n_evaluators": 1,
+     "verdict_pass_rate_p05": 1.0,
+     "percentile_range": [
+      99.58231516767131,
+      99.58231516767131
+     ],
+     "caveat": "same training data as v -> shared sample noise; descriptive only"
+    },
+    "disjoint_consensus": "v built on all train data: no disjoint readouts exist"
+   },
+   "gradient_and_nuisance_matched": {
+    "n_dims": 763,
+    "v_perp_norm": 0.6737778861530498,
+    "cos_v_anchorgrad": 0.040756953266006375,
+    "self_eval_r_norm": 2.538755752398439e-15,
+    "per_evaluator": {
+     "all|mlp|wd0.01|b1": {
+      "family": "all",
+      "cos": -0.009164655177333832,
+      "percentile": 40.01701749641826,
+      "p_one_sided": 0.5998298250358174,
+      "z": -0.25315027187093136,
+      "degenerate": false
+     },
+     "A|mlp|wd0.0001|b1": {
+      "family": "A",
+      "cos": 0.048518493962546504,
+      "percentile": 90.98238462905238,
+      "p_one_sided": 0.09017615370947629,
+      "z": 1.3401998983839551,
+      "degenerate": false
+     },
+     "A|mlp|wd0.001|b1": {
+      "family": "A",
+      "cos": 0.05120864058660912,
+      "percentile": 92.13256908045588,
+      "p_one_sided": 0.07867430919544116,
+      "z": 1.4145083514655732,
+      "degenerate": false
+     },
+     "A|mlp|wd0.01|b1": {
+      "family": "A",
+      "cos": 0.038238810738760814,
+      "percentile": 85.4423870320422,
+      "p_one_sided": 0.145576129679578,
+      "z": 1.0562498148844188,
+      "degenerate": false
+     },
+     "B|linear|wd0.01|b2": {
+      "family": "B",
+      "cos": 0.0430443270922226,
+      "percentile": 88.26564817269367,
+      "p_one_sided": 0.11734351827306322,
+      "z": 1.1889899723502193,
+      "degenerate": false
+     },
+     "B|mlp|wd0.01|b2": {
+      "family": "B",
+      "cos": 0.030278381047249923,
+      "percentile": 79.83472673708975,
+      "p_one_sided": 0.20165273262910244,
+      "z": 0.8363632068645771,
+      "degenerate": false
+     },
+     "B|mlp|wd0.01|b3": {
+      "family": "B",
+      "cos": -0.01095036627576794,
+      "percentile": 38.12545206814397,
+      "p_one_sided": 0.6187454793185603,
+      "z": -0.302475995676619,
+      "degenerate": false
+     }
+    },
+    "same_data_rashomon": {
+     "n_evaluators": 1,
+     "verdict_pass_rate_p05": 0.0,
+     "percentile_range": [
+      40.01701749641826,
+      40.01701749641826
+     ],
+     "caveat": "same training data as v -> shared sample noise; descriptive only"
+    },
+    "disjoint_consensus": "v built on all train data: no disjoint readouts exist"
+   }
+  }
+ },
+ "decodability_identity": [
+  {
+   "readout": "all|linear|wd0.01|b1",
+   "margin": 3.8871073722839355,
+   "steer_first_order": 0.3512451028189033,
+   "ratio": 0.09036156431473188
+  },
+  {
+   "readout": "all|mlp|wd0.01|b1",
+   "margin": 4.024402618408203,
+   "steer_first_order": 0.4464151427015368,
+   "ratio": 0.11092705800845298
+  },
+  {
+   "readout": "A|mlp|wd0.0001|b1",
+   "margin": 5.397222995758057,
+   "steer_first_order": 0.32415459926860835,
+   "ratio": 0.0600595157034233
+  },
+  {
+   "readout": "A|mlp|wd0.001|b1",
+   "margin": 4.540231704711914,
+   "steer_first_order": 0.2765576150428901,
+   "ratio": 0.06091266548266135
+  },
+  {
+   "readout": "A|mlp|wd0.01|b1",
+   "margin": 3.7190349102020264,
+   "steer_first_order": 0.2302497373269597,
+   "ratio": 0.06191115245929542
+  },
+  {
+   "readout": "B|linear|wd0.01|b2",
+   "margin": 3.376828670501709,
+   "steer_first_order": 0.4716852337968597,
+   "ratio": 0.1396829036418894
+  },
+  {
+   "readout": "B|mlp|wd0.01|b2",
+   "margin": 3.263370990753174,
+   "steer_first_order": 0.3956938170811838,
+   "ratio": 0.12125309019489051
+  },
+  {
+   "readout": "B|mlp|wd0.01|b3",
+   "margin": 2.816746950149536,
+   "steer_first_order": 0.4267239077924578,
+   "ratio": 0.1514952941618713
+  }
+ ],
+ "null_calibration": [
+  0.72194886939708,
+  0.4777090141637563,
+  0.7069058857402882,
+  0.20170851217862443,
+  0.08945261608478469,
+  0.36236892176851726,
+  0.6517183772852626,
+  0.7545904739822764,
+  0.02313256940230682,
+  0.25341751050562583,
+  0.8200660566143099,
+  0.3787508628246245,
+  0.9765807082557763,
+  0.5221737720505915,
+  0.6499852531804897,
+  0.21190214677471034,
+  0.09767325733104609,
+  0.2730838716079549,
+  0.9244725382469542,
+  0.9601350239677815,
+  0.7637997602114233,
+  0.2676002414108197,
+  0.06215041516493339,
+  0.2850240806476078,
+  0.8353536165892457,
+  0.4218881806992195,
+  0.7975549922135002,
+  0.3785296396612105,
+  0.8894801880675796,
+  0.006085216765169895,
+  0.31386332920080456,
+  0.4646155048927416,
+  0.5981692460025804,
+  0.013583166941066758,
+  0.06806339620593235,
+  0.6841892845577836,
+  0.9385892590309782,
+  0.7423199493009737,
+  0.2808471204383907,
+  0.12726884724494686,
+  0.4114574543621764,
+  0.39768751332738783,
+  0.7545767054968187,
+  0.3692337549988899,
+  0.14356886857330836,
+  0.3754350513615782,
+  0.829906179147573,
+  0.06328400714747968,
+  0.39763451233953623,
+  0.8057545528493516,
+  0.250490078144783,
+  0.15109585948901924,
+  0.9367906370196836,
+  0.9360545498518698,
+  0.3746087310855277,
+  0.25736830194508775,
+  0.499963495324166,
+  0.18658305343340104,
+  0.9185931877657141,
+  0.6992061086147278,
+  0.4287635243353196,
+  0.9830069835740681,
+  0.4644660128588625,
+  0.16666993904761784,
+  0.5732442877180568,
+  0.8863688887239298,
+  0.27022703350413085,
+  0.270944394611961,
+  0.08548400965032536,
+  0.09646137155086631,
+  0.2084167857287701,
+  0.8628615925234943,
+  0.32392143215156033,
+  0.22565411045879943,
+  0.9182080708960634,
+  0.9589188547360515,
+  0.1861808617925134,
+  0.5925294299630992,
+  0.3379591975700877,
+  0.20780295599921592,
+  0.6377968515579568,
+  0.7208445725567433,
+  0.919515194292591,
+  0.3027142862780871,
+  0.7761289852943718,
+  0.3157721525075321,
+  0.5704383684186582,
+  0.04893334799494673,
+  0.2156207310275006,
+  0.05760378697733569,
+  0.5877578950819402,
+  0.28195664289672057,
+  0.5874834726552884,
+  0.8732679338576078,
+  0.8489835967785221,
+  0.4931104088577294,
+  0.606999364419645,
+  0.9648626223192075,
+  0.45340842958778205,
+  0.39674477772353556,
+  0.9729896915307562,
+  0.8141675724843472,
+  0.6136564373123383,
+  0.13610982382771236,
+  0.9580941945468316,
+  0.9018621526184321,
+  0.24956206087102412,
+  0.6289973744962948,
+  0.45129911455337246,
+  0.5327710210943505,
+  0.7461986433561782,
+  0.34639566689536033,
+  0.7249420679289318,
+  0.8191034776433228,
+  0.9389374060809359,
+  0.9379163292520991,
+  0.27203921055294533,
+  0.8034136113588475,
+  0.5429877799902056,
+  0.4245011831202073,
+  0.013556197579824368,
+  0.31633579158253083,
+  0.6059851776817835,
+  0.15502098276366746,
+  0.6870126067129094,
+  0.5817286555754255,
+  0.536635599195995,
+  0.623786847072662,
+  0.6297653091073865,
+  0.9296191931002247,
+  0.8235668684560404,
+  0.5054833040411801,
+  0.15658849405804995,
+  0.49928990732533957,
+  0.8556150587170169,
+  0.4684440447731289,
+  0.8859372663042238,
+  0.2849347055360266,
+  0.8915961300443158,
+  0.37210130221935656,
+  0.8447897959834587,
+  0.6839879481302844,
+  0.4158910960677724,
+  0.34393231148321624,
+  0.07059822688647116,
+  0.688592048901349,
+  0.8866064167276575,
+  0.6739542872615312,
+  0.1138891778003353,
+  0.9173572633539496,
+  0.4863194444987728,
+  0.03653259776965692,
+  0.07661555274317933,
+  0.5305363665222531,
+  0.5413612784817383,
+  0.6098216165287035,
+  0.8263454593783554,
+  0.10981983237529079,
+  0.05118905800383694,
+  0.2618197175501977,
+  0.9881551062369269,
+  0.8200424402435916,
+  0.7446659883414415,
+  0.4076135711151247,
+  0.14598856609257566,
+  0.8153199921660754,
+  0.6827804212103427,
+  0.6547928626123753,
+  0.0639432175690848,
+  0.7492806344328958,
+  0.0117733670654176,
+  0.03633757010696579,
+  0.7531312018589269,
+  0.14560207122317576,
+  0.4088252286688098,
+  0.6071557454155145,
+  0.41252267057306347,
+  0.09422380227474664,
+  0.6864012691651282,
+  0.3211426449425667,
+  0.7799734599356927,
+  0.5294366401537505,
+  0.10058168952297422,
+  0.7096100920117498,
+  0.09332031583172466,
+  0.9146899054080336,
+  0.7007237905637419,
+  0.8117148766897623,
+  0.7221464906739438,
+  0.9557963448716734,
+  0.9891301596929438,
+  0.7914807357572393,
+  0.3276543079117273,
+  0.7766301397306228,
+  0.819722629207588,
+  0.9315014713453331,
+  0.5403119630355018,
+  0.13797377316577522,
+  0.5227524716927885,
+  0.008783597169750666
+ ],
+ "confound_decomposition": [
+  {
+   "readout": "all|linear|wd0.01|b1",
+   "e_raw": 0.6225986670836909,
+   "e_adjusted": 0.5957826767923724,
+   "confound_terms": {
+    "action": -0.002293718455935969,
+    "box": -0.026265543593574952,
+    "vertical": -0.01139332726152386,
+    "context": 0.06676857960235452
+   },
+   "deltas": {
+    "action": -0.032842780518045345,
+    "box": -0.24750006738362845,
+    "vertical": 0.2562195089081156,
+    "context": 0.5064957817848575
+   },
+   "share_confounds": 0.043071069228156705
+  },
+  {
+   "readout": "all|mlp|wd0.01|b1",
+   "e_raw": 0.715698597884242,
+   "e_adjusted": 0.6381175200649006,
+   "confound_terms": {
+    "action": -0.0020353161688433535,
+    "box": -0.0015680022784770877,
+    "vertical": -0.004608514837820301,
+    "context": 0.08579291110448335
+   },
+   "deltas": {
+    "action": -0.032842780518045345,
+    "box": -0.24750006738362845,
+    "vertical": 0.2562195089081156,
+    "context": 0.5064957817848575
+   },
+   "share_confounds": 0.10839909152915607
+  },
+  {
+   "readout": "A|mlp|wd0.0001|b1",
+   "e_raw": 0.7264738292584421,
+   "e_adjusted": 0.6066451350463465,
+   "confound_terms": {
+    "action": 0.007891295947231555,
+    "box": -0.015641867665794448,
+    "vertical": 0.04697034978987294,
+    "context": 0.0806089161407865
+   },
+   "deltas": {
+    "action": -0.032842780518045345,
+    "box": -0.24750006738362845,
+    "vertical": 0.2562195089081156,
+    "context": 0.5064957817848575
+   },
+   "share_confounds": 0.16494564482028665
+  },
+  {
+   "readout": "A|mlp|wd0.001|b1",
+   "e_raw": 0.6098600961411013,
+   "e_adjusted": 0.5048673257207348,
+   "confound_terms": {
+    "action": 0.006315328159643236,
+    "box": -0.019474444374032545,
+    "vertical": 0.03766254081861774,
+    "context": 0.08048934581613888
+   },
+   "deltas": {
+    "action": -0.032842780518045345,
+    "box": -0.24750006738362845,
+    "vertical": 0.2562195089081156,
+    "context": 0.5064957817848575
+   },
+   "share_confounds": 0.17215878048869013
+  },
+  {
+   "readout": "A|mlp|wd0.01|b1",
+   "e_raw": 0.4790733299160751,
+   "e_adjusted": 0.40571975593905407,
+   "confound_terms": {
+    "action": 0.005885896648574162,
+    "box": -0.022387269831404294,
+    "vertical": 0.024368175653609953,
+    "context": 0.06548677150624195
+   },
+   "deltas": {
+    "action": -0.032842780518045345,
+    "box": -0.24750006738362845,
+    "vertical": 0.2562195089081156,
+    "context": 0.5064957817848575
+   },
+   "share_confounds": 0.15311554494146434
+  },
+  {
+   "readout": "B|linear|wd0.01|b2",
+   "e_raw": 0.799471579786316,
+   "e_adjusted": 0.6440751362891038,
+   "confound_terms": {
+    "action": -0.00028947610532078735,
+    "box": 0.03572068686019886,
+    "vertical": -0.002994468196507211,
+    "context": 0.12295970093884301
+   },
+   "deltas": {
+    "action": -0.032842780518045345,
+    "box": -0.24750006738362845,
+    "vertical": 0.2562195089081156,
+    "context": 0.5064957817848575
+   },
+   "share_confounds": 0.19437394327231555
+  },
+  {
+   "readout": "B|mlp|wd0.01|b2",
+   "e_raw": 0.7310107827969333,
+   "e_adjusted": 0.6003185723041105,
+   "confound_terms": {
+    "action": 0.0012251557685015997,
+    "box": 0.022593311190095954,
+    "vertical": 0.0007874707711222508,
+    "context": 0.10608627276310456
+   },
+   "deltas": {
+    "action": -0.032842780518045345,
+    "box": -0.24750006738362845,
+    "vertical": 0.2562195089081156,
+    "context": 0.5064957817848575
+   },
+   "share_confounds": 0.17878287648888103
+  },
+  {
+   "readout": "B|mlp|wd0.01|b3",
+   "e_raw": 0.70909606816362,
+   "e_adjusted": 0.5929745097514636,
+   "confound_terms": {
+    "action": 0.002073333630656733,
+    "box": 0.009974546688087085,
+    "vertical": 0.011119496234469449,
+    "context": 0.09295418185894444
+   },
+   "deltas": {
+    "action": -0.032842780518045345,
+    "box": -0.24750006738362845,
+    "vertical": 0.2562195089081156,
+    "context": 0.5064957817848575
+   },
+   "share_confounds": 0.16375998066507866
+  }
+ ]
+}

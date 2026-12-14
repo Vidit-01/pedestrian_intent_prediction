@@ -1,0 +1,18 @@
+{
+ "id": "yashdave12/pid-vlm-7b-t7-d3b",
+ "title": "pid-vlm-7b-t7-d3b",
+ "code_file": "pid-vlm-7b-t7-d3b.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": true,
+ "enable_gpu": true,
+ "enable_internet": true,
+ "dataset_sources": [],
+ "kernel_sources": [
+  "yashdave12/pid-vlm-pilot-data-test",
+  "yashdave12/pid-vlm-sor-crops-test"
+ ],
+ "competition_sources": [],
+ "model_sources": [],
+ "machine_shape": "NvidiaTeslaT4"
+}

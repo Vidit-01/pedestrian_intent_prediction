@@ -1,0 +1,31 @@
+{
+ "b1": {
+  "walking": [
+   "word@18",
+   "final@28"
+  ],
+  "looking": [
+   "word@16",
+   "final@28"
+  ],
+  "crosswalk": [
+   "word@16",
+   "final@26"
+  ],
+  "signal": [
+   "word@8",
+   "final@28"
+  ],
+  "intersection": [
+   "word@8",
+   "final@28"
+  ]
+ },
+ "b2": {
+  "cross": [
+   "person@2",
+   "scene@18",
+   "final@28"
+  ]
+ }
+}

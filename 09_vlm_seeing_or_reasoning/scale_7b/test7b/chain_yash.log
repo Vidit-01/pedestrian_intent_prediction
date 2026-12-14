@@ -1,0 +1,14 @@
+2026-12-09 15:58:21 T7_D3b complete
+2026-12-09 15:58:33 downloaded T7_D3b ['config.yaml', 'determinism.json', 'missing_keys.json', 'pid-vlm-7b-t7-d3b.log', 'prompt_example.json', 'run_log.txt', 'scores_T7_D3b.jsonl', 'scores_T7_D3b.parquet', 'summary.json']
+2026-12-09 15:58:36 push T7_D3c None 0 f11fb8b5db8f069706b3d2ae0fed8eafc59', 'source_sha256': 'e4959d08dc60bf1a2cb23936deb4453d7189c3c9e9a29f8682ac40b3adc6dfe4', 'cap_h': 9.0, 'user': 'yashdave12'}
+wrote C:\Users\Siddhesh\OneDrive\Desktop\Sweden\VLM\PID_vlm_audit\pilot\scale_7b\test7b\kernels\pid-vlm-7b-t7-d3c-yashdave12 notebook MB 0.08
+2026-12-09 16:08:40 T7_D3a complete
+2026-12-09 16:08:52 downloaded T7_D3a ['config.yaml', 'determinism.json', 'missing_keys.json', 'pid-vlm-7b-t7-d3a.log', 'prompt_example.json', 'run_log.txt', 'scores_T7_D3a.jsonl', 'scores_T7_D3a.parquet', 'summary.json']
+2026-12-09 16:08:55 quota left 12.42 -> T7_R0 cap 4.5200000000000005
+2026-12-09 16:08:59 push T7_R0 4.5200000000000005 0 db0d1d82e7ef3ea69c3024b52909ea70374', 'source_sha256': '5c9e2a6db18de850968620b74d0b15d44becf72ab64a900a9f2b8f7f2f5d8845', 'cap_h': 4.52, 'user': 'yashdave12'}
+wrote C:\Users\Siddhesh\OneDrive\Desktop\Sweden\VLM\PID_vlm_audit\pilot\scale_7b\test7b\kernels\pid-vlm-7b-t7-r0-yashdave12 notebook MB 0.07
+2026-12-09 20:51:02 T7_R0 complete
+2026-12-09 20:51:12 downloaded T7_R0 ['config.yaml', 'missing_keys.json', 'pid-vlm-7b-t7-r0.log', 'prompt_example.json', 'run_log.txt', 'scores_T7_R0.jsonl', 'scores_T7_R0.parquet', 'summary.json']
+2026-12-09 23:01:42 T7_D3c complete
+2026-12-09 23:01:52 downloaded T7_D3c ['config.yaml', 'determinism.json', 'missing_keys.json', 'pid-vlm-7b-t7-d3c.log', 'prompt_example.json', 'run_log.txt', 'scores_T7_D3c.jsonl', 'scores_T7_D3c.parquet', 'summary.json']
+2026-12-09 23:11:52 chain finished ['T7_D3a', 'T7_D3b', 'T7_D3c', 'T7_R0']

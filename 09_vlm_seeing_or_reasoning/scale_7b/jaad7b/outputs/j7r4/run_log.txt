@@ -1,0 +1,101 @@
+J7R4: 11184 jobs; conds {'R4': 11184}; views {None: 11184}; GPUs GPU 0: Tesla T4 (UUID: GPU-72fc4ed9-61ee-cf2a-c106-ef4e388ccf27)
+GPU 1: Tesla T4 (UUID: GPU-d35b7107-a1dc-4c35-2b68-28d003c7cd17)
+torch 2.11.0+cu130 transformers 4.51.3
+device map {'0': 13, '1': 20} head on cuda:1 inputs to cuda:0
+11184 jobs to score, 0 already done
+0/11184 0.0 min s=-2.217 mass=0.875 top='No' 0.16s/pass
+200/11184 0.6 min s=-2.691 mass=0.938 top='No' 0.15s/pass
+400/11184 1.3 min s=-2.691 mass=0.938 top='No' 0.16s/pass
+600/11184 2.0 min s=-2.077 mass=0.896 top='No' 0.16s/pass
+800/11184 2.7 min s=-2.077 mass=0.896 top='No' 0.17s/pass
+1000/11184 3.3 min s=-1.846 mass=0.807 top='No' 0.15s/pass
+1200/11184 3.9 min s=-2.077 mass=0.896 top='No' 0.16s/pass
+1400/11184 4.6 min s=-3.501 mass=0.947 top='No' 0.15s/pass
+1600/11184 5.2 min s=-2.217 mass=0.875 top='No' 0.15s/pass
+1800/11184 5.8 min s=-2.691 mass=0.938 top='No' 0.16s/pass
+2000/11184 6.4 min s=-2.217 mass=0.875 top='No' 0.15s/pass
+2200/11184 7.1 min s=-1.063 mass=0.802 top='No' 0.15s/pass
+2400/11184 7.8 min s=-1.083 mass=0.853 top='No' 0.16s/pass
+2600/11184 8.4 min s=-3.501 mass=0.947 top='No' 0.15s/pass
+2800/11184 9.1 min s=-3.501 mass=0.947 top='No' 0.15s/pass
+3000/11184 9.7 min s=-2.077 mass=0.896 top='No' 0.16s/pass
+3200/11184 10.4 min s=-2.077 mass=0.896 top='No' 0.16s/pass
+3400/11184 11.0 min s=-2.217 mass=0.875 top='No' 0.16s/pass
+3600/11184 11.7 min s=-2.077 mass=0.896 top='No' 0.16s/pass
+3800/11184 12.3 min s=-2.077 mass=0.896 top='No' 0.16s/pass
+4000/11184 13.0 min s=-2.077 mass=0.896 top='No' 0.16s/pass
+4200/11184 13.6 min s=-1.083 mass=0.853 top='No' 0.15s/pass
+4400/11184 14.2 min s=-1.846 mass=0.807 top='No' 0.15s/pass
+4600/11184 14.8 min s=-2.217 mass=0.875 top='No' 0.15s/pass
+4800/11184 15.4 min s=-2.691 mass=0.938 top='No' 0.16s/pass
+5000/11184 16.1 min s=-2.217 mass=0.875 top='No' 0.15s/pass
+5200/11184 16.7 min s=-3.530 mass=0.974 top='No' 0.16s/pass
+5400/11184 17.3 min s=-2.077 mass=0.896 top='No' 0.16s/pass
+5600/11184 17.9 min s=-1.846 mass=0.807 top='No' 0.16s/pass
+5800/11184 18.6 min s=-1.846 mass=0.807 top='No' 0.15s/pass
+6000/11184 19.2 min s=-2.077 mass=0.896 top='No' 0.16s/pass
+6200/11184 19.9 min s=-2.217 mass=0.875 top='No' 0.16s/pass
+6400/11184 20.5 min s=-3.501 mass=0.947 top='No' 0.15s/pass
+6600/11184 21.2 min s=-3.114 mass=0.953 top='No' 0.17s/pass
+6800/11184 21.9 min s=-2.217 mass=0.875 top='No' 0.15s/pass
+7000/11184 22.5 min s=-2.217 mass=0.875 top='No' 0.16s/pass
+7200/11184 23.1 min s=-3.114 mass=0.953 top='No' 0.15s/pass
+7400/11184 23.6 min s=-2.691 mass=0.938 top='No' 0.16s/pass
+7600/11184 24.3 min s=-2.217 mass=0.875 top='No' 0.16s/pass
+7800/11184 24.8 min s=-1.083 mass=0.853 top='No' 0.15s/pass
+8000/11184 25.4 min s=-2.217 mass=0.875 top='No' 0.15s/pass
+8200/11184 26.0 min s=-2.217 mass=0.875 top='No' 0.15s/pass
+8400/11184 26.6 min s=-2.399 mass=0.913 top='No' 0.15s/pass
+8600/11184 27.2 min s=-2.077 mass=0.896 top='No' 0.16s/pass
+8800/11184 27.8 min s=-2.077 mass=0.896 top='No' 0.16s/pass
+9000/11184 28.5 min s=-3.114 mass=0.953 top='No' 0.16s/pass
+9200/11184 29.2 min s=-3.114 mass=0.953 top='No' 0.16s/pass
+9400/11184 29.9 min s=-1.063 mass=0.802 top='No' 0.16s/pass
+9600/11184 30.5 min s=-2.077 mass=0.896 top='No' 0.16s/pass
+9800/11184 31.2 min s=-2.217 mass=0.875 top='No' 0.15s/pass
+10000/11184 31.8 min s=-2.399 mass=0.913 top='No' 0.16s/pass
+10200/11184 32.5 min s=-2.077 mass=0.896 top='No' 0.16s/pass
+10400/11184 33.2 min s=-2.077 mass=0.896 top='No' 0.16s/pass
+10600/11184 33.9 min s=-2.399 mass=0.913 top='No' 0.15s/pass
+10800/11184 34.5 min s=-1.083 mass=0.853 top='No' 0.16s/pass
+11000/11184 35.1 min s=-2.217 mass=0.875 top='No' 0.15s/pass
+determinism max |ds| = 0.0
+{
+ "run": "J7R4",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+ "family": "qwen",
+ "n_passes": 11184,
+ "expected": 11184,
+ "n_missing": 0,
+ "stopped_by_time_guard": false,
+ "secs_mean": 0.1906862365713447,
+ "secs_by_view": {
+  "None": 0.1906862365713447
+ },
+ "n_tok_mean": 130.54363376251789,
+ "n_nan": 0,
+ "n_retry": 0,
+ "mass_median": 0.8939436674118042,
+ "mass_min": 0.7884118556976318,
+ "top_tokens": {
+  "No": 11181,
+  "Yes": 3
+ },
+ "logits_dtype": {
+  "torch.float32": 11184
+ },
+ "sd_s": 0.6563220989862809,
+ "yes_rate": 0.0002682403433476395,
+ "peak_alloc_gb": {
+  "cuda:0": 7.17,
+  "cuda:1": 11.44
+ },
+ "device_map_counts": {
+  "0": 13,
+  "1": 20
+ },
+ "kernel_hours": 0.6399118571148978,
+ "determinism_max_abs_ds": 0.0
+}
+DONE

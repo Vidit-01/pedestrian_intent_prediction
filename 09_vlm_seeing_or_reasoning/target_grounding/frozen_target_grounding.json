@@ -1,0 +1,114 @@
+{
+ "status": "frozen before any check or readout, 14 Dec 2026",
+ "prereg": "prereg_target_grounding.md",
+ "splits": {
+  "train": "843/23",
+  "val": "239/11",
+  "test": "694/19"
+ },
+ "sources_vis_layers": [
+  4,
+  9,
+  14,
+  18,
+  23,
+  27
+ ],
+ "dropped": [
+  "VIS@32",
+  "VIS@36"
+ ],
+ "v2": {
+  "rel_l2_max": 0.01,
+  "cos_min": 0.9999,
+  "anchors": [
+   "3_10_634",
+   "3_10_671",
+   "3_10_678",
+   "3_11_714",
+   "3_15_828",
+   "3_15_836",
+   "3_16_937",
+   "3_3_308",
+   "3_5_407",
+   "3_5_409"
+  ]
+ },
+ "walking": {
+  "pca": 256,
+  "C_grid": "logspace(-4,2,13)",
+  "outer_folds": 5,
+  "inner_folds": 4,
+  "order": [
+   "Q@27",
+   "Q@23",
+   "Q@18",
+   "Q@14",
+   "Q@9",
+   "Q@4",
+   "ENC",
+   "VIS@27",
+   "VIS@23",
+   "VIS@18",
+   "VIS@14",
+   "VIS@9",
+   "VIS@4"
+  ],
+  "calibration": "platt on OOF train; logit clip 1e-4; standardise on OOF train"
+ },
+ "head": {
+  "hidden": 64,
+  "lr": 0.001,
+  "batch": 64,
+  "max_epochs": 100,
+  "patience": 15,
+  "pca": 64,
+  "whiten": true,
+  "params_baseline": 8449,
+  "params_augmented": 8513
+ },
+ "grid": [
+  {
+   "wd": 0.001,
+   "p": 0.2
+  },
+  {
+   "wd": 0.001,
+   "p": 0.5
+  },
+  {
+   "wd": 0.01,
+   "p": 0.2
+  },
+  {
+   "wd": 0.01,
+   "p": 0.5
+  },
+  {
+   "wd": 0.1,
+   "p": 0.2
+  },
+  {
+   "wd": 0.1,
+   "p": 0.5
+  }
+ ],
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "bootstrap": {
+  "B": 2000,
+  "rng": 0,
+  "ci": "percentile 2.5/97.5"
+ },
+ "gate": {
+  "delta_min": 0.03,
+  "ci_lo_gt": 0.0,
+  "primary": "phase-matched test"
+ },
+ "stage2": "BLOCKED if reached: no cached spatial tokens"
+}

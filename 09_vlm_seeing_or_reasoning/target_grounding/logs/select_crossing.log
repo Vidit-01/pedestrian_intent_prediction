@@ -1,0 +1,163 @@
+630 runs
+[Parallel(n_jobs=4)]: Using backend LokyBackend with 4 concurrent workers.
+[Parallel(n_jobs=4)]: Done  10 tasks      | elapsed:   14.8s
+[Parallel(n_jobs=4)]: Done  64 tasks      | elapsed:   41.2s
+[Parallel(n_jobs=4)]: Done 154 tasks      | elapsed:  1.3min
+[Parallel(n_jobs=4)]: Done 280 tasks      | elapsed:  2.2min
+[Parallel(n_jobs=4)]: Done 442 tasks      | elapsed:  3.1min
+[Parallel(n_jobs=4)]: Done 630 out of 630 | elapsed:  3.8min finished
+{
+ "sources": [
+  "ENC",
+  "VIS@4",
+  "VIS@9",
+  "VIS@14",
+  "VIS@18",
+  "VIS@23",
+  "VIS@27"
+ ],
+ "baseline_val_by_source": {
+  "ENC": 0.7713735037532967,
+  "VIS@14": 0.7863258267397037,
+  "VIS@18": 0.8035909920876445,
+  "VIS@23": 0.788151754919862,
+  "VIS@27": 0.7833434773787786,
+  "VIS@4": 0.7870156218299857,
+  "VIS@9": 0.7861026577399067
+ },
+ "source": "VIS@18",
+ "arm_cfg": {
+  "baseline": 5,
+  "augmented": 0,
+  "oracle": 0
+ },
+ "arm_val": {
+  "baseline": 0.8035909920876445,
+  "augmented": 0.7992087644552648,
+  "oracle": 0.8160681679853926
+ },
+ "per_source_arm": {
+  "ENC|augmented": {
+   "cfg": 4,
+   "val": 0.7790626902008521
+  },
+  "ENC|baseline": {
+   "cfg": 4,
+   "val": 0.7713735037532967
+  },
+  "ENC|oracle": {
+   "cfg": 0,
+   "val": 0.803509839724082
+  },
+  "VIS@14|augmented": {
+   "cfg": 4,
+   "val": 0.7854128626496246
+  },
+  "VIS@14|baseline": {
+   "cfg": 4,
+   "val": 0.7863258267397037
+  },
+  "VIS@14|oracle": {
+   "cfg": 4,
+   "val": 0.8078514911746805
+  },
+  "VIS@18|augmented": {
+   "cfg": 0,
+   "val": 0.7992087644552648
+  },
+  "VIS@18|baseline": {
+   "cfg": 5,
+   "val": 0.8035909920876445
+  },
+  "VIS@18|oracle": {
+   "cfg": 0,
+   "val": 0.8160681679853926
+  },
+  "VIS@23|augmented": {
+   "cfg": 4,
+   "val": 0.7859200649218909
+  },
+  "VIS@23|baseline": {
+   "cfg": 4,
+   "val": 0.788151754919862
+  },
+  "VIS@23|oracle": {
+   "cfg": 1,
+   "val": 0.8102251978088862
+  },
+  "VIS@27|augmented": {
+   "cfg": 5,
+   "val": 0.7794481639277744
+  },
+  "VIS@27|baseline": {
+   "cfg": 4,
+   "val": 0.7833434773787786
+  },
+  "VIS@27|oracle": {
+   "cfg": 1,
+   "val": 0.8008115236356259
+  },
+  "VIS@4|augmented": {
+   "cfg": 5,
+   "val": 0.7998579833637655
+  },
+  "VIS@4|baseline": {
+   "cfg": 1,
+   "val": 0.7870156218299857
+  },
+  "VIS@4|oracle": {
+   "cfg": 5,
+   "val": 0.8213836477987421
+  },
+  "VIS@9|augmented": {
+   "cfg": 5,
+   "val": 0.7908500710083182
+  },
+  "VIS@9|baseline": {
+   "cfg": 4,
+   "val": 0.7861026577399067
+  },
+  "VIS@9|oracle": {
+   "cfg": 5,
+   "val": 0.8185433150740515
+  }
+ },
+ "params": {
+  "baseline": 8321,
+  "augmented": 8385,
+  "oracle": 8385
+ },
+ "grid": [
+  {
+   "wd": 0.001,
+   "p": 0.2
+  },
+  {
+   "wd": 0.001,
+   "p": 0.5
+  },
+  {
+   "wd": 0.01,
+   "p": 0.2
+  },
+  {
+   "wd": 0.01,
+   "p": 0.5
+  },
+  {
+   "wd": 0.1,
+   "p": 0.2
+  },
+  {
+   "wd": 0.1,
+   "p": 0.5
+  }
+ ],
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ]
+}

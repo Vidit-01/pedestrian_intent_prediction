@@ -1,0 +1,33 @@
+{
+ "source": "7B frozen PIE test analysis (study7b/analysis_test.json); control_any not run for 7B (S7-31)",
+ "cue_flip": {
+  "sp1": {
+   "walking": {
+    "delta": 0.8466545465356679
+   },
+   "looking": {
+    "delta": 1.1509812582896148
+   },
+   "intersection": {
+    "delta": -0.09486818755909758
+   },
+   "control_any": {
+    "delta": null
+   }
+  },
+  "sp0": {
+   "walking": {
+    "delta": 1.0722185624092389
+   },
+   "looking": {
+    "delta": 0.5097096148416701
+   },
+   "intersection": {
+    "delta": -0.06852942361611798
+   },
+   "control_any": {
+    "delta": null
+   }
+  }
+ }
+}

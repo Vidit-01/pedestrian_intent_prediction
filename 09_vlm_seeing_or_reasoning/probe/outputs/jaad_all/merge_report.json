@@ -1,0 +1,12 @@
+{
+ "n_jobs": 1165,
+ "n_jaad": 580,
+ "n_jaadr": 585,
+ "overlap": 0,
+ "missing": [],
+ "extra": [],
+ "tracks_jaad": 116,
+ "tracks_jaadr": 117,
+ "track_overlap": 0,
+ "n_feature_files": 7
+}

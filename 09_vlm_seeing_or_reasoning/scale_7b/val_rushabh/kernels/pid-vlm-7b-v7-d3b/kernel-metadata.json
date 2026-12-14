@@ -1,0 +1,18 @@
+{
+ "id": "rushabh26/pid-vlm-7b-v7-d3b",
+ "title": "pid-vlm-7b-v7-d3b",
+ "code_file": "pid-vlm-7b-v7-d3b.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": true,
+ "enable_gpu": true,
+ "enable_internet": true,
+ "dataset_sources": [],
+ "kernel_sources": [
+  "rushabh26/pid-vlm-pilot-data",
+  "rushabh26/pid-vlm-sor-crops"
+ ],
+ "competition_sources": [],
+ "model_sources": [],
+ "machine_shape": "NvidiaTeslaT4"
+}

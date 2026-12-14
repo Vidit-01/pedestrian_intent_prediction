@@ -1,0 +1,64 @@
+fold 0 done {'box': 100.0, 'probe': 0.0031622776601683794}
+fold 1 done {'box': 100.0, 'probe': 0.001}
+fold 2 done {'box': 100.0, 'probe': 0.001}
+fold 3 done {'box': 100.0, 'probe': 0.001}
+fold 4 done {'box': 100.0, 'probe': 0.001}
+bootstrap done
+C0 0.572
+native       wAUCbin 0.661 rate 0.70 | T 0.594 T-C0 +0.021 [-0.019,+0.063] | label 0.543 | fusion 0.543 T-fus +0.051 [+0.010,+0.087] | T-label +0.051 [+0.015,+0.089]
+native_prev  wAUCbin 0.726 rate 0.39 | T 0.608 T-C0 +0.036 [+0.002,+0.070] | label 0.597 | fusion 0.570 T-fus +0.037 [+0.007,+0.062] | T-label +0.011 [-0.020,+0.043]
+box          wAUCbin 0.635 rate 0.38 | T 0.579 T-C0 +0.007 [-0.033,+0.057] | label 0.550 | fusion 0.529 T-fus +0.049 [+0.013,+0.084] | T-label +0.029 [-0.004,+0.062]
+probe        wAUCbin 0.762 rate 0.39 | T 0.597 T-C0 +0.025 [-0.006,+0.053] | label 0.583 | fusion 0.550 T-fus +0.047 [+0.015,+0.072] | T-label +0.014 [-0.015,+0.043]
+box_05       wAUCbin 0.584 rate 0.18 | T 0.537 T-C0 -0.035 [-0.059,-0.004] | label 0.504 | fusion 0.503 T-fus +0.034 [-0.008,+0.076] | T-label +0.033 [-0.011,+0.077]
+probe_05     wAUCbin 0.761 rate 0.33 | T 0.585 T-C0 +0.013 [-0.010,+0.036] | label 0.576 | fusion 0.538 T-fus +0.047 [+0.012,+0.075] | T-label +0.009 [-0.021,+0.039]
+true         wAUCbin 1.000 rate 0.39 | T 0.665 T-C0 +0.092 [+0.057,+0.131] | label 0.680 | fusion 0.617 T-fus +0.048 [+0.001,+0.082] | T-label -0.015 [-0.039,+0.010]
+{
+ "points": {
+  "native": {
+   "x": 0.6612802548456183,
+   "y": 0.021359547559672176
+  },
+  "native_prev": {
+   "x": 0.725594334850784,
+   "y": 0.035520573566084734
+  },
+  "box": {
+   "x": 0.6352970508363917,
+   "y": 0.006523868899180552
+  },
+  "probe": {
+   "x": 0.7624687451794933,
+   "y": 0.024677146419665008
+  },
+  "true": {
+   "x": 1.0,
+   "y": 0.09242296045600285
+  }
+ },
+ "spearman": 0.9,
+ "slope": 0.22195226578857458,
+ "slope_ci": [
+  0.12719611796821315,
+  0.31365766244962884
+ ],
+ "intercept": -0.13190108238063628,
+ "x_star": 0.7294409985201892,
+ "best_nonoracle_walk_auc": 0.7624687451794933,
+ "reach_limit": 0.8624687451794932
+}
+{
+ "repair_with_predicted_walking": false,
+ "probe_not_good_enough": true,
+ "steady_rise": true,
+ "stage4_worth_it": true,
+ "text_vs_fusion": {
+  "native": "text better than fusion",
+  "native_prev": "text better than fusion",
+  "box": "text better than fusion",
+  "probe": "text better than fusion",
+  "box_05": "unresolved at \u03b4",
+  "probe_05": "text better than fusion",
+  "true": "text better than fusion"
+ }
+}
+figure saved

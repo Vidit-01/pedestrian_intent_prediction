@@ -1,0 +1,35 @@
+I8_TR0A1: 5552/5552 jobs, 694 peds; conds {'R0': 2776, 'PT': 2776}; views {'full': 5552}; GPUs ['GPU-82f8dd4b-6a70-9d30-e47a-7f7ad0a0a58a', 'GPU-2bf5644e-dfda-4740-8224-eeb699f11f9c']
+data: /kaggle/input/notebooks/sumeetnadkarni/pid-vlm-pilot-data-test/pie_test/samples_test_S1.jsonl sha256 cb02d817eb8c5fd4 rows 694
+torch 2.11.0+cu130 transformers 4.51.3
+loaded; params by device {'cuda:0': 469, 'cuda:1': 216} template internvl2_5 num_image_token 256
+5552 jobs to score, 0 already done
+0/5552 0.1 min s=-0.020 mass=1.000 top='No' 5.57s/pass
+200/5552 23.0 min s=0.095 mass=1.000 top='Yes' 6.85s/pass
+400/5552 46.4 min s=-0.094 mass=1.000 top='No' 6.86s/pass
+600/5552 69.8 min s=-0.178 mass=1.000 top='No' 6.79s/pass
+800/5552 93.2 min s=-0.181 mass=1.000 top='No' 6.88s/pass
+1000/5552 116.6 min s=0.416 mass=1.000 top='Yes' 6.82s/pass
+1200/5552 140.0 min s=0.358 mass=1.000 top='Yes' 6.86s/pass
+1400/5552 163.4 min s=0.402 mass=1.000 top='Yes' 6.85s/pass
+1600/5552 186.8 min s=-0.540 mass=1.000 top='No' 6.81s/pass
+1800/5552 210.2 min s=-0.621 mass=1.000 top='No' 6.79s/pass
+2000/5552 233.6 min s=0.658 mass=1.000 top='Yes' 6.84s/pass
+2200/5552 255.9 min s=0.523 mass=1.000 top='Yes' 6.82s/pass
+2400/5552 279.3 min s=0.338 mass=1.000 top='Yes' 6.85s/pass
+2600/5552 302.7 min s=-0.154 mass=1.000 top='No' 6.81s/pass
+2800/5552 325.2 min s=0.597 mass=1.000 top='Yes' 6.32s/pass
+3000/5552 347.6 min s=0.615 mass=1.000 top='Yes' 6.39s/pass
+3200/5552 369.4 min s=0.699 mass=1.000 top='Yes' 6.34s/pass
+3400/5552 392.0 min s=0.896 mass=1.000 top='Yes' 6.81s/pass
+3600/5552 415.4 min s=1.013 mass=1.000 top='Yes' 6.84s/pass
+3800/5552 438.8 min s=-0.684 mass=1.000 top='No' 6.82s/pass
+4000/5552 462.2 min s=0.379 mass=1.000 top='Yes' 6.82s/pass
+4200/5552 485.6 min s=0.572 mass=1.000 top='Yes' 6.84s/pass
+4400/5552 509.0 min s=0.045 mass=1.000 top='Yes' 6.82s/pass
+4600/5552 532.2 min s=-0.293 mass=1.000 top='No' 6.39s/pass
+4800/5552 554.0 min s=0.199 mass=1.000 top='Yes' 6.28s/pass
+5000/5552 575.9 min s=0.286 mass=1.000 top='Yes' 6.68s/pass
+5200/5552 599.3 min s=0.186 mass=1.000 top='Yes' 6.78s/pass
+5400/5552 622.7 min s=-0.049 mass=1.000 top='No' 6.79s/pass
+time guard: stopping after 5434 jobs (10.5 h)
+DONE

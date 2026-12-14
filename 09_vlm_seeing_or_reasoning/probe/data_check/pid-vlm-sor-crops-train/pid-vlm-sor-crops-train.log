@@ -1,0 +1,33 @@
+[{"stream_name":"stdout","time":4.621442947,"data":"843 tracks; clips: /kaggle/input/datasets/trnhuminhtr/pedestrian-intention-estimation-pie/PIE/PIE_clips\n"}
+,{"stream_name":"stdout","time":139.573420392,"data":"set01 video_0001 20 tracks 135s\n"}
+,{"stream_name":"stdout","time":268.738911771,"data":"set01 video_0002 35 tracks 129s\n"}
+,{"stream_name":"stdout","time":411.544648233,"data":"set01 video_0003 44 tracks 143s\n"}
+,{"stream_name":"stdout","time":474.090565197,"data":"set01 video_0004 8 tracks 63s\n"}
+,{"stream_name":"stdout","time":617.80423256,"data":"set02 video_0001 33 tracks 144s\n"}
+,{"stream_name":"stdout","time":756.927145007,"data":"set02 video_0002 46 tracks 139s\n"}
+,{"stream_name":"stdout","time":806.718672198,"data":"set02 video_0003 24 tracks 50s\n"}
+,{"stream_name":"stdout","time":942.49167419,"data":"set04 video_0001 38 tracks 136s\n"}
+,{"stream_name":"stdout","time":1088.116211123,"data":"set04 video_0002 54 tracks 146s\n"}
+,{"stream_name":"stdout","time":1235.718743681,"data":"set04 video_0003 42 tracks 148s\n"}
+,{"stream_name":"stdout","time":1381.008807597,"data":"set04 video_0004 38 tracks 145s\n"}
+,{"stream_name":"stdout","time":1519.656395646,"data":"set04 video_0005 24 tracks 139s\n"}
+,{"stream_name":"stdout","time":1685.185821809,"data":"set04 video_0006 43 tracks 166s\n"}
+,{"stream_name":"stdout","time":1853.120231759,"data":"set04 video_0007 74 tracks 168s\n"}
+,{"stream_name":"stdout","time":1998.716349913,"data":"set04 video_0008 36 tracks 146s\n"}
+,{"stream_name":"stdout","time":2153.843146128,"data":"set04 video_0009 50 tracks 155s\n"}
+,{"stream_name":"stdout","time":2297.240945018,"data":"set04 video_0010 45 tracks 143s\n"}
+,{"stream_name":"stdout","time":2425.364235529,"data":"set04 video_0011 15 tracks 128s\n"}
+,{"stream_name":"stdout","time":2621.134874035,"data":"set04 video_0012 83 tracks 196s\n"}
+,{"stream_name":"stdout","time":2782.393935331,"data":"set04 video_0013 22 tracks 161s\n"}
+,{"stream_name":"stdout","time":2942.970377258,"data":"set04 video_0014 14 tracks 161s\n"}
+,{"stream_name":"stdout","time":3088.678865272,"data":"set04 video_0015 36 tracks 146s\n"}
+,{"stream_name":"stdout","time":3247.415994379,"data":"set04 video_0016 19 tracks 159s\n"}
+,{"stream_name":"stdout","time":3247.58872115,"data":"validity: True [] {'person': {'w_median': 112.0, 'h_median': 336.0, 'upscaled': 494}, 'scene': {'w_median': 246.0, 'h_median': 672.0, 'upscaled': 266}}\n"}
+,{"stream_name":"stdout","time":3265.733462185,"data":"DONE crops.tar 921.04704 MB\n"}
+,{"stream_name":"stderr","time":3269.349863619,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":3269.349906521,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":3269.735179648,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":3269.735214371,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":3271.667502601,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":3273.12087094,"data":"[NbConvertApp] Writing 316367 bytes to __results__.html\n"}
+]

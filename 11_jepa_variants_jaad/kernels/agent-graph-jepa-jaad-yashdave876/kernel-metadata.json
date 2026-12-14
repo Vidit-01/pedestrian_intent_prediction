@@ -1,0 +1,18 @@
+{
+ "id": "yashdave876/agent-graph-jepa-jaad",
+ "title": "agent-graph-jepa-jaad",
+ "code_file": "agent-graph-jepa-jaad.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": true,
+ "enable_gpu": true,
+ "enable_internet": true,
+ "dataset_sources": [
+  "yashdave876/jaad-pedestrian-crossing",
+  "yashdave876/jaad-tracks-manifest-act"
+ ],
+ "kernel_sources": [],
+ "competition_sources": [],
+ "model_sources": [],
+ "machine_shape": "NvidiaTeslaT4"
+}

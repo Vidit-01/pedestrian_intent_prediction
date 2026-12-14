@@ -1,0 +1,77 @@
+[{"stream_name":"stderr","time":17.41466986,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+,{"stream_name":"stderr","time":17.414699228,"data":"gradio-client 2.7.2 requires huggingface-hub\u003c3.0,\u003e=1.16.0, but you have huggingface-hub 0.36.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":17.414703596,"data":"gradio 6.30.0 requires huggingface-hub\u003c3.0,\u003e=1.16.0, but you have huggingface-hub 0.36.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":17.414706373,"data":"gradio 6.30.0 requires pillow\u003c13.0,\u003e=8.0, but you have pillow 13.0.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":17.414709063,"data":"diffusers 0.42.0 requires huggingface-hub\u003c3.0,\u003e=1.32.0, but you have huggingface-hub 0.36.2 which is incompatible.\n"}
+,{"stream_name":"stdout","time":29.875519939,"data":"MODE=smoke WIDTH=672 jobs=800 notes={} by cond={'C1': 80, 'C2': 80, 'C3': 80, 'C4': 80, 'C5': 80, 'C6': 240, 'C7': 80, 'C8': 80}\n"}
+,{"stream_name":"stdout","time":29.947796781,"data":"torch 2.11.0+cu130 GPUs: GPU 0: Tesla T4 (UUID: GPU-681e055b-3b77-4d75-131d-02e0eef9871f)\n"}
+,{"stream_name":"stdout","time":29.947850329,"data":"GPU 1: Tesla T4 (UUID: GPU-b8add2e2-dc68-5d53-5f52-23a606e05b4a)\n"}
+,{"stream_name":"stdout","time":29.947860884,"data":"\n"}
+,{"stream_name":"stderr","time":63.210464744,"data":"\rFetching 14 files:   0%|          | 0/14 [00:00\u003c?, ?it/s]\rFetching 14 files:   7%|▋         | 1/14 [00:00\u003c00:03,  3.51it/s]\rFetching 14 files:  57%|█████▋    | 8/14 [00:32\u003c00:25,  4.24s/it]\rFetching 14 files: 100%|██████████| 14/14 [00:32\u003c00:00,  2.34s/it]\n"}
+,{"stream_name":"stdout","time":72.732005571,"data":"transformers 4.51.3\n"}
+,{"stream_name":"stderr","time":93.065613639,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":93.065664515,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":93.06567246,"data":"I0000 00:00:1796449074.013863     117 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":93.065678018,"data":"I0000 00:00:1796449074.013877     118 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":110.273142036,"data":"\rLoading checkpoint shards:   0%|          | 0/2 [00:00\u003c?, ?it/s]\rLoading checkpoint shards:   0%|          | 0/2 [00:00\u003c?, ?it/s]\rLoading checkpoint shards:  50%|█████     | 1/2 [00:04\u003c00:04,  4.40s/it]\rLoading checkpoint shards:  50%|█████     | 1/2 [00:04\u003c00:04,  4.45s/it]\rLoading checkpoint shards: 100%|██████████| 2/2 [00:09\u003c00:00,  4.52s/it]\rLoading checkpoint shards: 100%|██████████| 2/2 [00:09\u003c00:00,  4.50s/it]\n"}
+,{"stream_name":"stderr","time":110.277030969,"data":"\rLoading checkpoint shards: 100%|██████████| 2/2 [00:09\u003c00:00,  4.51s/it]\rLoading checkpoint shards: 100%|██████████| 2/2 [00:09\u003c00:00,  4.50s/it]\n"}
+,{"stream_name":"stderr","time":112.932382107,"data":"Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.\n"}
+,{"stream_name":"stderr","time":112.953674537,"data":"Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.\n"}
+,{"stream_name":"stdout","time":113.954816595,"data":"[gpu0] 400 jobs to run, 0 already done\n"}
+,{"stream_name":"stdout","time":113.972240932,"data":"[gpu1] 400 jobs to run, 0 already done\n"}
+,{"stream_name":"stdout","time":123.159913522,"data":"=== example prompt ===\n"}
+,{"stream_name":"stdout","time":123.160007548,"data":"\u003c|im_start|\u003esystem\n"}
+,{"stream_name":"stdout","time":123.160015241,"data":"You are the perception module of a car with a front-facing camera.\u003c|im_end|\u003e\n"}
+,{"stream_name":"stdout","time":123.160018631,"data":"\u003c|im_start|\u003euser\n"}
+,{"stream_name":"stdout","time":123.16002206,"data":"\u003c|vision_start|\u003e\u003c|video_pad|\u003e\u003c|vision_end|\u003eThe pedestrian of interest is marked with a red box.\n"}
+,{"stream_name":"stdout","time":123.160025831,"data":"Over the last 0.5 seconds, the car's speed changed from 18 km/h to 18 km/h.\n"}
+,{"stream_name":"stdout","time":123.160029425,"data":"Will this pedestrian start crossing the road in front of the car within the next 2 seconds?\n"}
+,{"stream_name":"stdout","time":123.160032961,"data":"Options: Yes / No. Answer with one word.\u003c|im_end|\u003e\n"}
+,{"stream_name":"stdout","time":123.16003742,"data":"\u003c|im_start|\u003eassistant\n"}
+,{"stream_name":"stdout","time":123.160041318,"data":"\n"}
+,{"stream_name":"stdout","time":123.160044536,"data":"video_grid_thw [[8, 28, 48]] second_per_grid_ts [0.06666666666666667] pixel_values_videos (10752, 1176)\n"}
+,{"stream_name":"stdout","time":123.160068795,"data":"[gpu1] 0/400 0.2 min, last s=-0.531 mass=0.997 top='No' 8.71s/pass\n"}
+,{"stream_name":"stdout","time":123.16052148,"data":"[gpu0] 0/400 0.2 min, last s=-0.406 mass=0.997 top='No' 8.72s/pass\n"}
+,{"stream_name":"stdout","time":703.409060021,"data":"[gpu1] 100/400 9.8 min, last s=-0.562 mass=0.995 top='No' 5.37s/pass\n"}
+,{"stream_name":"stdout","time":714.582745017,"data":"[gpu0] 100/400 10.0 min, last s=-0.859 mass=0.996 top='No' 5.43s/pass\n"}
+,{"stream_name":"stdout","time":1288.251989789,"data":"[gpu1] 200/400 19.6 min, last s=-0.453 mass=0.997 top='No' 5.63s/pass\n"}
+,{"stream_name":"stdout","time":1306.028510686,"data":"[gpu0] 200/400 19.9 min, last s=-0.203 mass=0.997 top='No' 5.69s/pass\n"}
+,{"stream_name":"stdout","time":1872.993301371,"data":"[gpu1] 300/400 29.3 min, last s=-0.312 mass=0.997 top='No' 5.61s/pass\n"}
+,{"stream_name":"stdout","time":1898.549559395,"data":"[gpu0] 300/400 29.7 min, last s=-0.312 mass=0.997 top='No' 5.69s/pass\n"}
+,{"stream_name":"stdout","time":2551.958966936,"data":"determinism max |ds| = 0.0\n"}
+,{"stream_name":"stdout","time":2552.444133531,"data":"worker exit codes [0, 0]\n"}
+,{"stream_name":"stdout","time":2552.928486513,"data":"{\n"}
+,{"stream_name":"stdout","time":2552.928513658,"data":" \"mode\": \"smoke\",\n"}
+,{"stream_name":"stdout","time":2552.928519539,"data":" \"width\": 672,\n"}
+,{"stream_name":"stdout","time":2552.928525347,"data":" \"model\": \"Qwen/Qwen2.5-VL-3B-Instruct\",\n"}
+,{"stream_name":"stdout","time":2552.928531408,"data":" \"revision\": \"66285546d2b821cf421d4f5eb2576359d3770cd3\",\n"}
+,{"stream_name":"stdout","time":2552.928537393,"data":" \"n_passes\": 800,\n"}
+,{"stream_name":"stdout","time":2552.928542171,"data":" \"expected_passes\": 800,\n"}
+,{"stream_name":"stdout","time":2552.928546957,"data":" \"worker_exit_codes\": [\n"}
+,{"stream_name":"stdout","time":2552.928551731,"data":"  0,\n"}
+,{"stream_name":"stdout","time":2552.928556433,"data":"  0\n"}
+,{"stream_name":"stdout","time":2552.928580697,"data":" ],\n"}
+,{"stream_name":"stdout","time":2552.928585175,"data":" \"secs_per_pass_mean\": 5.601717109382153,\n"}
+,{"stream_name":"stdout","time":2552.928589361,"data":" \"secs_per_pass_p95\": 5.73331470489502,\n"}
+,{"stream_name":"stdout","time":2552.928593386,"data":" \"n_tok_mean\": 2776.575,\n"}
+,{"stream_name":"stdout","time":2552.928597316,"data":" \"any_nan\": true,\n"}
+,{"stream_name":"stdout","time":2552.928601222,"data":" \"yes_no_mass_median\": 0.9950092434883118,\n"}
+,{"stream_name":"stdout","time":2552.928605163,"data":" \"yes_no_mass_min\": 0.9928673505783081,\n"}
+,{"stream_name":"stdout","time":2552.928608802,"data":" \"top_tokens\": {\n"}
+,{"stream_name":"stdout","time":2552.928612456,"data":"  \"No\": 781,\n"}
+,{"stream_name":"stdout","time":2552.928616498,"data":"  \"Yes\": 17,\n"}
+,{"stream_name":"stdout","time":2552.928620838,"data":"  \"!\": 2\n"}
+,{"stream_name":"stdout","time":2552.928624632,"data":" },\n"}
+,{"stream_name":"stdout","time":2552.928628292,"data":" \"C1_sd_s_final\": 0.18686782418507905,\n"}
+,{"stream_name":"stdout","time":2552.928632306,"data":" \"C1_yes_rate\": 0.0,\n"}
+,{"stream_name":"stdout","time":2552.928636197,"data":" \"order_effect_mean_abs\": 0.1994830822586117,\n"}
+,{"stream_name":"stdout","time":2552.928639666,"data":" \"determinism_max_abs_ds\": 0.0\n"}
+,{"stream_name":"stdout","time":2552.92864321,"data":"}\n"}
+,{"stream_name":"stdout","time":2552.930168403,"data":"DONE\n"}
+,{"stream_name":"stderr","time":2557.537015805,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":2557.537064825,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":2557.751368453,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":2557.751397065,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":2558.530040286,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":2559.185373924,"data":"[NbConvertApp] Writing 441855 bytes to __results__.html\n"}
+]

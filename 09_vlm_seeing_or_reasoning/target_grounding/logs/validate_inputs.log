@@ -1,0 +1,26 @@
+PASS  V1_provenance {"windows_sha_ok": true, "samples_sha_ok": true, "pm_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3", "probe_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3"}
+PASS  V1_ids_labels {"n_windows": 694, "n_std": 694, "n_pm_cues": 694, "clips": 19, "walkers_std": 217, "walkers_pm": 257}
+PASS  V1w_walking_alignment {"f0f1_vs_window": 0, "unchanged_mismatch": 0, "changed_flag_mismatch": 0, "changed_n": 494, "changed_walking_differs": 76, "pm_walking_pos": 257}
+PASS  V1_coverage_finite {"changed_covered": 494, "anchors_covered": 10, "finite": true}
+person:ENC     max_rel 0.0008 min_cos 1.00000 ident 7/10 V2 True V3 True
+person:VIS@4   max_rel 0.0007 min_cos 1.00000 ident 7/10 V2 True V3 True
+person:VIS@9   max_rel 0.0008 min_cos 1.00000 ident 7/10 V2 True V3 True
+person:VIS@14  max_rel 0.0007 min_cos 1.00000 ident 7/10 V2 True V3 True
+person:VIS@18  max_rel 0.0009 min_cos 1.00000 ident 7/10 V2 True V3 True
+person:VIS@23  max_rel 0.0012 min_cos 1.00000 ident 7/10 V2 True V3 True
+person:VIS@27  max_rel 0.0017 min_cos 1.00000 ident 7/10 V2 True V3 True
+scene:ENC      max_rel 0.0015 min_cos 1.00000 ident 7/10 V2 True V3 True
+scene:VIS@4    max_rel 0.0013 min_cos 1.00000 ident 7/10 V2 True V3 True
+scene:VIS@9    max_rel 0.0013 min_cos 1.00000 ident 7/10 V2 True V3 True
+scene:VIS@14   max_rel 0.0010 min_cos 1.00000 ident 7/10 V2 True V3 True
+scene:VIS@18   max_rel 0.0013 min_cos 1.00000 ident 7/10 V2 True V3 True
+scene:VIS@23   max_rel 0.0018 min_cos 1.00000 ident 7/10 V2 True V3 True
+scene:VIS@27   max_rel 0.0025 min_cos 1.00000 ident 7/10 V2 True V3 True
+q:Q@4          max_rel 0.0010 min_cos 1.00000 ident 7/10 V2 True V3 True
+q:Q@9          max_rel 0.0014 min_cos 1.00000 ident 7/10 V2 True V3 True
+q:Q@14         max_rel 0.0014 min_cos 1.00000 ident 7/10 V2 True V3 True
+q:Q@18         max_rel 0.0013 min_cos 1.00000 ident 7/10 V2 True V3 True
+q:Q@23         max_rel 0.0013 min_cos 1.00000 ident 7/10 V2 True V3 True
+q:Q@27         max_rel 0.0016 min_cos 1.00000 ident 7/10 V2 True V3 True
+PASS  V2_any_crossing_source_and_walking_candidate {"crossing": ["ENC", "VIS@4", "VIS@9", "VIS@14", "VIS@18", "VIS@23", "VIS@27"], "walking": ["Q@4", "Q@9", "Q@14", "Q@18", "Q@23", "Q@27", "ENC", "VIS@4", "VIS@9", "VIS@14", "VIS@18", "VIS@23", "VIS@27"]}
+HARD FAILS: []

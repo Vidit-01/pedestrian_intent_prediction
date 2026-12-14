@@ -1,0 +1,4 @@
+frozen {"b1": {"walking": ["word@18", "final@28"], "looking": ["word@16", "final@28"], "crosswalk": ["word@16", "final@26"], "signal": ["word@8", "final@28"], "intersection": ["word@8", "final@28"]}, "b2": {"cross": ["person@2", "scene@18", "final@28"]}}
+B1 checks {'pre@0': nan, 'pre@18': nan, 'sham@0': nan, 'sham@18': nan, 'complete@18': nan} | deltas {'walking': 0.225, 'looking': -0.168, 'crosswalk': -0.039, 'signal': -0.069, 'intersection': -0.07}
+B2 gate {'complete@0': 0.0, 'sham_person@0': 0.0, 'sham_person@18': 0.0} pass True | E {'cross': (0.042, 0.01), 'walking': (0.063, -0.009)}
+exit 0

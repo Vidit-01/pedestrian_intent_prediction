@@ -1,0 +1,164 @@
+[{"stream_name":"stdout","time":19.508843888,"data":"---------------------------------------------------------\n"}
+,{"stream_name":"stdout","time":19.508898856,"data":"Generating database for pie\n"}
+,{"stream_name":"stdout","time":19.509062608,"data":"Getting annotations for set01, video_0001\n"}
+,{"stream_name":"stdout","time":19.50907627,"data":"/kaggle/working/PIE/annotations/annotations/set01/video_0001_annt.xml\n"}
+,{"stream_name":"stdout","time":20.039400869,"data":"Getting annotations for set01, video_0002\n"}
+,{"stream_name":"stdout","time":20.039432106,"data":"/kaggle/working/PIE/annotations/annotations/set01/video_0002_annt.xml\n"}
+,{"stream_name":"stdout","time":22.365347422,"data":"Getting annotations for set01, video_0003\n"}
+,{"stream_name":"stdout","time":22.365386379,"data":"/kaggle/working/PIE/annotations/annotations/set01/video_0003_annt.xml\n"}
+,{"stream_name":"stdout","time":23.817664003,"data":"Getting annotations for set01, video_0004\n"}
+,{"stream_name":"stdout","time":23.817700188,"data":"/kaggle/working/PIE/annotations/annotations/set01/video_0004_annt.xml\n"}
+,{"stream_name":"stdout","time":24.170076906,"data":"Getting annotations for set02, video_0001\n"}
+,{"stream_name":"stdout","time":24.170111,"data":"/kaggle/working/PIE/annotations/annotations/set02/video_0001_annt.xml\n"}
+,{"stream_name":"stdout","time":25.790799169,"data":"Getting annotations for set02, video_0002\n"}
+,{"stream_name":"stdout","time":25.790843682,"data":"/kaggle/working/PIE/annotations/annotations/set02/video_0002_annt.xml\n"}
+,{"stream_name":"stdout","time":28.33583146,"data":"Getting annotations for set02, video_0003\n"}
+,{"stream_name":"stdout","time":28.335868977,"data":"/kaggle/working/PIE/annotations/annotations/set02/video_0003_annt.xml\n"}
+,{"stream_name":"stdout","time":29.008636022,"data":"Getting annotations for set03, video_0001\n"}
+,{"stream_name":"stdout","time":29.008693534,"data":"/kaggle/working/PIE/annotations/annotations/set03/video_0001_annt.xml\n"}
+,{"stream_name":"stdout","time":30.006825065,"data":"Getting annotations for set03, video_0002\n"}
+,{"stream_name":"stdout","time":30.006859955,"data":"/kaggle/working/PIE/annotations/annotations/set03/video_0002_annt.xml\n"}
+,{"stream_name":"stdout","time":30.988585106,"data":"Getting annotations for set03, video_0003\n"}
+,{"stream_name":"stdout","time":30.988643712,"data":"/kaggle/working/PIE/annotations/annotations/set03/video_0003_annt.xml\n"}
+,{"stream_name":"stdout","time":33.436200849,"data":"Getting annotations for set03, video_0004\n"}
+,{"stream_name":"stdout","time":33.43623749,"data":"/kaggle/working/PIE/annotations/annotations/set03/video_0004_annt.xml\n"}
+,{"stream_name":"stdout","time":34.936635013,"data":"Getting annotations for set03, video_0005\n"}
+,{"stream_name":"stdout","time":34.936671151,"data":"/kaggle/working/PIE/annotations/annotations/set03/video_0005_annt.xml\n"}
+,{"stream_name":"stdout","time":35.95512846,"data":"Getting annotations for set03, video_0006\n"}
+,{"stream_name":"stdout","time":35.955164675,"data":"/kaggle/working/PIE/annotations/annotations/set03/video_0006_annt.xml\n"}
+,{"stream_name":"stdout","time":37.130181426,"data":"Getting annotations for set03, video_0007\n"}
+,{"stream_name":"stdout","time":37.130227589,"data":"/kaggle/working/PIE/annotations/annotations/set03/video_0007_annt.xml\n"}
+,{"stream_name":"stdout","time":38.368275087,"data":"Getting annotations for set03, video_0008\n"}
+,{"stream_name":"stdout","time":38.368332515,"data":"/kaggle/working/PIE/annotations/annotations/set03/video_0008_annt.xml\n"}
+,{"stream_name":"stdout","time":39.932444501,"data":"Getting annotations for set03, video_0009\n"}
+,{"stream_name":"stdout","time":39.932522247,"data":"/kaggle/working/PIE/annotations/annotations/set03/video_0009_annt.xml\n"}
+,{"stream_name":"stdout","time":41.665850182,"data":"Getting annotations for set03, video_0010\n"}
+,{"stream_name":"stdout","time":41.665884728,"data":"/kaggle/working/PIE/annotations/annotations/set03/video_0010_annt.xml\n"}
+,{"stream_name":"stdout","time":45.596930464,"data":"Getting annotations for set03, video_0011\n"}
+,{"stream_name":"stdout","time":45.596999149,"data":"/kaggle/working/PIE/annotations/annotations/set03/video_0011_annt.xml\n"}
+,{"stream_name":"stdout","time":47.087338943,"data":"Getting annotations for set03, video_0012\n"}
+,{"stream_name":"stdout","time":47.087381169,"data":"/kaggle/working/PIE/annotations/annotations/set03/video_0012_annt.xml\n"}
+,{"stream_name":"stdout","time":49.109923326,"data":"Getting annotations for set03, video_0013\n"}
+,{"stream_name":"stdout","time":49.109979979,"data":"/kaggle/working/PIE/annotations/annotations/set03/video_0013_annt.xml\n"}
+,{"stream_name":"stdout","time":49.609832081,"data":"Getting annotations for set03, video_0014\n"}
+,{"stream_name":"stdout","time":49.609870105,"data":"/kaggle/working/PIE/annotations/annotations/set03/video_0014_annt.xml\n"}
+,{"stream_name":"stdout","time":50.07985767,"data":"Getting annotations for set03, video_0015\n"}
+,{"stream_name":"stdout","time":50.079901883,"data":"/kaggle/working/PIE/annotations/annotations/set03/video_0015_annt.xml\n"}
+,{"stream_name":"stdout","time":52.482194873,"data":"Getting annotations for set03, video_0016\n"}
+,{"stream_name":"stdout","time":52.48224524,"data":"/kaggle/working/PIE/annotations/annotations/set03/video_0016_annt.xml\n"}
+,{"stream_name":"stdout","time":54.443344222,"data":"Getting annotations for set03, video_0017\n"}
+,{"stream_name":"stdout","time":54.443378886,"data":"/kaggle/working/PIE/annotations/annotations/set03/video_0017_annt.xml\n"}
+,{"stream_name":"stdout","time":55.087056456,"data":"Getting annotations for set03, video_0018\n"}
+,{"stream_name":"stdout","time":55.087120612,"data":"/kaggle/working/PIE/annotations/annotations/set03/video_0018_annt.xml\n"}
+,{"stream_name":"stdout","time":56.069101355,"data":"Getting annotations for set03, video_0019\n"}
+,{"stream_name":"stdout","time":56.069136365,"data":"/kaggle/working/PIE/annotations/annotations/set03/video_0019_annt.xml\n"}
+,{"stream_name":"stdout","time":56.473308341,"data":"Getting annotations for set04, video_0001\n"}
+,{"stream_name":"stdout","time":56.47333865,"data":"/kaggle/working/PIE/annotations/annotations/set04/video_0001_annt.xml\n"}
+,{"stream_name":"stdout","time":58.364950519,"data":"Getting annotations for set04, video_0002\n"}
+,{"stream_name":"stdout","time":58.365007813,"data":"/kaggle/working/PIE/annotations/annotations/set04/video_0002_annt.xml\n"}
+,{"stream_name":"stdout","time":59.672087825,"data":"Getting annotations for set04, video_0003\n"}
+,{"stream_name":"stdout","time":59.672148507,"data":"/kaggle/working/PIE/annotations/annotations/set04/video_0003_annt.xml\n"}
+,{"stream_name":"stdout","time":61.065280801,"data":"Getting annotations for set04, video_0004\n"}
+,{"stream_name":"stdout","time":61.065319468,"data":"/kaggle/working/PIE/annotations/annotations/set04/video_0004_annt.xml\n"}
+,{"stream_name":"stdout","time":62.278496422,"data":"Getting annotations for set04, video_0005\n"}
+,{"stream_name":"stdout","time":62.278536687,"data":"/kaggle/working/PIE/annotations/annotations/set04/video_0005_annt.xml\n"}
+,{"stream_name":"stdout","time":63.375815549,"data":"Getting annotations for set04, video_0006\n"}
+,{"stream_name":"stdout","time":63.375853117,"data":"/kaggle/working/PIE/annotations/annotations/set04/video_0006_annt.xml\n"}
+,{"stream_name":"stdout","time":64.719515204,"data":"Getting annotations for set04, video_0007\n"}
+,{"stream_name":"stdout","time":64.719557471,"data":"/kaggle/working/PIE/annotations/annotations/set04/video_0007_annt.xml\n"}
+,{"stream_name":"stdout","time":67.929673028,"data":"Getting annotations for set04, video_0008\n"}
+,{"stream_name":"stdout","time":67.92972981,"data":"/kaggle/working/PIE/annotations/annotations/set04/video_0008_annt.xml\n"}
+,{"stream_name":"stdout","time":69.380285038,"data":"Getting annotations for set04, video_0009\n"}
+,{"stream_name":"stdout","time":69.380323629,"data":"/kaggle/working/PIE/annotations/annotations/set04/video_0009_annt.xml\n"}
+,{"stream_name":"stdout","time":71.411906504,"data":"Getting annotations for set04, video_0010\n"}
+,{"stream_name":"stdout","time":71.411993539,"data":"/kaggle/working/PIE/annotations/annotations/set04/video_0010_annt.xml\n"}
+,{"stream_name":"stdout","time":72.809389435,"data":"Getting annotations for set04, video_0011\n"}
+,{"stream_name":"stdout","time":72.809429204,"data":"/kaggle/working/PIE/annotations/annotations/set04/video_0011_annt.xml\n"}
+,{"stream_name":"stdout","time":73.816467324,"data":"Getting annotations for set04, video_0012\n"}
+,{"stream_name":"stdout","time":73.816508829,"data":"/kaggle/working/PIE/annotations/annotations/set04/video_0012_annt.xml\n"}
+,{"stream_name":"stdout","time":76.617085216,"data":"Getting annotations for set04, video_0013\n"}
+,{"stream_name":"stdout","time":76.617118741,"data":"/kaggle/working/PIE/annotations/annotations/set04/video_0013_annt.xml\n"}
+,{"stream_name":"stdout","time":77.245754129,"data":"Getting annotations for set04, video_0014\n"}
+,{"stream_name":"stdout","time":77.245788943,"data":"/kaggle/working/PIE/annotations/annotations/set04/video_0014_annt.xml\n"}
+,{"stream_name":"stdout","time":77.7280941,"data":"Getting annotations for set04, video_0015\n"}
+,{"stream_name":"stdout","time":77.728132663,"data":"/kaggle/working/PIE/annotations/annotations/set04/video_0015_annt.xml\n"}
+,{"stream_name":"stdout","time":78.840934673,"data":"Getting annotations for set04, video_0016\n"}
+,{"stream_name":"stdout","time":78.8410103,"data":"/kaggle/working/PIE/annotations/annotations/set04/video_0016_annt.xml\n"}
+,{"stream_name":"stdout","time":79.416916944,"data":"Getting annotations for set05, video_0001\n"}
+,{"stream_name":"stdout","time":79.416956316,"data":"/kaggle/working/PIE/annotations/annotations/set05/video_0001_annt.xml\n"}
+,{"stream_name":"stdout","time":80.042799025,"data":"Getting annotations for set05, video_0002\n"}
+,{"stream_name":"stdout","time":80.042828267,"data":"/kaggle/working/PIE/annotations/annotations/set05/video_0002_annt.xml\n"}
+,{"stream_name":"stdout","time":80.204131493,"data":"Getting annotations for set06, video_0001\n"}
+,{"stream_name":"stdout","time":80.204171716,"data":"/kaggle/working/PIE/annotations/annotations/set06/video_0001_annt.xml\n"}
+,{"stream_name":"stdout","time":81.354969954,"data":"Getting annotations for set06, video_0002\n"}
+,{"stream_name":"stdout","time":81.355036778,"data":"/kaggle/working/PIE/annotations/annotations/set06/video_0002_annt.xml\n"}
+,{"stream_name":"stdout","time":82.540029336,"data":"Getting annotations for set06, video_0003\n"}
+,{"stream_name":"stdout","time":82.540064422,"data":"/kaggle/working/PIE/annotations/annotations/set06/video_0003_annt.xml\n"}
+,{"stream_name":"stdout","time":83.058174831,"data":"Getting annotations for set06, video_0004\n"}
+,{"stream_name":"stdout","time":83.058209741,"data":"/kaggle/working/PIE/annotations/annotations/set06/video_0004_annt.xml\n"}
+,{"stream_name":"stdout","time":84.347546557,"data":"Getting annotations for set06, video_0005\n"}
+,{"stream_name":"stdout","time":84.347578929,"data":"/kaggle/working/PIE/annotations/annotations/set06/video_0005_annt.xml\n"}
+,{"stream_name":"stdout","time":85.073645332,"data":"Getting annotations for set06, video_0006\n"}
+,{"stream_name":"stdout","time":85.073680494,"data":"/kaggle/working/PIE/annotations/annotations/set06/video_0006_annt.xml\n"}
+,{"stream_name":"stdout","time":85.56393252,"data":"Getting annotations for set06, video_0007\n"}
+,{"stream_name":"stdout","time":85.563993312,"data":"/kaggle/working/PIE/annotations/annotations/set06/video_0007_annt.xml\n"}
+,{"stream_name":"stdout","time":87.194960549,"data":"Getting annotations for set06, video_0008\n"}
+,{"stream_name":"stdout","time":87.195019815,"data":"/kaggle/working/PIE/annotations/annotations/set06/video_0008_annt.xml\n"}
+,{"stream_name":"stdout","time":87.93207261,"data":"Getting annotations for set06, video_0009\n"}
+,{"stream_name":"stdout","time":87.932153212,"data":"/kaggle/working/PIE/annotations/annotations/set06/video_0009_annt.xml\n"}
+,{"stream_name":"stdout","time":92.102070438,"data":"The database is written to /kaggle/working/PIE/annotations/data_cache/pie_database.pkl\n"}
+,{"stream_name":"stdout","time":111.936846964,"data":"local parser vs official database mismatches: {'frames': 0, 'bbox': 0, 'cross': 0, 'crossing': 0, 'crossing_point': 0, 'intention_prob': 0, 'obd_speed': 0}\n"}
+,{"stream_name":"stdout","time":112.801720721,"data":"train_S1 {\"n\": 843, \"pos\": 227, \"clips\": 23, \"irrelevant\": 269, \"tracks_with_missing_speed\": 0, \"tte\": {\"30\": 155, \"36\": 131, \"42\": 146, \"48\": 132, \"54\": 124, \"60\": 155}, \"log\": {\"noncross_cp_minus_last=-2\": 617, \"noncontiguous_window\": 1, \"neg_start_window_dropped\": 373, \"no_valid_window\": 37, \"noncross_cp_minus_last=-1\": 6}}\n"}
+,{"stream_name":"stdout","time":112.801771564,"data":"---------------------------------------------------------\n"}
+,{"stream_name":"stdout","time":112.80177927,"data":"Generating trajectory sequence data\n"}
+,{"stream_name":"stdout","time":112.801784727,"data":"fstride: 1\n"}
+,{"stream_name":"stdout","time":112.801791644,"data":"sample_type: all\n"}
+,{"stream_name":"stdout","time":112.801800933,"data":"height_rng: [0, inf]\n"}
+,{"stream_name":"stdout","time":112.801804317,"data":"squarify_ratio: 0\n"}
+,{"stream_name":"stdout","time":112.801807601,"data":"data_split_type: default\n"}
+,{"stream_name":"stdout","time":112.801810959,"data":"seq_type: crossing\n"}
+,{"stream_name":"stdout","time":112.80181431,"data":"min_track_size: 16\n"}
+,{"stream_name":"stdout","time":112.80181779,"data":"random_params: {'ratios': None, 'val_data': True, 'regen_data': False}\n"}
+,{"stream_name":"stdout","time":112.801821429,"data":"kfold_params: {'num_folds': 5, 'fold': 1}\n"}
+,{"stream_name":"stdout","time":112.801824757,"data":"---------------------------------------------------------\n"}
+,{"stream_name":"stdout","time":112.801828163,"data":"Generating database for pie\n"}
+,{"stream_name":"stdout","time":116.331421042,"data":"pie annotations loaded from /kaggle/working/PIE/annotations/data_cache/pie_database.pkl\n"}
+,{"stream_name":"stdout","time":116.331463887,"data":"---------------------------------------------------------\n"}
+,{"stream_name":"stdout","time":116.331471481,"data":"Generating crossing data\n"}
+,{"stream_name":"stdout","time":116.331476886,"data":"Excluding tracks with less than 16\n"}
+,{"stream_name":"stdout","time":121.876040299,"data":"Subset: train\n"}
+,{"stream_name":"stdout","time":121.876112552,"data":"Number of pedestrians: 880 \n"}
+,{"stream_name":"stdout","time":121.876140207,"data":"Total number of samples: 875 \n"}
+,{"stream_name":"stdout","time":122.615137608,"data":"cross-check [train]: {\"ours\": 843, \"generator\": 875, \"common\": 843, \"event_mismatches\": 0, \"label_mismatches\": 0, \"window_not_in_benchmark_candidates\": 0, \"tte_mismatches\": 0, \"only_ours\": 0, \"only_generator\": 32}\n"}
+,{"stream_name":"stdout","time":246.446582658,"data":"set01 video_0001 {'needed': 274, 'written': 274, 'clip_frames': 18000, 'secs': 122}\n"}
+,{"stream_name":"stdout","time":362.052869668,"data":"set01 video_0002 {'needed': 440, 'written': 440, 'clip_frames': 18000, 'secs': 116}\n"}
+,{"stream_name":"stdout","time":491.38059485,"data":"set01 video_0003 {'needed': 623, 'written': 623, 'clip_frames': 18000, 'secs': 129}\n"}
+,{"stream_name":"stdout","time":547.494522797,"data":"set01 video_0004 {'needed': 122, 'written': 122, 'clip_frames': 9840, 'secs': 56}\n"}
+,{"stream_name":"stdout","time":678.36019337,"data":"set02 video_0001 {'needed': 494, 'written': 494, 'clip_frames': 18000, 'secs': 131}\n"}
+,{"stream_name":"stdout","time":809.81714757,"data":"set02 video_0002 {'needed': 695, 'written': 695, 'clip_frames': 18000, 'secs': 131}\n"}
+,{"stream_name":"stdout","time":856.104355805,"data":"set02 video_0003 {'needed': 294, 'written': 294, 'clip_frames': 6990, 'secs': 46}\n"}
+,{"stream_name":"stdout","time":979.268829387,"data":"set04 video_0001 {'needed': 449, 'written': 449, 'clip_frames': 16200, 'secs': 123}\n"}
+,{"stream_name":"stdout","time":1112.177056027,"data":"set04 video_0002 {'needed': 808, 'written': 808, 'clip_frames': 15900, 'secs': 133}\n"}
+,{"stream_name":"stdout","time":1243.604390888,"data":"set04 video_0003 {'needed': 575, 'written': 575, 'clip_frames': 16200, 'secs': 131}\n"}
+,{"stream_name":"stdout","time":1372.129100735,"data":"set04 video_0004 {'needed': 521, 'written': 521, 'clip_frames': 18000, 'secs': 129}\n"}
+,{"stream_name":"stdout","time":1500.591665889,"data":"set04 video_0005 {'needed': 309, 'written': 309, 'clip_frames': 16200, 'secs': 128}\n"}
+,{"stream_name":"stdout","time":1647.206628407,"data":"set04 video_0006 {'needed': 484, 'written': 484, 'clip_frames': 18000, 'secs': 147}\n"}
+,{"stream_name":"stdout","time":1797.878901526,"data":"set04 video_0007 {'needed': 962, 'written': 962, 'clip_frames': 18150, 'secs': 151}\n"}
+,{"stream_name":"stdout","time":1927.424424256,"data":"set04 video_0008 {'needed': 416, 'written': 416, 'clip_frames': 18000, 'secs': 130}\n"}
+,{"stream_name":"stdout","time":2075.819703594,"data":"set04 video_0009 {'needed': 627, 'written': 627, 'clip_frames': 18000, 'secs': 148}\n"}
+,{"stream_name":"stdout","time":2200.395430912,"data":"set04 video_0010 {'needed': 566, 'written': 566, 'clip_frames': 18000, 'secs': 125}\n"}
+,{"stream_name":"stdout","time":2313.995225965,"data":"set04 video_0011 {'needed': 163, 'written': 163, 'clip_frames': 14400, 'secs': 114}\n"}
+,{"stream_name":"stdout","time":2497.045904348,"data":"set04 video_0012 {'needed': 1060, 'written': 1060, 'clip_frames': 21600, 'secs': 183}\n"}
+,{"stream_name":"stdout","time":2646.557162318,"data":"set04 video_0013 {'needed': 255, 'written': 255, 'clip_frames': 18000, 'secs': 150}\n"}
+,{"stream_name":"stdout","time":2784.105821811,"data":"set04 video_0014 {'needed': 202, 'written': 202, 'clip_frames': 18000, 'secs': 138}\n"}
+,{"stream_name":"stdout","time":2926.146214899,"data":"set04 video_0015 {'needed': 481, 'written': 481, 'clip_frames': 18000, 'secs': 142}\n"}
+,{"stream_name":"stdout","time":3062.390876898,"data":"set04 video_0016 {'needed': 210, 'written': 210, 'clip_frames': 18300, 'secs': 136}\n"}
+,{"stream_name":"stdout","time":3074.130459986,"data":"frames.tar MB: 904\n"}
+,{"stream_name":"stdout","time":3074.130550065,"data":"DONE\n"}
+,{"stream_name":"stderr","time":3087.472695365,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":3087.472736312,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":3088.021010081,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":3088.021051861,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":3091.610515359,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":3093.446372349,"data":"[NbConvertApp] Writing 426090 bytes to __results__.html\n"}
+]

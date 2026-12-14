@@ -1,0 +1,54 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+[info] built video-level folds A/B inside train
+[data] N=827 T=197 d=768 train=647 val=180 eval(val)=180
+[rashomon] family all: trained 48, best val AUROC 0.884, kept 2
+[rashomon] family A: trained 24, best val AUROC 0.869, kept 3
+[rashomon] family B: trained 24, best val AUROC 0.822, kept 3
+[geometry] {
+ "all": {
+  "n": 2,
+  "cos_median": 0.9591021801165427,
+  "cos_min": 0.9591021801165427,
+  "cos_q05": 0.9591021801165427,
+  "effective_rank": 1.0417334071055364
+ },
+ "A": {
+  "n": 3,
+  "cos_median": 0.9764893341612217,
+  "cos_min": 0.9604376283932984,
+  "cos_q05": 0.9620427989700907,
+  "effective_rank": 1.0330256220154512
+ },
+ "B": {
+  "n": 3,
+  "cos_median": 0.8514604427161891,
+  "cos_min": 0.8091226023951674,
+  "cos_q05": 0.8133563864272696,
+  "effective_rank": 1.182692728910733
+ },
+ "cross_fold_cos_median": 0.3082967316836946
+}
+[geometry] KILL FLAG: same-data readouts near-identical
+[identity] <g_k, mu_eval> / margin_k over 8 readouts: median=0.101 range=[0.060, 0.151]  (1.0 = steering along the class mean == decoding)
+[confounds] ['action', 'box', 'vertical', 'context']: deltas={'action': np.float64(-0.033), 'box': np.float64(-0.248), 'vertical': np.float64(0.256), 'context': np.float64(0.506)}
+[confounds] share of first-order steering effect replayed from confounds, across readouts: median=0.164 range=[0.043, 0.194]
+[confounds] best readout all|linear|wd0.01|b1: raw=0.6226 adjusted=0.5958 terms={'action': -0.0023, 'box': -0.0263, 'vertical': -0.0114, 'context': 0.0668}
+[calibration] 200 random dirs: frac>95th=0.050 frac<5th=0.045 KS p=0.614
+
+================ DIRECTION AUDIT ================
+classmean_A              built_on=A   cos(v,g_anchor)=+0.143 |v_perp|=0.990  self-eval |r|=5.66e-15  DISJOINT pct=100.0 p=4.05e-05 pass_rate=1.00  same-data pass_rate=1.00
+                         +nuisance: DISJOINT pct=96.5 p=0.0354
+                         empirical: R2(first order)=0.9982 pct emp=100.0 vs analytic=100.0
+classmean_B              built_on=B   cos(v,g_anchor)=+0.264 |v_perp|=0.964  self-eval |r|=9.32e-15  DISJOINT pct=89.7 p=0.103 pass_rate=0.00  same-data pass_rate=0.50
+                         +nuisance: DISJOINT pct=4.0 p=0.96
+random                   built_on=A   cos(v,g_anchor)=-0.019 |v_perp|=1.000  self-eval |r|=5.66e-15  DISJOINT pct=0.2 p=0.998 pass_rate=0.00  same-data pass_rate=0.00
+                         +nuisance: DISJOINT pct=0.1 p=0.999
+                         empirical: R2(first order)=0.9987 pct emp=2.0 vs analytic=0.3
+anchor_gradient_all      built_on=all cos(v,g_anchor)=+1.000 |v_perp|=0.000  -> v lies inside the matched subspace: controls == v, test undefined
+v                        built_on=all cos(v,g_anchor)=+0.117 |v_perp|=0.993  self-eval |r|=2.48e-15  same-data pass_rate=0.00
+v_s                      built_on=all cos(v,g_anchor)=+0.099 |v_perp|=0.995  self-eval |r|=2.48e-15  same-data pass_rate=0.00
+v_w                      built_on=all cos(v,g_anchor)=-0.009 |v_perp|=1.000  self-eval |r|=2.48e-15  same-data pass_rate=0.00
+d_action_r2              built_on=all cos(v,g_anchor)=+0.020 |v_perp|=1.000  self-eval |r|=2.48e-15  same-data pass_rate=0.00
+d_context_r2             built_on=all cos(v,g_anchor)=+0.041 |v_perp|=0.999  self-eval |r|=2.48e-15  same-data pass_rate=1.00
+
+[saved] C:/Users/Siddhesh/OneDrive/Desktop/Sweden/Steer/steering_replay_project/runs/2026-12-04_stage0/rashomon_audit.json

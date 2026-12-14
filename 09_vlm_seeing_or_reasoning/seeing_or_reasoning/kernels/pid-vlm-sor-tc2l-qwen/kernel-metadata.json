@@ -1,0 +1,19 @@
+{
+ "id": "siddheshnadkarni/pid-vlm-sor-tc2l-qwen",
+ "title": "pid-vlm-sor-tc2l-qwen",
+ "code_file": "pid-vlm-sor-tc2l-qwen.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": true,
+ "enable_gpu": true,
+ "enable_internet": true,
+ "dataset_sources": [
+  "siddheshnadkarni/pid-vlm-sor-jobs"
+ ],
+ "kernel_sources": [
+  "siddheshnadkarni/pid-vlm-pilot-data-test"
+ ],
+ "competition_sources": [],
+ "model_sources": [],
+ "machine_shape": "NvidiaTeslaT4"
+}

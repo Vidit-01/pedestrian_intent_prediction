@@ -1,0 +1,50 @@
+torch 2.11.0+cu130 GPU 0: Tesla T4 (UUID: GPU-1a65c00e-fda1-be63-46f7-5b26a4612061)
+GPU 1: Tesla T4 (UUID: GPU-06c2db7c-0577-ec92-3dee-7e0d3f094426)
+
+transformers 4.51.3 | stage SMOKE | gpus 2
+data gate passed: val 239 rows, frames /kaggle/input/datasets/siddheshnadkarni242/walk-pilot-s1v/frames/frames
+data gate passed: val 239 rows, frames /kaggle/input/datasets/siddheshnadkarni242/walk-pilot-s1v/frames/frames
+[gpu0] V1 6_3_1807: full -1.1403 split -1.1423 cap -1.1423 emb -1.1423 cached -1.1398506164550781
+[gpu1] V1 6_4_1836: full -0.3604 split -0.3579 cap -0.3579 emb -0.3579 cached -0.3616828918457031
+[gpu1] V6 walking s clean 0.387 corr 0.321 complete18 0.367 sham 0.321 person@0 0.361
+[gpu0] V6 walking s clean 0.027 corr 0.242 complete18 0.153 sham 0.242 person@0 0.013
+[gpu1] V1 6_7_1914: full -0.7436 split -0.7426 cap -0.7426 emb -0.7426 cached -0.7436122894287109
+[gpu0] V1 6_7_1907: full -0.9252 split -0.9172 cap -0.9172 emb -0.9172 cached -0.923952043056488
+[gpu1] V6 walking s clean -1.163 corr -0.266 complete18 -1.054 sham -0.266 person@0 -1.119
+[gpu0] V6 walking s clean 0.173 corr -0.289 complete18 0.111 sham -0.289 person@0 0.164
+[gpu1] V1 6_8_1938: full -0.8053 split -0.8090 cap -0.8090 emb -0.8090 cached -0.8054580688476562
+[gpu0] V1 6_8_1924: full -0.4389 split -0.4386 cap -0.4386 emb -0.4386 cached -0.4389171600341797
+[gpu1] V1 6_9_1966: full -0.5201 split -0.5194 cap -0.5194 emb -0.5194 cached -0.5247726440429688
+[gpu0] V1 6_9_1952: full -0.3700 split -0.3683 cap -0.3683 emb -0.3683 cached -0.3694171905517578
+[gpu1] smoke done
+[gpu0] smoke done
+worker exit codes [0, 0]
+stage SMOKE wall 0.087 h, exit [0, 0]
+GATE {
+ "d_split_vs_full": 0.008062362670898438,
+ "d_hooks": 0.0,
+ "d_embeds": 0.0,
+ "d_full_vs_frozen_cached": 0.0046710968017578125,
+ "temporal_offgroup_max": 0.0,
+ "temporal_ongroup_min": 46.625,
+ "temporal_offgroup_max_f6": 0.0,
+ "b1_complete_err": 0.0,
+ "b1_pre_err": 0.0,
+ "b1_final36_err": 0.0,
+ "b2_complete_err": 0.1265850067138672,
+ "b2_sham_err": 0.0,
+ "det_spread": 0.0,
+ "det_feat": 0.0,
+ "checks": {
+  "split_equals_full": true,
+  "hooks_neutral": true,
+  "embeds_equal": true,
+  "full_matches_frozen": true,
+  "temporal_confined": true,
+  "b1_patch_identity": true,
+  "b2_patch_identity": false
+ },
+ "PASS": false
+}
+GATE FAILED: later stages not run
+DONE

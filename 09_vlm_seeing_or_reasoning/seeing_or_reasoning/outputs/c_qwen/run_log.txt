@@ -1,0 +1,9 @@
+C_qwen: 5736 jobs from /kaggle/input/datasets/siddheshnadkarni/pid-vlm-sor-jobs/jobs_C.jsonl; kinds {'text': 5736}; views {None: 5736}
+torch 2.11.0+cu130 GPU 0: Tesla T4 (UUID: GPU-9feff681-7b8a-0751-1c9f-ac7f6fd6166c)
+GPU 1: Tesla T4 (UUID: GPU-0d5e0a8c-65fc-1e46-ec99-cc300fa854c5)
+
+transformers 4.51.3
+[gpu1] 2856 jobs, 0 already done
+[gpu0] 2880 jobs, 0 already done
+progress 0/5736 passes (21:57:12)
+worker exit codes [1, 1]

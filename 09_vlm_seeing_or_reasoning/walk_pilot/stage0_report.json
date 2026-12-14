@@ -1,0 +1,95 @@
+{
+ "val_C2_jobs_regenerated_equal_frozen": "478 / 478 identical text",
+ "replay_val_tracks": {
+  "n": 20,
+  "first10_for_replay": [
+   "6_9_1967",
+   "6_4_1843",
+   "6_9_1943",
+   "6_9_1978",
+   "6_4_1853",
+   "5_1_1747",
+   "6_3_1808",
+   "6_5_1877",
+   "6_5_1871",
+   "6_4_1849"
+  ],
+  "all20_for_hook_checks": [
+   "6_9_1967",
+   "6_4_1843",
+   "6_9_1943",
+   "6_9_1978",
+   "6_4_1853",
+   "5_1_1747",
+   "6_3_1808",
+   "6_5_1877",
+   "6_5_1871",
+   "6_4_1849",
+   "6_9_1986",
+   "6_9_1949",
+   "6_9_1962",
+   "6_3_1820",
+   "6_5_1868",
+   "6_4_1836",
+   "6_7_1897",
+   "6_9_1979",
+   "6_9_1983",
+   "6_2_1797"
+  ],
+  "seed": 0
+ },
+ "folds": {
+  "tracks_per_fold": [
+   169,
+   171,
+   163,
+   168,
+   172
+  ],
+  "clips_per_fold": [
+   4,
+   4,
+   5,
+   5,
+   5
+  ],
+  "n_clips": 23
+ },
+ "shuffle": {
+  "eligible_clips": 23,
+  "eligible_tracks": 843,
+  "ineligible_tracks": 0,
+  "per_seed": {
+   "0": {
+    "frac_assigned_differs_from_own": 0.4484,
+    "n_differs": 378
+   },
+   "1": {
+    "frac_assigned_differs_from_own": 0.4437,
+    "n_differs": 374
+   },
+   "2": {
+    "frac_assigned_differs_from_own": 0.4389,
+    "n_differs": 370
+   },
+   "3": {
+    "frac_assigned_differs_from_own": 0.4365,
+    "n_differs": 368
+   },
+   "4": {
+    "frac_assigned_differs_from_own": 0.4555,
+    "n_differs": 384
+   }
+  }
+ },
+ "val_frames_subset": "307 frames for 20 val tracks",
+ "sha256": {
+  "frames_val_replay.tar": "ee1b387708140993d209bf28fe539e6c08abb03008884abc575f8dab8f8644dd",
+  "jobs_R0C2_train.jsonl": "0d9a542871dca255c44648c3f40c1d1c50628e854f915b24f48abef3bf2d1175",
+  "jobs_R0C2_valreplay.jsonl": "7ef98f615912dcebd4589325066cb03b6513b70a32f999ffda8eb41d26f2ce62",
+  "overlay_peds.json": "9ceba6325e3d277b622f266b9ab4ccd0518d19cb8494e7d13d6681f5f4632db7",
+  "r0v_cached_c2.json": "4f7d783f2e30b5b23b26f6cbeeb6ab9c1ed8a988ad6e4ebaf1a03026f3ca75c1",
+  "samples_val_replay.jsonl": "a0b9a62a95846cb5707d62827f277320b3fb7ee8e3ca450c395259ac0b8073cc",
+  "tercile_train.json": "3bf08f3e21cbf41872c33adab412e59a610cc5b910a3c02e2ae5be5dd4aa8b06"
+ }
+}

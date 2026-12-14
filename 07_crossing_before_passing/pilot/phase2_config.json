@@ -1,0 +1,141 @@
+{
+ "frozen_on": "2026-11-20",
+ "note": "Frozen before any Phase-1..3 modelling. Departures are logged in deviations.md from D13.",
+ "typing": "rep (border exit = pass for all non-crossing tracks; irrelevant by end rule; no speed condition)",
+ "split": {
+  "pie": "official: train set01/02/06, val set04/05, test set03 only"
+ },
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "bootstrap": {
+  "B": 2000,
+  "ci": 0.95,
+  "unit": "pedestrian (clustered)",
+  "paired": "same resampled pedestrians across models scored on the same samples",
+  "rng_seed": 2026
+ },
+ "training": {
+  "optimiser": "AdamW",
+  "lr": 0.002,
+  "weight_decay": 0.001,
+  "batch": 512,
+  "max_epochs": 80,
+  "patience": 8,
+  "encoder": "GRU(128)",
+  "early_stopping": "validation only (val NLL for hazard heads, val AUC for binary); never test"
+ },
+ "subsets_pie_test_landmarks": {
+  "unit": "landmark (16-frame history ending at landmark; T = outcome bin, delta = 1 cross / 2 pass / 0 censored; 2 s = 10 bins)",
+  "S1": "cross with T in [6,10]  vs  pass with T in [6,10]",
+  "S2": "cross with T<=10  vs  pass with T<=10",
+  "S3": "cross with T<=10  vs  event-free through 2 s (T>10, or censored with T>=10)",
+  "S4": "cross with T<=10  vs  all other non-cross-in-2s landmarks excluding censored-before-2s",
+  "score": "B-std, B-lm, B-lm-2s: probability output; CR and variants: F1 (cumulative cross incidence) at 2 s. AUC unweighted, ties 0.5."
+ },
+ "own_windows": "WACV windows (TTE 30-60, obs 16, overlap 0.6) on PIE set03",
+ "phase_control": {
+  "rule": "reference rule from the temporal-validity repo as reimplemented in code/p5b_phase_control.py (floor from TRAIN positives, rng 42)",
+  "matched_windows": "saved once, then used for all models",
+  "metrics": [
+   "AUC on matched test windows",
+   "AUC stratified by frames-to-end (6 quantile strata, pair-weighted)"
+  ],
+  "B-std matched-trained": "retrained on matched train windows, 5 seeds",
+  "landmark-trained models": "scored on matched test windows without retraining"
+ },
+ "phase1": {
+  "models": [
+   "B-std",
+   "B-lm",
+   "B-lm-2s",
+   "CR"
+  ],
+  "feature_sets": [
+   "F0",
+   "F1",
+   "F2"
+  ],
+  "feature_groups_Bstd": {
+   "ego_speed_acc": [
+    7,
+    8
+   ],
+   "box_height_growth": [
+    3,
+    6
+   ],
+   "box_xy_velocity": [
+    0,
+    1,
+    4,
+    5
+   ]
+  },
+  "S3_analysis": "on S3 landmarks, B-std(F0) score vs raw ego speed and vs box height at the landmark (last frame): Spearman correlations, binned scatter, and the share of S3 controls scored above the median positive score within {slow ego (<=5 km/h) & small box (bottom tercile height)} vs the rest",
+  "GATE_A": {
+   "features": "F2 primary (F0, F1 reported)",
+   "condition": "B-std: AUC(S1)-AUC(S3) CI excludes 0 (>0)  AND  B-lm: AUC(S3)-AUC(S1) CI excludes 0 (>0); gaps on the 5-seed mean, pedestrian-clustered bootstrap",
+   "if_fail": "stop after Phase 2 and say so"
+  }
+ },
+ "phase2_external": {
+  "reproduction_tolerance_auc": 0.02,
+  "scored_on": "PIE set03 only",
+  "env": "separate python venv per repo (no conda on this machine)",
+  "yao": "all_relation_original_PIE.pth only (never SF-GRU or *_SF_GRU_* weights)",
+  "pg_plus": [
+   "pie-23-h2d",
+   "pie-23-VF",
+   "pie-23-VS",
+   "pie-23-IVFT-h2d"
+  ],
+  "rule": "if a model's own-window AUC is not reproduced within tolerance, it is reported but flagged; if blocked, write the blocker and move on"
+ },
+ "phase3": {
+  "run_only_if": "GATE A passes",
+  "features": "F2 unless stated",
+  "seeds": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "models": {
+   "M0": "B-std",
+   "M1": "CR multinomial hazard head",
+   "M2": "CR on landmarks, each batch 256 uniform landmarks + 256 'window-style' landmarks (cross or pass with T in [5,10] bins = 30-60 frames)",
+   "M3": "shared GRU(128) trunk, B-std window head + CR landmark head, summed losses (one window batch + one landmark batch per step); CR head used for landmark tasks, window head for own windows; window head on S-subsets also reported as M3w",
+   "M4": "factorised CR, one GRU(128) trunk, lambda_any=sigmoid(g(h)), pi=sigmoid(q(h)), lambda1=la*pi, lambda2=la*(1-pi), same censored likelihood",
+   "M5": "M4 with routing: separate GRU(64) each; lambda_any gets ego speed/acc + box height/growth (idx 7,8,3,6); pi gets box centre xy + velocity (idx 0,1,4,5)",
+   "M6": "M5 with routing swapped (control)"
+  },
+  "metrics": [
+   "own windows AUC",
+   "S1",
+   "S2",
+   "S3",
+   "S4",
+   "P-lm cause-1 AUC at 2 s (IPCW)",
+   "Brier at 4 s (IPCW)",
+   "stratified phase-control AUC"
+  ],
+  "GATE_C": {
+   "claim_allowed_if": "M4 or M5 beats max(M2, M3-CR, M3w) on min(S1,S3) by >=0.03 with paired CI > 0, AND loses <=0.02 on S4 and <=0.02 on own windows vs that same baseline",
+   "closes_tradeoff_without_architecture": "if M2 or M3 reach S1>=0.85 and S3>=0.75, report that the trade-off is a training-distribution effect",
+   "routing_check": "M6 must be worse than M5 on min(S1,S3); otherwise routing is not doing what we claim"
+  }
+ },
+ "decision_branches": {
+  "i": "measurement + architecture paper (A pass, external collapse, C pass)",
+  "ii": "measurement paper only (A pass, external collapse, C fail)",
+  "iii": "internal-only finding, short note (A pass, published models do NOT collapse on S3)",
+  "iv": "stop (A fails)"
+ },
+ "human_G0": "pending; Phase 0 produces the blind kit only; agent does not label it"
+}

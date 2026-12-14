@@ -1,0 +1,52 @@
+{
+ "status": "frozen 14 Dec 2026 before any script",
+ "grid": 8,
+ "box_dims": 6,
+ "vis_dims": 128,
+ "pca": 64,
+ "head": {
+  "d": 128,
+  "heads": 4,
+  "ff": 256,
+  "layers": 2,
+  "lr": 0.001,
+  "batch": 64,
+  "max_ep": 100,
+  "patience": 15
+ },
+ "grid_search": {
+  "wd": [
+   0.001,
+   0.01,
+   0.1
+  ],
+  "p": [
+   0.1,
+   0.3
+  ]
+ },
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "bootstrap": {
+  "B": 2000,
+  "rng": 0
+ },
+ "v2": {
+  "rel_l2": 0.01,
+  "cos": 0.9999
+ },
+ "sources": [
+  "ENC",
+  "VIS@4",
+  "VIS@9",
+  "VIS@14",
+  "VIS@18",
+  "VIS@23",
+  "VIS@27"
+ ]
+}

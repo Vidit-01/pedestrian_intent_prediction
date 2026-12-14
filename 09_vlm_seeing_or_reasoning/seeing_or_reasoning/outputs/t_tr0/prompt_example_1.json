@@ -1,0 +1,12 @@
+{
+ "chat": "<|im_start|>system\nYou are the perception module of a car with a front-facing camera.<|im_end|>\n<|im_start|>user\n<|vision_start|><|video_pad|><|vision_end|>The pedestrian of interest is marked with a red box.\nOver the last 0.5 seconds, the car's speed changed from 15 km/h to 10 km/h.\nWill this pedestrian start crossing the road in front of the car within the next 2 seconds?\nOptions: No / Yes. Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+ "n_tok": 2785,
+ "token_ids": {
+  "Yes": [
+   9454
+  ],
+  "No": [
+   2753
+  ]
+ }
+}

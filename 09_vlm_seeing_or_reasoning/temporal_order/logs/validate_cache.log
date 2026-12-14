@@ -1,0 +1,9 @@
+PASS V1a_provenance {"windows_sha_ok": true, "samples_sha_ok": true, "revision": "66285546d2b821cf421d4f5eb2576359d3770cd3"}
+PASS V1b_ids_labels {"n": 694, "n_walkers": 217, "n_clips": 19}
+PASS V1c_frames {"n_unchanged": 200, "n_changed": 494, "n_bad": 0, "bad": []}
+PASS V1d_coverage_part1 {"pm_missing": 0, "s1_missing": 0}
+PASS V1d_coverage {"n_pm": 504, "finite": true}
+FAIL V2_anchor_reproducibility {"worst_rel_l2": 0.024135209619998932, "worst_cos": 0.9997088313102722, "per_source": {"ENC": {"max_rel_l2": 0.0032790484838187695, "median_rel_l2": 0.0, "min_cos": 0.9999946355819702, "frac_bit_identical_vectors": 0.7, "frac_bit_identical_anchors": 0.7}, "VIS@4": {"max_rel_l2": 0.002831104444339871
+PASS V3_not_a_copy {"median_rel_l2_changed": 0.5335245132446289, "frac_changed_vectors_above_anchor_max": 1.0, "anchor_max_rel_l2_enc": 0.0032790484838187695}
+V4 (descriptive) {'relpos_formula_check_max_abs_on_unchanged': 0.0, 'relpos_auc_standard': 0.1756477954018527, 'relpos_auc_phase_matched': 0.48479200073537676, 'within_target_range': True, 'flagged_not_gating': True}
+NOT ELIGIBLE: ['V2_anchor_reproducibility']

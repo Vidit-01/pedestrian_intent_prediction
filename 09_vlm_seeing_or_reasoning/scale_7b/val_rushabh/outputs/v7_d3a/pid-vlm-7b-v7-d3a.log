@@ -1,0 +1,136 @@
+[{"stream_name":"stderr","time":7.5906022029999995,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":7.590662081,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":8.578202543,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.578233375,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.578243434000001,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.578246846,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.198246163,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.198327463,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.198334433,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.198338233,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":32.842793569,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+,{"stream_name":"stderr","time":32.842819486,"data":"gradio-client 2.7.2 requires huggingface-hub\u003c3.0,\u003e=1.16.0, but you have huggingface-hub 0.36.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":32.842825649,"data":"gradio 6.30.0 requires huggingface-hub\u003c3.0,\u003e=1.16.0, but you have huggingface-hub 0.36.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":32.842830721,"data":"gradio 6.30.0 requires pillow\u003c13.0,\u003e=8.0, but you have pillow 13.0.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":32.842835635,"data":"diffusers 0.42.0 requires huggingface-hub\u003c3.0,\u003e=1.32.0, but you have huggingface-hub 0.36.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":33.04572335,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+,{"stream_name":"stderr","time":33.045755388,"data":"gradio-client 2.7.2 requires huggingface-hub\u003c3.0,\u003e=1.16.0, but you have huggingface-hub 0.36.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":33.04576067,"data":"gradio 6.30.0 requires huggingface-hub\u003c3.0,\u003e=1.16.0, but you have huggingface-hub 0.36.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":33.045764756,"data":"gradio 6.30.0 requires pillow\u003c13.0,\u003e=8.0, but you have pillow 13.0.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":33.045768433,"data":"diffusers 0.42.0 requires huggingface-hub\u003c3.0,\u003e=1.32.0, but you have huggingface-hub 0.36.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":33.045772028,"data":"\n"}
+,{"stream_name":"stderr","time":33.045775294,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+,{"stream_name":"stderr","time":33.045779323,"data":"gradio-client 2.7.2 requires huggingface-hub\u003c3.0,\u003e=1.16.0, but you have huggingface-hub 0.36.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":33.045798046,"data":"gradio 6.30.0 requires huggingface-hub\u003c3.0,\u003e=1.16.0, but you have huggingface-hub 0.36.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":33.045801718,"data":"gradio 6.30.0 requires pillow\u003c13.0,\u003e=8.0, but you have pillow 13.0.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":33.045805186,"data":"diffusers 0.42.0 requires huggingface-hub\u003c3.0,\u003e=1.32.0, but you have huggingface-hub 0.36.2 which is incompatible.\n"}
+,{"stream_name":"stdout","time":33.192264495,"data":"V7_D3a: 8136 jobs; conds {'P': 2400, 'R2': 5736}; views {'full': 1200, 'person': 480, 'scene': 720, None: 5736}; GPUs GPU 0: Tesla T4 (UUID: GPU-fbf26367-86a9-43e3-ed49-795a9256ea37)\n"}
+,{"stream_name":"stdout","time":33.192307161,"data":"GPU 1: Tesla T4 (UUID: GPU-c2324d19-63e5-20e8-e6f9-3f08a71b654e)\n"}
+,{"stream_name":"stderr","time":150.363641331,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":150.363678397,"data":"I0000 00:00:1796766291.031121      23 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":150.571373486,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":150.571404649,"data":"I0000 00:00:1796766291.031121      23 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":150.571409668,"data":"\n"}
+,{"stream_name":"stderr","time":150.571412739,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":150.571415896,"data":"I0000 00:00:1796766291.031121      23 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stdout","time":157.058619945,"data":"torch 2.11.0+cu130 transformers 4.51.3\n"}
+,{"stream_name":"stderr","time":205.517115984,"data":"Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.\n"}
+,{"stream_name":"stderr","time":205.51725679,"data":"\n"}
+,{"stream_name":"stderr","time":205.517306768,"data":"Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.\n"}
+,{"stream_name":"stdout","time":206.90052252,"data":"device map {'0': 13, '1': 20} head on cuda:1 inputs to cuda:0\n"}
+,{"stream_name":"stdout","time":206.919151184,"data":"8136 jobs to score, 0 already done\n"}
+,{"stream_name":"stdout","time":209.3497439,"data":"0/8136 0.0 min s=-1.588 mass=0.869 top='No' 0.15s/pass\n"}
+,{"stream_name":"stdout","time":692.346298965,"data":"200/8136 8.1 min s=-4.276 mass=1.000 top='No' 7.82s/pass\n"}
+,{"stream_name":"stdout","time":1315.680688275,"data":"400/8136 18.4 min s=-2.569 mass=0.892 top='No' 0.16s/pass\n"}
+,{"stream_name":"stdout","time":1827.642934056,"data":"600/8136 27.0 min s=-2.735 mass=1.000 top='No' 8.03s/pass\n"}
+,{"stream_name":"stdout","time":2443.913507823,"data":"800/8136 37.2 min s=-3.082 mass=0.958 top='No' 0.23s/pass\n"}
+,{"stream_name":"stdout","time":3040.5304302,"data":"1000/8136 47.2 min s=-0.265 mass=0.999 top='No' 8.06s/pass\n"}
+,{"stream_name":"stdout","time":3551.844361678,"data":"1200/8136 55.7 min s=-2.684 mass=0.890 top='No' 0.23s/pass\n"}
+,{"stream_name":"stdout","time":4186.56077963,"data":"1400/8136 66.3 min s=0.688 mass=0.999 top='Yes' 0.90s/pass\n"}
+,{"stream_name":"stdout","time":4730.859804568,"data":"1600/8136 75.4 min s=-3.317 mass=0.960 top='No' 0.24s/pass\n"}
+,{"stream_name":"stdout","time":5321.506672398,"data":"1800/8136 85.2 min s=-1.258 mass=0.999 top='No' 4.55s/pass\n"}
+,{"stream_name":"stdout","time":5827.472421535,"data":"2000/8136 93.6 min s=-2.010 mass=0.882 top='No' 0.16s/pass\n"}
+,{"stream_name":"stdout","time":6467.744025801,"data":"2200/8136 104.3 min s=-1.588 mass=0.869 top='No' 0.16s/pass\n"}
+,{"stream_name":"stdout","time":6992.487088378,"data":"2400/8136 113.1 min s=-1.363 mass=0.999 top='No' 8.14s/pass\n"}
+,{"stream_name":"stdout","time":7563.99154939,"data":"2600/8136 122.6 min s=-1.233 mass=0.847 top='No' 0.16s/pass\n"}
+,{"stream_name":"stdout","time":8177.986346914,"data":"2800/8136 132.8 min s=-2.885 mass=1.000 top='No' 7.98s/pass\n"}
+,{"stream_name":"stdout","time":8720.653080025,"data":"3000/8136 141.9 min s=-3.082 mass=0.958 top='No' 0.22s/pass\n"}
+,{"stream_name":"stdout","time":9215.014844084,"data":"3200/8136 150.1 min s=-0.192 mass=0.998 top='No' 7.60s/pass\n"}
+,{"stream_name":"stdout","time":9732.97671655,"data":"3400/8136 158.7 min s=-1.912 mass=0.833 top='No' 0.16s/pass\n"}
+,{"stream_name":"stdout","time":10272.987605537,"data":"3600/8136 167.7 min s=0.112 mass=0.999 top='Yes' 0.86s/pass\n"}
+,{"stream_name":"stdout","time":10779.372294919,"data":"3800/8136 176.2 min s=-3.411 mass=0.950 top='No' 0.15s/pass\n"}
+,{"stream_name":"stdout","time":11330.802838173,"data":"4000/8136 185.4 min s=-0.649 mass=0.999 top='No' 2.79s/pass\n"}
+,{"stream_name":"stdout","time":11865.361256092,"data":"4200/8136 194.3 min s=-3.317 mass=0.960 top='No' 0.24s/pass\n"}
+,{"stream_name":"stdout","time":12449.512657491,"data":"4400/8136 204.0 min s=-2.906 mass=0.938 top='No' 0.16s/pass\n"}
+,{"stream_name":"stdout","time":12906.679391419,"data":"4600/8136 211.6 min s=-2.413 mass=1.000 top='No' 7.92s/pass\n"}
+,{"stream_name":"stdout","time":13458.555197856,"data":"4800/8136 220.8 min s=-1.418 mass=0.894 top='No' 0.15s/pass\n"}
+,{"stream_name":"stdout","time":13970.333765012,"data":"5000/8136 229.4 min s=-3.383 mass=1.000 top='No' 8.00s/pass\n"}
+,{"stream_name":"stdout","time":14520.328197977,"data":"5200/8136 238.5 min s=-3.082 mass=0.958 top='No' 0.21s/pass\n"}
+,{"stream_name":"stdout","time":14792.160981218,"data":"5400/8136 243.0 min s=-1.539 mass=0.926 top='No' 0.24s/pass\n"}
+,{"stream_name":"stdout","time":14838.855965057,"data":"5600/8136 243.8 min s=-1.588 mass=0.869 top='No' 0.17s/pass\n"}
+,{"stream_name":"stdout","time":14883.817262408,"data":"5800/8136 244.6 min s=-2.010 mass=0.882 top='No' 0.16s/pass\n"}
+,{"stream_name":"stdout","time":14927.102889366,"data":"6000/8136 245.3 min s=-2.906 mass=0.938 top='No' 0.16s/pass\n"}
+,{"stream_name":"stdout","time":14971.946781243,"data":"6200/8136 246.0 min s=-3.082 mass=0.958 top='No' 0.23s/pass\n"}
+,{"stream_name":"stdout","time":15015.264132577,"data":"6400/8136 246.8 min s=-3.317 mass=0.960 top='No' 0.24s/pass\n"}
+,{"stream_name":"stdout","time":15060.30230197,"data":"6600/8136 247.5 min s=-2.751 mass=0.958 top='No' 0.24s/pass\n"}
+,{"stream_name":"stdout","time":15104.614099862,"data":"6800/8136 248.3 min s=-2.684 mass=0.890 top='No' 0.24s/pass\n"}
+,{"stream_name":"stdout","time":15151.475214678,"data":"7000/8136 249.0 min s=-1.912 mass=0.833 top='No' 0.17s/pass\n"}
+,{"stream_name":"stdout","time":15194.683968087,"data":"7200/8136 249.8 min s=-1.539 mass=0.926 top='No' 0.23s/pass\n"}
+,{"stream_name":"stdout","time":15238.902491562,"data":"7400/8136 250.5 min s=-2.906 mass=0.938 top='No' 0.17s/pass\n"}
+,{"stream_name":"stdout","time":15283.772803037,"data":"7600/8136 251.2 min s=-1.912 mass=0.833 top='No' 0.17s/pass\n"}
+,{"stream_name":"stdout","time":15328.838453941,"data":"7800/8136 252.0 min s=-2.214 mass=0.861 top='No' 0.23s/pass\n"}
+,{"stream_name":"stdout","time":15371.576312815,"data":"8000/8136 252.7 min s=-3.082 mass=0.958 top='No' 0.23s/pass\n"}
+,{"stream_name":"stdout","time":15404.244800095,"data":"determinism max |ds| = 0.0\n"}
+,{"stream_name":"stdout","time":15404.538729673,"data":"{\n"}
+,{"stream_name":"stdout","time":15404.538757568,"data":" \"run\": \"V7_D3a\",\n"}
+,{"stream_name":"stdout","time":15404.538763032,"data":" \"model\": \"Qwen/Qwen2.5-VL-7B-Instruct\",\n"}
+,{"stream_name":"stdout","time":15404.538767409,"data":" \"revision\": \"cc594898137f460bfe9f0759e9844b3ce807cfb5\",\n"}
+,{"stream_name":"stdout","time":15404.538771822,"data":" \"family\": \"qwen\",\n"}
+,{"stream_name":"stdout","time":15404.538776567,"data":" \"n_passes\": 8136,\n"}
+,{"stream_name":"stdout","time":15404.538781701,"data":" \"expected\": 8136,\n"}
+,{"stream_name":"stdout","time":15404.538786521,"data":" \"n_missing\": 0,\n"}
+,{"stream_name":"stdout","time":15404.538791561,"data":" \"stopped_by_time_guard\": false,\n"}
+,{"stream_name":"stdout","time":15404.53879587,"data":" \"secs_mean\": 1.8109024686623463,\n"}
+,{"stream_name":"stdout","time":15404.538799999,"data":" \"secs_by_view\": {\n"}
+,{"stream_name":"stdout","time":15404.538803977,"data":"  \"None\": 0.21650282471249793,\n"}
+,{"stream_name":"stdout","time":15404.538808127,"data":"  \"full\": 7.964903824726741,\n"}
+,{"stream_name":"stdout","time":15404.538812154,"data":"  \"person\": 0.9169733017683029,\n"}
+,{"stream_name":"stdout","time":15404.538816342,"data":"  \"scene\": 4.852236816618178\n"}
+,{"stream_name":"stdout","time":15404.538820447,"data":" },\n"}
+,{"stream_name":"stdout","time":15404.53882449,"data":" \"n_tok_mean\": 699.3136676499508,\n"}
+,{"stream_name":"stdout","time":15404.538828626,"data":" \"n_nan\": 0,\n"}
+,{"stream_name":"stdout","time":15404.538832589,"data":" \"n_retry\": 0,\n"}
+,{"stream_name":"stdout","time":15404.538836646,"data":" \"mass_median\": 0.9323976635932922,\n"}
+,{"stream_name":"stdout","time":15404.538844595,"data":" \"mass_min\": 0.07606098055839539,\n"}
+,{"stream_name":"stdout","time":15404.53884751,"data":" \"top_tokens\": {\n"}
+,{"stream_name":"stdout","time":15404.538850476,"data":"  \"No\": 7603,\n"}
+,{"stream_name":"stdout","time":15404.538853139,"data":"  \"Yes\": 408,\n"}
+,{"stream_name":"stdout","time":15404.538855809,"data":"  \"Traffic\": 108,\n"}
+,{"stream_name":"stdout","time":15404.538859698,"data":"  \"Stop\": 17\n"}
+,{"stream_name":"stdout","time":15404.538873318,"data":" },\n"}
+,{"stream_name":"stdout","time":15404.53887806,"data":" \"logits_dtype\": {\n"}
+,{"stream_name":"stdout","time":15404.538882439,"data":"  \"torch.float32\": 8136\n"}
+,{"stream_name":"stdout","time":15404.53888759,"data":" },\n"}
+,{"stream_name":"stdout","time":15404.538891625,"data":" \"sd_s\": 1.288890485351316,\n"}
+,{"stream_name":"stdout","time":15404.538895826,"data":" \"yes_rate\": 0.054941002949852505,\n"}
+,{"stream_name":"stdout","time":15404.538899862,"data":" \"peak_alloc_gb\": {\n"}
+,{"stream_name":"stdout","time":15404.538903797,"data":"  \"cuda:0\": 9.79,\n"}
+,{"stream_name":"stdout","time":15404.538907772,"data":"  \"cuda:1\": 12.19\n"}
+,{"stream_name":"stdout","time":15404.53891172,"data":" },\n"}
+,{"stream_name":"stdout","time":15404.538915602,"data":" \"device_map_counts\": {\n"}
+,{"stream_name":"stdout","time":15404.538930504,"data":"  \"0\": 13,\n"}
+,{"stream_name":"stdout","time":15404.538933863,"data":"  \"1\": 20\n"}
+,{"stream_name":"stdout","time":15404.538936954,"data":" },\n"}
+,{"stream_name":"stdout","time":15404.538940168,"data":" \"kernel_hours\": 4.274003536105156,\n"}
+,{"stream_name":"stdout","time":15404.538943689,"data":" \"determinism_max_abs_ds\": 0.0\n"}
+,{"stream_name":"stdout","time":15404.538950703,"data":"}\n"}
+,{"stream_name":"stdout","time":15404.54106807,"data":"DONE\n"}
+,{"stream_name":"stderr","time":15410.979234484,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":15410.979264946,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":15411.151503579,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":15411.15152171,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":15411.951533872,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":15412.055877711,"data":"[NbConvertApp] Writing 377938 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":15414.539308067,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":15415.249931757,"data":"[NbConvertApp] Writing 770549 bytes to __results__.html\n"}
+]

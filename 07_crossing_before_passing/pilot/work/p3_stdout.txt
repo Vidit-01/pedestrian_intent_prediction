@@ -1,0 +1,44 @@
+PIE test: landmarks 14880 std windows 3997 pool 19108 peds 717
+     head  enc  fs  auc_std  auc_phase  auc_lm2s  auc_lm4s  brier_4s  ibs_3s
+0    bstd   LR  F0   0.8686     0.3805    0.4912    0.5156    0.4127     NaN
+1    bstd   LR  F1   0.9035     0.5024    0.5900    0.6070    0.3441     NaN
+2    bstd   LR  F2   0.8664     0.4337    0.5240    0.5493    0.3726     NaN
+3    bstd  GRU  F0   0.8707     0.3669    0.4805    0.5070    0.4602     NaN
+4    bstd  GRU  F1   0.9265     0.4184    0.5616    0.5645    0.4777     NaN
+5    bstd  GRU  F2   0.8781     0.4754    0.5952    0.5925    0.4681     NaN
+6     blm   LR  F0   0.6917     0.7037    0.6942    0.6926    0.1155     NaN
+7     blm   LR  F1   0.6882     0.7551    0.7259    0.7141    0.2419     NaN
+8     blm   LR  F2   0.6545     0.7156    0.7007    0.6902    0.2301     NaN
+9     blm  GRU  F0   0.6729     0.6970    0.7016    0.6910    0.0815     NaN
+10    blm  GRU  F1   0.7631     0.7774    0.7745    0.7599    0.0776     NaN
+11    blm  GRU  F2   0.6809     0.7337    0.7334    0.7151    0.0786     NaN
+12   blm2   LR  F0   0.6376     0.7094    0.6840    0.6781    0.1455     NaN
+13   blm2   LR  F1   0.6295     0.7551    0.7209    0.7038    0.2365     NaN
+14   blm2   LR  F2   0.5929     0.7187    0.6872    0.6741    0.2283     NaN
+15   blm2  GRU  F0   0.6977     0.7007    0.7071    0.6992    0.0795     NaN
+16   blm2  GRU  F1   0.7168     0.7898    0.7846    0.7612    0.0747     NaN
+17   blm2  GRU  F2   0.6708     0.7534    0.7465    0.7220    0.0769     NaN
+18  scens   LR  F0   0.1409     0.7311    0.5965    0.5565    0.6303  0.2990
+19  scens   LR  F1   0.1663     0.6722    0.5216    0.5213    0.6038  0.2761
+20  scens   LR  F2   0.1454     0.6692    0.5073    0.5098    0.6137  0.2866
+21  scens  GRU  F0   0.5416     0.7555    0.6874    0.6763    0.0813  0.0358
+22  scens  GRU  F1   0.5943     0.8070    0.7439    0.7202    0.0782  0.0349
+23  scens  GRU  F2   0.4584     0.7655    0.6804    0.6698    0.0822  0.0395
+24     cr   LR  F0   0.7688     0.6611    0.6773    0.6692    0.1274  0.0576
+25     cr   LR  F1   0.6819     0.6350    0.6210    0.6328    0.1253  0.0566
+26     cr   LR  F2   0.7129     0.6336    0.6203    0.6411    0.1270  0.0580
+27     cr  GRU  F0   0.7596     0.7396    0.7358    0.7287    0.0763  0.0348
+28     cr  GRU  F1   0.7352     0.7970    0.7827    0.7644    0.0731  0.0328
+29     cr  GRU  F2   0.7600     0.7583    0.7644    0.7467    0.0747  0.0335
+G1 {'a_pass': True, 'b_pass': True, 'G1': True} {'a_F0_Bstd_AUCstd_GRU': '0.871 [0.840, 0.901]', 'a_F0_Bstd_AUCstd_LR': '0.869 [0.836, 0.899]', 'Bstd_F2_GRU_AUCstd': '0.878 [0.848, 0.908]', 'Bstd_F2_GRU_AUCphase': '0.475 [0.431, 0.520]', 'Bstd_F2_GRU_AUClm2s': '0.595 [0.561, 0.629]'} (np.float64(0.2828654040747418), np.float64(0.24903720472923718), np.float64(0.31722734090386134)) (np.float64(0.4027193328819753), np.float64(0.36664004535846323), np.float64(0.44222084937265865))
+G2 {'noninferior': False, 'gain_auc': True, 'brier_lower': True, 'G2': False} {'CR_minus_Bstd_AUCstd': '-0.118 [-0.158, -0.084]', 'CR_minus_Blm_AUClm2s': '0.031 [0.014, 0.049]', 'CR_minus_Blm2s_AUClm2s': '0.018 [0.001, 0.035]', 'CR_minus_Blm_Brier4s': '-0.004 [-0.006, -0.002]', 'CR_minus_Blm2s_Brier2s': '-0.002 [-0.004, -0.001]', 'CR_minus_Bstd_AUCphase': '0.283 [0.227, 0.339]'}
+G3 False [{'enc': 'GRU', 'cause': 1, 'C_F1': np.float32(0.75540924), 'C_F2': np.float32(0.73774165), 'loss': np.float32(-0.017667592), 'lo': np.float32(-0.0321755), 'hi': np.float32(-0.003742355), 'C_F1_ci': '(np.float32(0.7252886), np.float32(0.78230506))', 'C_F2_ci': '(np.float32(0.7074619), np.float32(0.7653123))'}, {'enc': 'GRU', 'cause': 2, 'C_F1': np.float32(0.9246667), 'C_F2': np.float32(0.9220678), 'loss': np.float32(-0.0025988817), 'lo': np.float32(-0.010013622), 'hi': np.float32(0.004149075), 'C_F1_ci': '(np.float32(0.91590464), np.float32(0.93306804))', 'C_F2_ci': '(np.float32(0.91122603), np.float32(0.9320887))'}, {'enc': 'LR', 'cause': 1, 'C_F1': np.float32(0.62768483), 'C_F2': np.float32(0.635476), 'loss': np.float32(0.0077911615), 'lo': np.float32(-0.013429707), 'hi': np.float32(0.03123857), 'C_F1_ci': '(np.float32(0.6017688), np.float32(0.65046024))', 'C_F2_ci': '(np.float32(0.60766983), np.float32(0.6640581))'}, {'enc': 'LR', 'cause': 2, 'C_F1': np.float32(0.8946343), 'C_F2': np.float32(0.8919247), 'loss': np.float32(-0.0027096272), 'lo': np.float32(-0.010397151), 'hi': np.float32(0.0038396255), 'C_F1_ci': '(np.float32(0.8833791), np.float32(0.9051659))', 'C_F2_ci': '(np.float32(0.8788864), np.float32(0.9041144))'}]
+G4 False {'all': {'n': 2182, 'AJ_CIF_cross_3s': np.float64(0.07680010171379943), 'naive_prop_3s': np.float64(0.06874427131072411), 'diff_pp': np.float64(0.8055830403075324), 'lo_pp': np.float64(0.6433502909500691), 'hi_pp': np.float64(0.9968996692253703), 'AJ_CIF_pass_3s': np.float64(0.30020580137077735), 'frac_censored_before_3s': 0.1613198900091659}, 'beh_only': {'n': 412, 'AJ_CIF_cross_3s': np.float64(0.3643823374091075), 'naive_prop_3s': np.float64(0.3640776699029126), 'diff_pp': np.float64(0.030466750619490002), 'lo_pp': np.float64(-1.1102230246251565e-14), 'hi_pp': np.float64(0.10614872296752784), 'AJ_CIF_pass_3s': np.float64(0.17252305317463543), 'frac_censored_before_3s': 0.0024271844660194173}, 'test_split': {'n': 872, 'AJ_CIF_cross_3s': np.float64(0.07672561124301938), 'naive_prop_3s': np.float64(0.06995412844036697), 'diff_pp': np.float64(0.6771482802652412), 'lo_pp': np.float64(0.4520817684259269), 'hi_pp': np.float64(0.9411294611917275), 'AJ_CIF_pass_3s': np.float64(0.3078418791621071), 'frac_censored_before_3s': 0.15252293577981652}}
+    head  enc  auc_2s  brier_4s  mean_pred_4s  ipcw_observed_4s
+0     cr   LR  0.6228    0.1300        0.3138            0.0811
+1     cr  GRU  0.8609    0.0612        0.0801            0.0811
+2  naive   LR  0.6658    0.1200        0.2975            0.0811
+3  naive  GRU  0.8506    0.0611        0.0703            0.0811
+4    blm   LR  0.7863    0.2148        0.4592            0.0811
+5    blm  GRU  0.8604    0.0652        0.0759            0.0811
+DONE

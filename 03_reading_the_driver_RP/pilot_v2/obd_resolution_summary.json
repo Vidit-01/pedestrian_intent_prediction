@@ -1,0 +1,92 @@
+{
+  "OBD_speed|all": {
+    "n_runs": 32063,
+    "median_frames": 10.0,
+    "q25": 1.0,
+    "q75": 21.0,
+    "mean_frames": 28.365249664722576,
+    "effective_hz_pooled": 1.057632150416449,
+    "share_runs_ge_15_frames": 0.35445841000530204
+  },
+  "OBD_speed|moving": {
+    "n_runs": 30681,
+    "median_frames": 10.0,
+    "q25": 1.0,
+    "q75": 21.0,
+    "mean_frames": 18.264724096346274,
+    "effective_hz_pooled": 1.6425104393447303,
+    "share_runs_ge_15_frames": 0.3445128907141227
+  },
+  "GPS_speed|all": {
+    "n_runs": 374908,
+    "median_frames": 3.0,
+    "q25": 1.0,
+    "q75": 3.0,
+    "mean_frames": 2.425861811431071,
+    "effective_hz_pooled": 12.366739052750214,
+    "share_runs_ge_15_frames": 0.0005227949256884356
+  },
+  "GPS_speed|moving": {
+    "n_runs": 235638,
+    "median_frames": 3.0,
+    "q25": 1.0,
+    "q75": 3.0,
+    "mean_frames": 2.383439852655344,
+    "effective_hz_pooled": 12.586850038014418,
+    "share_runs_ge_15_frames": 0.0004243797689676538
+  },
+  "accX|all": {
+    "n_runs": 349988,
+    "median_frames": 3.0,
+    "q25": 1.0,
+    "q75": 3.0,
+    "mean_frames": 2.5985890944832395,
+    "effective_hz_pooled": 11.54472635311581,
+    "share_runs_ge_15_frames": 0.002600089145913574
+  },
+  "accX|moving": {
+    "n_runs": 232161,
+    "median_frames": 3.0,
+    "q25": 1.0,
+    "q75": 3.0,
+    "mean_frames": 2.402298404986195,
+    "effective_hz_pooled": 12.488040593846375,
+    "share_runs_ge_15_frames": 0.00040058407742902554
+  },
+  "accY|all": {
+    "n_runs": 316698,
+    "median_frames": 3.0,
+    "q25": 1.0,
+    "q75": 3.0,
+    "mean_frames": 2.8717421644595165,
+    "effective_hz_pooled": 10.446620302922016,
+    "share_runs_ge_15_frames": 0.009902178100272184
+  },
+  "accY|moving": {
+    "n_runs": 228059,
+    "median_frames": 3.0,
+    "q25": 1.0,
+    "q75": 3.0,
+    "mean_frames": 2.4434378823023866,
+    "effective_hz_pooled": 12.27778296198461,
+    "share_runs_ge_15_frames": 0.0005612582708860427
+  },
+  "accZ|all": {
+    "n_runs": 330610,
+    "median_frames": 3.0,
+    "q25": 1.0,
+    "q75": 3.0,
+    "mean_frames": 2.750899851789117,
+    "effective_hz_pooled": 10.905522416778911,
+    "share_runs_ge_15_frames": 0.00695381264934515
+  },
+  "accZ|moving": {
+    "n_runs": 230507,
+    "median_frames": 3.0,
+    "q25": 1.0,
+    "q75": 3.0,
+    "mean_frames": 2.4199785689805515,
+    "effective_hz_pooled": 12.396803998408094,
+    "share_runs_ge_15_frames": 0.0003904436741617391
+  }
+}

@@ -1,0 +1,312 @@
+[main] S0_IVL8B main: 560 jobs, 10 tracks; types {'P-full': 100, 'P-person': 40, 'P-scene': 60, 'R0-C1': 20, 'R0-C2': 20, 'PT-walk': 20, 'PT-stand': 20, 'R2': 240, 'R4': 40}
+[main] data gate passed: samples sha256 c273fd6eecd6..., 239 rows
+[main] torch 2.11.0+cu130 transformers 4.51.3 GPUs {0: 'GPU-4c6676ec-9a4b-b098-05b1-8b273c27328c', 1: 'GPU-1301abd6-91ee-0fa0-3083-2d04f10af6d2'}
+[main] loaded; params by device {'cuda:0': 469, 'cuda:1': 216} | mem after load GB {'cuda:0': 8.0, 'cuda:1': 7.81} | template internvl2_5 | num_image_token 256 | llm layers 28 | tie_word_embeddings False
+[main] answer token ids {'Yes': [9454], 'No': [2753], ' Yes': [7414], ' No': [2308], 'yes': [9693], 'no': [2152]}
+[main] 0/560 R2 s=-1.443 mass=0.986 top='No' 0.16s n_tok=127
+[main] 50/560 P-scene s=-3.323 mass=1.000 top='No' 6.03s n_tok=4274
+[main] 100/560 R0-C2 s=0.229 mass=1.000 top='Yes' 6.14s n_tok=4283
+[main] 150/560 P-full s=-3.128 mass=1.000 top='No' 6.15s n_tok=4274
+[main] 200/560 P-full s=0.676 mass=1.000 top='Yes' 6.14s n_tok=4274
+[main] 250/560 R4 s=-1.317 mass=0.988 top='No' 0.21s n_tok=154
+[main] 300/560 R2 s=0.015 mass=0.981 top='Yes' 0.22s n_tok=135
+[main] 350/560 R2 s=0.916 mass=0.993 top='Yes' 0.20s n_tok=155
+[main] 400/560 R2 s=-1.413 mass=0.993 top='No' 0.22s n_tok=134
+[main] 450/560 R2 s=-2.785 mass=0.991 top='No' 0.21s n_tok=155
+[main] 500/560 P-scene s=3.482 mass=1.000 top='Yes' 6.12s n_tok=4274
+[main] 550/560 P-person s=-0.178 mass=1.000 top='No' 6.16s n_tok=4273
+[main] top5 5_1_1739|P|walking|full|YN [['Yes', 9454, 0.52199], ['No', 2753, 0.47763], ['yes', 9693, 2e-05], [' Yes', 7414, 1e-05], ['The', 785, 1e-05]]
+[main] top5 5_1_1739|R2|oracle|sp1|YN [['Yes', 9454, 0.50035], ['No', 2753, 0.49193], ['Based', 28715, 0.00209], ['It', 2132, 0.00099], ['Cannot', 17444, 0.00098]]
+[main] top5 5_1_1739|R0|C2|full|YN [['No', 2753, 0.59554], ['Yes', 9454, 0.40422], ['Not', 2623, 1e-05], ['NO', 8996, 1e-05], ['yes', 9693, 1e-05]]
+[main] top5 5_1_1746|P|walking|full|YN [['No', 2753, 0.74922], ['Yes', 9454, 0.25054], ['The', 785, 1e-05], ['Not', 2623, 1e-05], ['yes', 9693, 1e-05]]
+[main] top5 5_1_1746|R2|oracle|sp1|YN [['No', 2753, 0.71995], ['Yes', 9454, 0.27358], ['Based', 28715, 0.00143], ['It', 2132, 0.00134], ['Cannot', 17444, 0.00059]]
+[main] top5 5_1_1746|R0|C2|full|YN [['No', 2753, 0.50512], ['Yes', 9454, 0.49464], ['yes', 9693, 1e-05], ['Not', 2623, 1e-05], ['NO', 8996, 1e-05]]
+[main] top5 6_1_1754|P|walking|full|YN [['No', 2753, 0.78146], ['Yes', 9454, 0.21825], ['NO', 8996, 1e-05], ['None', 4064, 1e-05], ['Not', 2623, 1e-05]]
+[main] top5 6_1_1754|R2|oracle|sp1|YN [['Yes', 9454, 0.59471], ['No', 2753, 0.40117], ['It', 2132, 0.00076], ['Based', 28715, 0.00068], ['To', 1249, 0.00058]]
+[main] top5 6_1_1754|R0|C2|full|YN [['No', 2753, 0.56186], ['Yes', 9454, 0.43783], ['Not', 2623, 1e-05], ['yes', 9693, 1e-05], ['NO', 8996, 1e-05]]
+[main] 0/70 R2 s=0.529 mass=0.990 top='Yes' 0.20s n_tok=151
+[main] 50/70 P-full s=3.133 mass=1.000 top='Yes' 6.16s n_tok=4267
+[main] same-session determinism max |ds| = 0.0 over 70
+[main] {
+ "run": "S0_IVL8B",
+ "mode": "main",
+ "model": "OpenGVLab/InternVL3-8B",
+ "revision": "853e3a797a661694b1b8ece0cb72dc2b23e3dac9",
+ "family": "internvl",
+ "n_passes": 560,
+ "expected": 560,
+ "by_jtype": {
+  "P-full": {
+   "n": 100,
+   "secs": 6.122,
+   "n_tok": 4272.4,
+   "n_nan": 0,
+   "n_retry": 0,
+   "mass_median": 0.9998,
+   "mass_min": 0.9908,
+   "yes_rate": 0.46,
+   "sd_s": 2.315
+  },
+  "P-person": {
+   "n": 40,
+   "secs": 6.134,
+   "n_tok": 4270.0,
+   "n_nan": 0,
+   "n_retry": 0,
+   "mass_median": 0.9998,
+   "mass_min": 0.9996,
+   "yes_rate": 0.275,
+   "sd_s": 2.127
+  },
+  "P-scene": {
+   "n": 60,
+   "secs": 6.143,
+   "n_tok": 4274.0,
+   "n_nan": 0,
+   "n_retry": 0,
+   "mass_median": 0.9998,
+   "mass_min": 0.9989,
+   "yes_rate": 0.5,
+   "sd_s": 2.796
+  },
+  "PT-stand": {
+   "n": 20,
+   "secs": 6.227,
+   "n_tok": 4289.0,
+   "n_nan": 0,
+   "n_retry": 0,
+   "mass_median": 0.9997,
+   "mass_min": 0.9996,
+   "yes_rate": 0.45,
+   "sd_s": 0.781
+  },
+  "PT-walk": {
+   "n": 20,
+   "secs": 6.095,
+   "n_tok": 4288.0,
+   "n_nan": 0,
+   "n_retry": 0,
+   "mass_median": 0.9998,
+   "mass_min": 0.9997,
+   "yes_rate": 0.9,
+   "sd_s": 0.564
+  },
+  "R0-C1": {
+   "n": 20,
+   "secs": 6.19,
+   "n_tok": 4309.2,
+   "n_nan": 0,
+   "n_retry": 0,
+   "mass_median": 0.9997,
+   "mass_min": 0.9996,
+   "yes_rate": 0.4,
+   "sd_s": 0.689
+  },
+  "R0-C2": {
+   "n": 20,
+   "secs": 6.177,
+   "n_tok": 4283.0,
+   "n_nan": 0,
+   "n_retry": 0,
+   "mass_median": 0.9997,
+   "mass_min": 0.9996,
+   "yes_rate": 0.55,
+   "sd_s": 0.733
+  },
+  "R2": {
+   "n": 240,
+   "secs": 0.186,
+   "n_tok": 142.1,
+   "n_nan": 0,
+   "n_retry": 0,
+   "mass_median": 0.9893,
+   "mass_min": 0.9642,
+   "yes_rate": 0.225,
+   "sd_s": 1.005
+  },
+  "R4": {
+   "n": 40,
+   "secs": 0.174,
+   "n_tok": 140.3,
+   "n_nan": 0,
+   "n_retry": 0,
+   "mass_median": 0.9885,
+   "mass_min": 0.9642,
+   "yes_rate": 0.025,
+   "sd_s": 0.644
+  }
+ },
+ "n_nan_after_retry": 0,
+ "retry_share": 0.0,
+ "top_tokens": {
+  "No": 372,
+  "Yes": 188
+ },
+ "logits_dtype": {
+  "torch.float32": 560
+ },
+ "answer_ids": {
+  "Yes": [
+   9454
+  ],
+  "No": [
+   2753
+  ],
+  " Yes": [
+   7414
+  ],
+  " No": [
+   2308
+  ],
+  "yes": [
+   9693
+  ],
+  "no": [
+   2152
+  ]
+ },
+ "num_image_token": 256,
+ "visual_tokens_per_video_pass": 4096,
+ "template": "internvl2_5",
+ "params_by_device": {
+  "cuda:0": 469,
+  "cuda:1": 216
+ },
+ "mem_after_load_gb": {
+  "cuda:0": 8.0,
+  "cuda:1": 7.81
+ },
+ "peak_alloc_gb": {
+  "cuda:0": 10.65,
+  "cuda:1": 8.39
+ },
+ "gpu_uuid": {
+  "0": "GPU-4c6676ec-9a4b-b098-05b1-8b273c27328c",
+  "1": "GPU-1301abd6-91ee-0fa0-3083-2d04f10af6d2"
+ },
+ "kernel_hours": 0.6342468335231145
+}
+[main] DONE main
+[fresh] S0_IVL8B fresh: 70 jobs, 5 tracks; types {'P-full': 20, 'R0-C1': 10, 'R0-C2': 10, 'R2': 10, 'R4': 20}
+[fresh] data gate passed: samples sha256 c273fd6eecd6..., 239 rows
+[fresh] torch 2.11.0+cu130 transformers 4.51.3 GPUs {0: 'GPU-4c6676ec-9a4b-b098-05b1-8b273c27328c', 1: 'GPU-1301abd6-91ee-0fa0-3083-2d04f10af6d2'}
+[fresh] loaded; params by device {'cuda:0': 469, 'cuda:1': 216} | mem after load GB {'cuda:0': 8.0, 'cuda:1': 7.81} | template internvl2_5 | num_image_token 256 | llm layers 28 | tie_word_embeddings False
+[fresh] answer token ids {'Yes': [9454], 'No': [2753], ' Yes': [7414], ' No': [2308], 'yes': [9693], 'no': [2152]}
+[fresh] 0/70 R2 s=0.529 mass=0.990 top='Yes' 0.21s n_tok=151
+[fresh] 50/70 P-full s=3.133 mass=1.000 top='Yes' 6.17s n_tok=4267
+[fresh] {
+ "run": "S0_IVL8B",
+ "mode": "fresh",
+ "model": "OpenGVLab/InternVL3-8B",
+ "revision": "853e3a797a661694b1b8ece0cb72dc2b23e3dac9",
+ "family": "internvl",
+ "n_passes": 70,
+ "expected": 70,
+ "by_jtype": {
+  "P-full": {
+   "n": 20,
+   "secs": 6.164,
+   "n_tok": 4270.5,
+   "n_nan": 0,
+   "n_retry": 0,
+   "mass_median": 0.9997,
+   "mass_min": 0.9908,
+   "yes_rate": 0.4,
+   "sd_s": 1.643
+  },
+  "R0-C1": {
+   "n": 10,
+   "secs": 6.201,
+   "n_tok": 4309.2,
+   "n_nan": 0,
+   "n_retry": 0,
+   "mass_median": 0.9997,
+   "mass_min": 0.9996,
+   "yes_rate": 0.5,
+   "sd_s": 0.695
+  },
+  "R0-C2": {
+   "n": 10,
+   "secs": 6.212,
+   "n_tok": 4283.0,
+   "n_nan": 0,
+   "n_retry": 0,
+   "mass_median": 0.9997,
+   "mass_min": 0.9996,
+   "yes_rate": 0.6,
+   "sd_s": 0.784
+  },
+  "R2": {
+   "n": 10,
+   "secs": 0.212,
+   "n_tok": 153.2,
+   "n_nan": 0,
+   "n_retry": 0,
+   "mass_median": 0.9925,
+   "mass_min": 0.9883,
+   "yes_rate": 0.4,
+   "sd_s": 0.689
+  },
+  "R4": {
+   "n": 20,
+   "secs": 0.175,
+   "n_tok": 140.5,
+   "n_nan": 0,
+   "n_retry": 0,
+   "mass_median": 0.9867,
+   "mass_min": 0.9642,
+   "yes_rate": 0.05,
+   "sd_s": 0.795
+  }
+ },
+ "n_nan_after_retry": 0,
+ "retry_share": 0.0,
+ "top_tokens": {
+  "No": 46,
+  "Yes": 24
+ },
+ "logits_dtype": {
+  "torch.float32": 70
+ },
+ "answer_ids": {
+  "Yes": [
+   9454
+  ],
+  "No": [
+   2753
+  ],
+  " Yes": [
+   7414
+  ],
+  " No": [
+   2308
+  ],
+  "yes": [
+   9693
+  ],
+  "no": [
+   2152
+  ]
+ },
+ "num_image_token": 256,
+ "visual_tokens_per_video_pass": 4096,
+ "template": "internvl2_5",
+ "params_by_device": {
+  "cuda:0": 469,
+  "cuda:1": 216
+ },
+ "mem_after_load_gb": {
+  "cuda:0": 8.0,
+  "cuda:1": 7.81
+ },
+ "peak_alloc_gb": {
+  "cuda:0": 10.61,
+  "cuda:1": 8.39
+ },
+ "gpu_uuid": {
+  "0": "GPU-4c6676ec-9a4b-b098-05b1-8b273c27328c",
+  "1": "GPU-1301abd6-91ee-0fa0-3083-2d04f10af6d2"
+ },
+ "kernel_hours": 0.08266048716174232
+}
+[fresh] DONE fresh

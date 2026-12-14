@@ -1,0 +1,20 @@
+[w0] I8_VR4: 956/956 jobs, 239 peds; conds {'R4': 956}; views {None: 956}; GPUs ['GPU-b7ca556f-5ce0-0dc3-6c47-3cc4fd9fd47e', 'GPU-b0fed82f-e059-39d2-8e20-32da9b47e192']
+[w0] torch 2.11.0+cu130 transformers 4.51.3
+A new version of the following files was downloaded from https://huggingface.co/OpenGVLab/InternVL3-8B:
+- modeling_internvl_chat.py
+- conversation.py
+- modeling_intern_vit.py
+. Make sure to double-check they do not contain any added malicious code. To avoid downloading new versions of the code file, you can pin a revision.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797139766.159575     260 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+FlashAttention2 is not installed.
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:05<00:15,  5.28s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:17<00:18,  9.31s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:28<00:10, 10.34s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:34<00:00,  8.30s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:34<00:00,  8.53s/it]
+[w0] loaded; params by device {'cuda:0': 469, 'cuda:1': 216} template internvl2_5 num_image_token 256
+[w0] 956 jobs to score, 0 already done
+[w0] 0/956 0.0 min s=-0.498 mass=0.988 top='No' 0.17s/pass
+[w0] 200/956 0.5 min s=-0.140 mass=0.987 top='No' 0.13s/pass
+[w0] 400/956 1.1 min s=-1.416 mass=0.989 top='No' 0.14s/pass
+[w0] 600/956 1.7 min s=-0.498 mass=0.988 top='No' 0.14s/pass
+[w0] 800/956 2.3 min s=-1.443 mass=0.986 top='No' 0.14s/pass
+[w0] determinism max |ds| = 0.0
+[w0] DONE

@@ -1,0 +1,20 @@
+{
+ "id": "siddheshnadkarni/pid-vlm-sor-kpa-qwen",
+ "title": "pid-vlm-sor-kpa-qwen",
+ "code_file": "pid-vlm-sor-kpa-qwen.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": true,
+ "enable_gpu": true,
+ "enable_internet": true,
+ "dataset_sources": [
+  "siddheshnadkarni/pid-vlm-sor-jobs"
+ ],
+ "kernel_sources": [
+  "siddheshnadkarni/pid-vlm-pilot-data-train",
+  "siddheshnadkarni/pid-vlm-sor-crops-train"
+ ],
+ "competition_sources": [],
+ "model_sources": [],
+ "machine_shape": "NvidiaTeslaT4"
+}

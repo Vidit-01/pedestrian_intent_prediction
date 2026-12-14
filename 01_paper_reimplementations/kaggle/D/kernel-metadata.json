@@ -1,0 +1,13 @@
+{
+ "id": "nadkarnisiddhesh/jaad-vitped-d",
+ "title": "JAAD VITPed D",
+ "code_file": "jaad_vitped_D.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": true,
+ "enable_gpu": true,
+ "enable_internet": false,
+ "dataset_sources": ["nadkarnisiddhesh/jaad-vitped-data"],
+ "competition_sources": [],
+ "kernel_sources": []
+}

@@ -1,0 +1,34 @@
+{
+ "gate1_pie": {
+  "events_beat_baseline": false,
+  "b2_nll_mean": 0.4898359477519989,
+  "markov_nll": 0.46919848330366204,
+  "marginal_nll": 1.053159692776965,
+  "event_signal": true,
+  "b2_minus_b1": 0.016868470801041258,
+  "b2_minus_b1_ci": [
+   0.005474751631307201,
+   0.029295883307064806
+  ]
+ },
+ "gate1_jaad": {
+  "events_beat_baseline": false,
+  "b2_nll_mean": 1.1483343442281086,
+  "markov_nll": 1.013335332479673,
+  "marginal_nll": 1.3038944646808386,
+  "event_signal": false,
+  "b2_minus_b1": -0.00010450796520167227,
+  "b2_minus_b1_ci": [
+   -0.015499298679976329,
+   0.0155748522952632
+  ]
+ },
+ "gate1b": {
+  "contrast_recovery_ok": true,
+  "m2a_pearson": {
+   "train": 0.7212698692381644,
+   "interp": 0.689324433582648,
+   "extrap": 0.79744068896251
+  }
+ }
+}

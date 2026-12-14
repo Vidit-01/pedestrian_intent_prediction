@@ -1,0 +1,151 @@
+{
+ "run": "S0_IVL8B",
+ "mode": "fresh",
+ "model": "OpenGVLab/InternVL3-8B",
+ "revision": "853e3a797a661694b1b8ece0cb72dc2b23e3dac9",
+ "family": "internvl",
+ "n_passes": 70,
+ "expected": 70,
+ "by_jtype": {
+  "P-full": {
+   "n": 20,
+   "secs": 6.164,
+   "n_tok": 4270.5,
+   "n_nan": 0,
+   "n_retry": 0,
+   "mass_median": 0.9997,
+   "mass_min": 0.9908,
+   "yes_rate": 0.4,
+   "sd_s": 1.643
+  },
+  "R0-C1": {
+   "n": 10,
+   "secs": 6.201,
+   "n_tok": 4309.2,
+   "n_nan": 0,
+   "n_retry": 0,
+   "mass_median": 0.9997,
+   "mass_min": 0.9996,
+   "yes_rate": 0.5,
+   "sd_s": 0.695
+  },
+  "R0-C2": {
+   "n": 10,
+   "secs": 6.212,
+   "n_tok": 4283.0,
+   "n_nan": 0,
+   "n_retry": 0,
+   "mass_median": 0.9997,
+   "mass_min": 0.9996,
+   "yes_rate": 0.6,
+   "sd_s": 0.784
+  },
+  "R2": {
+   "n": 10,
+   "secs": 0.212,
+   "n_tok": 153.2,
+   "n_nan": 0,
+   "n_retry": 0,
+   "mass_median": 0.9925,
+   "mass_min": 0.9883,
+   "yes_rate": 0.4,
+   "sd_s": 0.689
+  },
+  "R4": {
+   "n": 20,
+   "secs": 0.175,
+   "n_tok": 140.5,
+   "n_nan": 0,
+   "n_retry": 0,
+   "mass_median": 0.9867,
+   "mass_min": 0.9642,
+   "yes_rate": 0.05,
+   "sd_s": 0.795
+  }
+ },
+ "n_nan_after_retry": 0,
+ "retry_share": 0.0,
+ "top_tokens": {
+  "No": 46,
+  "Yes": 24
+ },
+ "logits_dtype": {
+  "torch.float32": 70
+ },
+ "answer_ids": {
+  "Yes": [
+   9454
+  ],
+  "No": [
+   2753
+  ],
+  " Yes": [
+   7414
+  ],
+  " No": [
+   2308
+  ],
+  "yes": [
+   9693
+  ],
+  "no": [
+   2152
+  ]
+ },
+ "num_image_token": 256,
+ "visual_tokens_per_video_pass": 4096,
+ "template": "internvl2_5",
+ "device_map": {
+  "vision_model": 0,
+  "mlp1": 0,
+  "language_model.lm_head": 0,
+  "language_model.model.embed_tokens": 0,
+  "language_model.model.norm": 0,
+  "language_model.model.rotary_emb": 0,
+  "language_model.model.layers.0": 0,
+  "language_model.model.layers.1": 0,
+  "language_model.model.layers.2": 0,
+  "language_model.model.layers.3": 0,
+  "language_model.model.layers.4": 0,
+  "language_model.model.layers.5": 0,
+  "language_model.model.layers.6": 0,
+  "language_model.model.layers.7": 0,
+  "language_model.model.layers.8": 0,
+  "language_model.model.layers.9": 0,
+  "language_model.model.layers.10": 1,
+  "language_model.model.layers.11": 1,
+  "language_model.model.layers.12": 1,
+  "language_model.model.layers.13": 1,
+  "language_model.model.layers.14": 1,
+  "language_model.model.layers.15": 1,
+  "language_model.model.layers.16": 1,
+  "language_model.model.layers.17": 1,
+  "language_model.model.layers.18": 1,
+  "language_model.model.layers.19": 1,
+  "language_model.model.layers.20": 1,
+  "language_model.model.layers.21": 1,
+  "language_model.model.layers.22": 1,
+  "language_model.model.layers.23": 1,
+  "language_model.model.layers.24": 1,
+  "language_model.model.layers.25": 1,
+  "language_model.model.layers.26": 1,
+  "language_model.model.layers.27": 1
+ },
+ "params_by_device": {
+  "cuda:0": 469,
+  "cuda:1": 216
+ },
+ "mem_after_load_gb": {
+  "cuda:0": 8.0,
+  "cuda:1": 7.81
+ },
+ "peak_alloc_gb": {
+  "cuda:0": 10.61,
+  "cuda:1": 8.39
+ },
+ "gpu_uuid": {
+  "0": "GPU-4c6676ec-9a4b-b098-05b1-8b273c27328c",
+  "1": "GPU-1301abd6-91ee-0fa0-3083-2d04f10af6d2"
+ },
+ "kernel_hours": 0.08266048716174232
+}

@@ -1,0 +1,433 @@
+{
+ "distribution": [
+  {
+   "set": "jaad",
+   "count": 1165.0,
+   "mean": 0.0017,
+   "std": 0.00413,
+   "min": 0.0,
+   "50%": 0.0,
+   "90%": 0.00698,
+   "99%": 0.01821,
+   "99.9%": 0.02833,
+   "max": 0.0317,
+   "n_gt_2e-2": 8,
+   "n_gt_0.028": 2
+  },
+  {
+   "set": "test",
+   "count": 3470.0,
+   "mean": 0.00212,
+   "std": 0.00485,
+   "min": 0.0,
+   "50%": 0.0,
+   "90%": 0.0074,
+   "99%": 0.02119,
+   "99.9%": 0.03438,
+   "max": 0.07723,
+   "n_gt_2e-2": 43,
+   "n_gt_0.028": 11
+  },
+  {
+   "set": "train",
+   "count": 4215.0,
+   "mean": 0.00096,
+   "std": 0.00343,
+   "min": 0.0,
+   "50%": 0.0,
+   "90%": 0.003,
+   "99%": 0.01531,
+   "99.9%": 0.03603,
+   "max": 0.06661,
+   "n_gt_2e-2": 22,
+   "n_gt_0.028": 12
+  },
+  {
+   "set": "val",
+   "count": 1195.0,
+   "mean": 0.0,
+   "std": 4e-05,
+   "min": 0.0,
+   "50%": 0.0,
+   "90%": 0.0,
+   "99%": 0.0,
+   "99.9%": 0.00016,
+   "max": 0.00149,
+   "n_gt_2e-2": 0,
+   "n_gt_0.028": 0
+  }
+ ],
+ "view": {
+  "table": [
+   {
+    "set": "jaad",
+    "view": "full",
+    "false": "462",
+    "true": "4",
+    "rate": "0.0086"
+   },
+   {
+    "set": "jaad",
+    "view": "person",
+    "false": "463",
+    "true": "3",
+    "rate": "0.0064"
+   },
+   {
+    "set": "jaad",
+    "view": "scene",
+    "false": "232",
+    "true": "1",
+    "rate": "0.0043"
+   },
+   {
+    "set": "test",
+    "view": "full",
+    "false": "1368",
+    "true": "20",
+    "rate": "0.0144"
+   },
+   {
+    "set": "test",
+    "view": "person",
+    "false": "1380",
+    "true": "8",
+    "rate": "0.0058"
+   },
+   {
+    "set": "test",
+    "view": "scene",
+    "false": "679",
+    "true": "15",
+    "rate": "0.0216"
+   },
+   {
+    "set": "train",
+    "view": "full",
+    "false": "1674",
+    "true": "12",
+    "rate": "0.0071"
+   },
+   {
+    "set": "train",
+    "view": "person",
+    "false": "1682",
+    "true": "4",
+    "rate": "0.0024"
+   },
+   {
+    "set": "train",
+    "view": "scene",
+    "false": "837",
+    "true": "6",
+    "rate": "0.0071"
+   },
+   {
+    "set": "val",
+    "view": "full",
+    "false": "478",
+    "true": "0",
+    "rate": "0.0"
+   },
+   {
+    "set": "val",
+    "view": "person",
+    "false": "478",
+    "true": "0",
+    "rate": "0.0"
+   },
+   {
+    "set": "val",
+    "view": "scene",
+    "false": "239",
+    "true": "0",
+    "rate": "0.0"
+   }
+  ],
+  "p": {
+   "train": 0.11155184342792591,
+   "test": 0.0058965966651611966,
+   "jaad": 0.8023081384209372
+  }
+ },
+ "cue": {
+  "table": [
+   {
+    "set": "jaad",
+    "cue": "crosswalk",
+    "false": "231",
+    "true": "2",
+    "rate": "0.0086"
+   },
+   {
+    "set": "jaad",
+    "cue": "intersection",
+    "false": "231",
+    "true": "2",
+    "rate": "0.0086"
+   },
+   {
+    "set": "jaad",
+    "cue": "looking",
+    "false": "233",
+    "true": "0",
+    "rate": "0.0"
+   },
+   {
+    "set": "jaad",
+    "cue": "signal",
+    "false": "232",
+    "true": "1",
+    "rate": "0.0043"
+   },
+   {
+    "set": "jaad",
+    "cue": "walking",
+    "false": "230",
+    "true": "3",
+    "rate": "0.0129"
+   },
+   {
+    "set": "test",
+    "cue": "crosswalk",
+    "false": "687",
+    "true": "7",
+    "rate": "0.0101"
+   },
+   {
+    "set": "test",
+    "cue": "intersection",
+    "false": "681",
+    "true": "13",
+    "rate": "0.0187"
+   },
+   {
+    "set": "test",
+    "cue": "looking",
+    "false": "691",
+    "true": "3",
+    "rate": "0.0043"
+   },
+   {
+    "set": "test",
+    "cue": "signal",
+    "false": "679",
+    "true": "15",
+    "rate": "0.0216"
+   },
+   {
+    "set": "test",
+    "cue": "walking",
+    "false": "689",
+    "true": "5",
+    "rate": "0.0072"
+   },
+   {
+    "set": "train",
+    "cue": "crosswalk",
+    "false": "839",
+    "true": "4",
+    "rate": "0.0047"
+   },
+   {
+    "set": "train",
+    "cue": "intersection",
+    "false": "835",
+    "true": "8",
+    "rate": "0.0095"
+   },
+   {
+    "set": "train",
+    "cue": "looking",
+    "false": "843",
+    "true": "0",
+    "rate": "0.0"
+   },
+   {
+    "set": "train",
+    "cue": "signal",
+    "false": "837",
+    "true": "6",
+    "rate": "0.0071"
+   },
+   {
+    "set": "train",
+    "cue": "walking",
+    "false": "839",
+    "true": "4",
+    "rate": "0.0047"
+   },
+   {
+    "set": "val",
+    "cue": "crosswalk",
+    "false": "239",
+    "true": "0",
+    "rate": "0.0"
+   },
+   {
+    "set": "val",
+    "cue": "intersection",
+    "false": "239",
+    "true": "0",
+    "rate": "0.0"
+   },
+   {
+    "set": "val",
+    "cue": "looking",
+    "false": "239",
+    "true": "0",
+    "rate": "0.0"
+   },
+   {
+    "set": "val",
+    "cue": "signal",
+    "false": "239",
+    "true": "0",
+    "rate": "0.0"
+   },
+   {
+    "set": "val",
+    "cue": "walking",
+    "false": "239",
+    "true": "0",
+    "rate": "0.0"
+   }
+  ],
+  "p": {
+   "train": 0.09005265174809633,
+   "test": 0.013281099765216527,
+   "jaad": 0.5133056358258612
+  }
+ },
+ "crossing": {
+  "table": [
+   {
+    "set": "jaad",
+    "crossing": "0",
+    "false": "405",
+    "true": "0",
+    "rate": "0.0"
+   },
+   {
+    "set": "jaad",
+    "crossing": "1",
+    "false": "752",
+    "true": "8",
+    "rate": "0.0105"
+   },
+   {
+    "set": "test",
+    "crossing": "0",
+    "false": "2457",
+    "true": "28",
+    "rate": "0.0113"
+   },
+   {
+    "set": "test",
+    "crossing": "1",
+    "false": "970",
+    "true": "15",
+    "rate": "0.0152"
+   },
+   {
+    "set": "train",
+    "crossing": "0",
+    "false": "3061",
+    "true": "19",
+    "rate": "0.0062"
+   },
+   {
+    "set": "train",
+    "crossing": "1",
+    "false": "1132",
+    "true": "3",
+    "rate": "0.0026"
+   },
+   {
+    "set": "val",
+    "crossing": "0",
+    "false": "930",
+    "true": "0",
+    "rate": "0.0"
+   },
+   {
+    "set": "val",
+    "crossing": "1",
+    "false": "265",
+    "true": "0",
+    "rate": "0.0"
+   }
+  ],
+  "p": {
+   "train": 0.22741096084873552,
+   "test": 0.39426245768066076,
+   "jaad": 0.056431939339576354
+  }
+ },
+ "cue_label": {
+  "table": [
+   {
+    "set": "jaad",
+    "cue_label": "0",
+    "false": "546",
+    "true": "3",
+    "rate": "0.0055"
+   },
+   {
+    "set": "jaad",
+    "cue_label": "1",
+    "false": "611",
+    "true": "5",
+    "rate": "0.0081"
+   },
+   {
+    "set": "test",
+    "cue_label": "0",
+    "false": "1497",
+    "true": "14",
+    "rate": "0.0093"
+   },
+   {
+    "set": "test",
+    "cue_label": "1",
+    "false": "1930",
+    "true": "29",
+    "rate": "0.0148"
+   },
+   {
+    "set": "train",
+    "cue_label": "0",
+    "false": "1968",
+    "true": "7",
+    "rate": "0.0035"
+   },
+   {
+    "set": "train",
+    "cue_label": "1",
+    "false": "2225",
+    "true": "15",
+    "rate": "0.0067"
+   },
+   {
+    "set": "val",
+    "cue_label": "0",
+    "false": "607",
+    "true": "0",
+    "rate": "0.0"
+   },
+   {
+    "set": "val",
+    "cue_label": "1",
+    "false": "588",
+    "true": "0",
+    "rate": "0.0"
+   }
+  ],
+  "p": {
+   "train": 0.19946190150339627,
+   "test": 0.1647054048745838,
+   "jaad": 0.72924989557021
+  }
+ },
+ "by_set_p": 2.6778728626625794e-05
+}

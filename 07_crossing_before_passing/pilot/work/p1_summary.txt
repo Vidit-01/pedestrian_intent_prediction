@@ -1,0 +1,40 @@
+
+== pie: landmarks 37469, pedestrians 1833
+           n  peds  cross  passed  cens_all
+split                                      
+test   14880   717   1328    3583      9969
+train   9226   442    879    2192      6155
+val    13363   674    990    3804      8569
+censoring before horizon (track-end censoring, T<H): 238
+landmarks per pedestrian: median 14.0 mean 20.4
+
+== jaad: landmarks 17224, pedestrians 2182
+          n  peds  cross  passed  cens_all
+split                                     
+test   6968   872    454    1810      4704
+train  8798  1142    596    2199      6003
+val    1458   168     76     313      1069
+censoring before horizon (track-end censoring, T<H): 6345
+landmarks per pedestrian: median 6.0 mean 7.9
+
+== WACV windows / pool
+kind  split  y
+pool  test   0    19108
+      train  0    13612
+      val    0    23392
+std   test   0     2875
+             1     1122
+      train  0     1766
+             1      757
+      val    0     2956
+             1      814
+WACV std: pedestrians per split/label
+split  y
+test   0    497
+       1    197
+train  0    300
+       1    133
+val    0    502
+       1    147
+r (frames from window end to full track end), std windows: crossers median 284 [82,6606], non-crossers median 44 [30,63]
+PIE crossers with fewer than 46 frames up to onset (silently dropped by WACV windows): 42 of 519

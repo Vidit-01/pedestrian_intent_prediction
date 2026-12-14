@@ -1,0 +1,267 @@
+[{"stream_name":"stderr","time":8.10954519,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.109589898,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.109594509,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.109597073,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.755222956,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.755250943,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.755255592,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.755259676,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":15.631184168,"data":"python 3.13.15 | numpy 2.1.3 | pandas 2.3.3 | scipy 1.16.3 | sklearn 1.6.1 | statsmodels 0.15.0\n"}
+,{"stream_name":"stdout","time":23.51227887,"data":"config.json written, sha256 = 60e3543174bc12bd914c029c17a5f692050718c7e2db9036d68ed99d5f2ae744\n"}
+,{"stream_name":"stdout","time":23.512318249,"data":"DEVIATION: Event = crossing_point for every pedestrian, as the official loader (pie_data._get_crossing) truncates; pilot.md N1.2 mentions track end for non-crossers. Tracks whose crossing_point is not an annotated frame are dropped.\n"}
+,{"stream_name":"stdout","time":23.512325101,"data":"DEVIATION: Windows whose start would precede the first annotated frame are dropped (WACV'21 code slices with negative indices there); min_track_size = 16 as in configs_default.yaml.\n"}
+,{"stream_name":"stdout","time":23.512329855,"data":"DEVIATION: Ego-lane signal = any visible regular traffic light in red/yellow within 0.5 s before onset; lead vehicle = car/truck/bus box centred in the central 30% of the image with height \u003e= 10% of the image. PIE annotates neither the ego lane nor a near zone.\n"}
+,{"stream_name":"stderr","time":23.579033313,"data":"Cloning into '/tmp/pilot1/PIE_repo'...\n"}
+,{"stream_name":"stdout","time":23.712093058,"data":"Cloning aras62/PIE (needs internet) ...\n"}
+,{"stream_name":"stderr","time":23.781637081,"data":"Cloning into '/tmp/pilot1/PIE_repo'...\n"}
+,{"stream_name":"stderr","time":23.781658829,"data":"\n"}
+,{"stream_name":"stderr","time":23.781664108,"data":"Cloning into '/tmp/pilot1/PIE_repo'...\n"}
+,{"stream_name":"stderr","time":35.578756043,"data":"Updating files:  63% (26/41)\rUpdating files:  65% (27/41)\rUpdating files:  68% (28/41)\rUpdating files:  70% (29/41)\rUpdating files:  73% (30/41)\rUpdating files:  75% (31/41)\rUpdating files:  78% (32/41)\rUpdating files:  80% (33/41)\rUpdating files:  82% (34/41)\rUpdating files:  85% (35/41)\rUpdating files:  87% (36/41)\rUpdating files:  90% (37/41)\rUpdating files:  92% (38/41)\rUpdating files:  95% (39/41)\rUpdating files:  97% (40/41)\rUpdating files: 100% (41/41)\rUpdating files: 100% (41/41), done.\n"}
+,{"stream_name":"stderr","time":35.77831088,"data":"Updating files:  63% (26/41)\rUpdating files:  65% (27/41)\rUpdating files:  68% (28/41)\rUpdating files:  70% (29/41)\rUpdating files:  73% (30/41)\rUpdating files:  75% (31/41)\rUpdating files:  78% (32/41)\rUpdating files:  80% (33/41)\rUpdating files:  82% (34/41)\rUpdating files:  85% (35/41)\rUpdating files:  87% (36/41)\rUpdating files:  90% (37/41)\rUpdating files:  92% (38/41)\rUpdating files:  95% (39/41)\rUpdating files:  97% (40/41)\rUpdating files: 100% (41/41)\rUpdating files: 100% (41/41), done.\n"}
+,{"stream_name":"stderr","time":35.778334284,"data":"\n"}
+,{"stream_name":"stderr","time":35.778350196,"data":"Updating files:  63% (26/41)\rUpdating files:  65% (27/41)\rUpdating files:  68% (28/41)\rUpdating files:  70% (29/41)\rUpdating files:  73% (30/41)\rUpdating files:  75% (31/41)\rUpdating files:  78% (32/41)\rUpdating files:  80% (33/41)\rUpdating files:  82% (34/41)\rUpdating files:  85% (35/41)\rUpdating files:  87% (36/41)\rUpdating files:  90% (37/41)\rUpdating files:  92% (38/41)\rUpdating files:  95% (39/41)\rUpdating files:  97% (40/41)\rUpdating files: 100% (41/41)\rUpdating files: 100% (41/41), done.\n"}
+,{"stream_name":"stdout","time":42.071309231,"data":"---------------------------------------------------------\n"}
+,{"stream_name":"stdout","time":42.071356445,"data":"Generating database for pie\n"}
+,{"stream_name":"stdout","time":42.071361415,"data":"Getting annotations for set01, video_0001\n"}
+,{"stream_name":"stdout","time":42.071365107,"data":"/tmp/pilot1/PIE_data/annotations/set01/video_0001_annt.xml\n"}
+,{"stream_name":"stdout","time":42.658234937,"data":"Getting annotations for set01, video_0002\n"}
+,{"stream_name":"stdout","time":42.658262506,"data":"/tmp/pilot1/PIE_data/annotations/set01/video_0002_annt.xml\n"}
+,{"stream_name":"stdout","time":44.448998513,"data":"Getting annotations for set01, video_0003\n"}
+,{"stream_name":"stdout","time":44.44904356,"data":"/tmp/pilot1/PIE_data/annotations/set01/video_0003_annt.xml\n"}
+,{"stream_name":"stdout","time":45.773342695,"data":"Getting annotations for set01, video_0004\n"}
+,{"stream_name":"stdout","time":45.773375259,"data":"/tmp/pilot1/PIE_data/annotations/set01/video_0004_annt.xml\n"}
+,{"stream_name":"stdout","time":46.081507899,"data":"Getting annotations for set02, video_0001\n"}
+,{"stream_name":"stdout","time":46.081545467,"data":"/tmp/pilot1/PIE_data/annotations/set02/video_0001_annt.xml\n"}
+,{"stream_name":"stdout","time":47.463151991,"data":"Getting annotations for set02, video_0002\n"}
+,{"stream_name":"stdout","time":47.463229968,"data":"/tmp/pilot1/PIE_data/annotations/set02/video_0002_annt.xml\n"}
+,{"stream_name":"stdout","time":49.423033821,"data":"Getting annotations for set02, video_0003\n"}
+,{"stream_name":"stdout","time":49.423070984,"data":"/tmp/pilot1/PIE_data/annotations/set02/video_0003_annt.xml\n"}
+,{"stream_name":"stdout","time":50.239690037,"data":"Getting annotations for set03, video_0001\n"}
+,{"stream_name":"stdout","time":50.23973373,"data":"/tmp/pilot1/PIE_data/annotations/set03/video_0001_annt.xml\n"}
+,{"stream_name":"stdout","time":51.037518007,"data":"Getting annotations for set03, video_0002\n"}
+,{"stream_name":"stdout","time":51.037554217,"data":"/tmp/pilot1/PIE_data/annotations/set03/video_0002_annt.xml\n"}
+,{"stream_name":"stdout","time":52.10867336,"data":"Getting annotations for set03, video_0003\n"}
+,{"stream_name":"stdout","time":52.108712154,"data":"/tmp/pilot1/PIE_data/annotations/set03/video_0003_annt.xml\n"}
+,{"stream_name":"stdout","time":53.968216915,"data":"Getting annotations for set03, video_0004\n"}
+,{"stream_name":"stdout","time":53.968244537,"data":"/tmp/pilot1/PIE_data/annotations/set03/video_0004_annt.xml\n"}
+,{"stream_name":"stdout","time":55.28793123,"data":"Getting annotations for set03, video_0005\n"}
+,{"stream_name":"stdout","time":55.287966221,"data":"/tmp/pilot1/PIE_data/annotations/set03/video_0005_annt.xml\n"}
+,{"stream_name":"stdout","time":56.209067865,"data":"Getting annotations for set03, video_0006\n"}
+,{"stream_name":"stdout","time":56.209110891,"data":"/tmp/pilot1/PIE_data/annotations/set03/video_0006_annt.xml\n"}
+,{"stream_name":"stdout","time":57.212753225,"data":"Getting annotations for set03, video_0007\n"}
+,{"stream_name":"stdout","time":57.212809348,"data":"/tmp/pilot1/PIE_data/annotations/set03/video_0007_annt.xml\n"}
+,{"stream_name":"stdout","time":58.22966914,"data":"Getting annotations for set03, video_0008\n"}
+,{"stream_name":"stdout","time":58.22970399,"data":"/tmp/pilot1/PIE_data/annotations/set03/video_0008_annt.xml\n"}
+,{"stream_name":"stdout","time":59.450960921,"data":"Getting annotations for set03, video_0009\n"}
+,{"stream_name":"stdout","time":59.450994161,"data":"/tmp/pilot1/PIE_data/annotations/set03/video_0009_annt.xml\n"}
+,{"stream_name":"stdout","time":61.090306834,"data":"Getting annotations for set03, video_0010\n"}
+,{"stream_name":"stdout","time":61.090340842,"data":"/tmp/pilot1/PIE_data/annotations/set03/video_0010_annt.xml\n"}
+,{"stream_name":"stdout","time":64.382287988,"data":"Getting annotations for set03, video_0011\n"}
+,{"stream_name":"stdout","time":64.382324233,"data":"/tmp/pilot1/PIE_data/annotations/set03/video_0011_annt.xml\n"}
+,{"stream_name":"stdout","time":65.925090249,"data":"Getting annotations for set03, video_0012\n"}
+,{"stream_name":"stdout","time":65.925129529,"data":"/tmp/pilot1/PIE_data/annotations/set03/video_0012_annt.xml\n"}
+,{"stream_name":"stdout","time":67.396386748,"data":"Getting annotations for set03, video_0013\n"}
+,{"stream_name":"stdout","time":67.396415318,"data":"/tmp/pilot1/PIE_data/annotations/set03/video_0013_annt.xml\n"}
+,{"stream_name":"stdout","time":67.88360601,"data":"Getting annotations for set03, video_0014\n"}
+,{"stream_name":"stdout","time":67.883637262,"data":"/tmp/pilot1/PIE_data/annotations/set03/video_0014_annt.xml\n"}
+,{"stream_name":"stdout","time":68.368331298,"data":"Getting annotations for set03, video_0015\n"}
+,{"stream_name":"stdout","time":68.368361438,"data":"/tmp/pilot1/PIE_data/annotations/set03/video_0015_annt.xml\n"}
+,{"stream_name":"stdout","time":70.362066815,"data":"Getting annotations for set03, video_0016\n"}
+,{"stream_name":"stdout","time":70.362112411,"data":"/tmp/pilot1/PIE_data/annotations/set03/video_0016_annt.xml\n"}
+,{"stream_name":"stdout","time":72.234278483,"data":"Getting annotations for set03, video_0017\n"}
+,{"stream_name":"stdout","time":72.234315284,"data":"/tmp/pilot1/PIE_data/annotations/set03/video_0017_annt.xml\n"}
+,{"stream_name":"stdout","time":72.840511913,"data":"Getting annotations for set03, video_0018\n"}
+,{"stream_name":"stdout","time":72.84054817,"data":"/tmp/pilot1/PIE_data/annotations/set03/video_0018_annt.xml\n"}
+,{"stream_name":"stdout","time":73.662778078,"data":"Getting annotations for set03, video_0019\n"}
+,{"stream_name":"stdout","time":73.662808251,"data":"/tmp/pilot1/PIE_data/annotations/set03/video_0019_annt.xml\n"}
+,{"stream_name":"stdout","time":74.211772494,"data":"Getting annotations for set04, video_0001\n"}
+,{"stream_name":"stdout","time":74.211806014,"data":"/tmp/pilot1/PIE_data/annotations/set04/video_0001_annt.xml\n"}
+,{"stream_name":"stdout","time":76.098455618,"data":"Getting annotations for set04, video_0002\n"}
+,{"stream_name":"stdout","time":76.098488226,"data":"/tmp/pilot1/PIE_data/annotations/set04/video_0002_annt.xml\n"}
+,{"stream_name":"stdout","time":77.179162134,"data":"Getting annotations for set04, video_0003\n"}
+,{"stream_name":"stdout","time":77.17921098,"data":"/tmp/pilot1/PIE_data/annotations/set04/video_0003_annt.xml\n"}
+,{"stream_name":"stdout","time":78.120855846,"data":"Getting annotations for set04, video_0004\n"}
+,{"stream_name":"stdout","time":78.120888012,"data":"/tmp/pilot1/PIE_data/annotations/set04/video_0004_annt.xml\n"}
+,{"stream_name":"stdout","time":79.186224346,"data":"Getting annotations for set04, video_0005\n"}
+,{"stream_name":"stdout","time":79.186277169,"data":"/tmp/pilot1/PIE_data/annotations/set04/video_0005_annt.xml\n"}
+,{"stream_name":"stdout","time":80.039248028,"data":"Getting annotations for set04, video_0006\n"}
+,{"stream_name":"stdout","time":80.039281309,"data":"/tmp/pilot1/PIE_data/annotations/set04/video_0006_annt.xml\n"}
+,{"stream_name":"stdout","time":81.591196349,"data":"Getting annotations for set04, video_0007\n"}
+,{"stream_name":"stdout","time":81.591227343,"data":"/tmp/pilot1/PIE_data/annotations/set04/video_0007_annt.xml\n"}
+,{"stream_name":"stdout","time":84.19363631,"data":"Getting annotations for set04, video_0008\n"}
+,{"stream_name":"stdout","time":84.193666225,"data":"/tmp/pilot1/PIE_data/annotations/set04/video_0008_annt.xml\n"}
+,{"stream_name":"stdout","time":85.337670233,"data":"Getting annotations for set04, video_0009\n"}
+,{"stream_name":"stdout","time":85.337711486,"data":"/tmp/pilot1/PIE_data/annotations/set04/video_0009_annt.xml\n"}
+,{"stream_name":"stdout","time":87.470884762,"data":"Getting annotations for set04, video_0010\n"}
+,{"stream_name":"stdout","time":87.470921385,"data":"/tmp/pilot1/PIE_data/annotations/set04/video_0010_annt.xml\n"}
+,{"stream_name":"stdout","time":88.619643908,"data":"Getting annotations for set04, video_0011\n"}
+,{"stream_name":"stdout","time":88.619680068,"data":"/tmp/pilot1/PIE_data/annotations/set04/video_0011_annt.xml\n"}
+,{"stream_name":"stdout","time":89.52980499,"data":"Getting annotations for set04, video_0012\n"}
+,{"stream_name":"stdout","time":89.5298418,"data":"/tmp/pilot1/PIE_data/annotations/set04/video_0012_annt.xml\n"}
+,{"stream_name":"stdout","time":91.531486151,"data":"Getting annotations for set04, video_0013\n"}
+,{"stream_name":"stdout","time":91.531524684,"data":"/tmp/pilot1/PIE_data/annotations/set04/video_0013_annt.xml\n"}
+,{"stream_name":"stdout","time":92.505079629,"data":"Getting annotations for set04, video_0014\n"}
+,{"stream_name":"stdout","time":92.505109132,"data":"/tmp/pilot1/PIE_data/annotations/set04/video_0014_annt.xml\n"}
+,{"stream_name":"stdout","time":92.911280445,"data":"Getting annotations for set04, video_0015\n"}
+,{"stream_name":"stdout","time":92.911314752,"data":"/tmp/pilot1/PIE_data/annotations/set04/video_0015_annt.xml\n"}
+,{"stream_name":"stdout","time":93.850224316,"data":"Getting annotations for set04, video_0016\n"}
+,{"stream_name":"stdout","time":93.850252179,"data":"/tmp/pilot1/PIE_data/annotations/set04/video_0016_annt.xml\n"}
+,{"stream_name":"stdout","time":94.354458271,"data":"Getting annotations for set05, video_0001\n"}
+,{"stream_name":"stdout","time":94.354491651,"data":"/tmp/pilot1/PIE_data/annotations/set05/video_0001_annt.xml\n"}
+,{"stream_name":"stdout","time":94.916177565,"data":"Getting annotations for set05, video_0002\n"}
+,{"stream_name":"stdout","time":94.916211185,"data":"/tmp/pilot1/PIE_data/annotations/set05/video_0002_annt.xml\n"}
+,{"stream_name":"stdout","time":94.916215951,"data":"Getting annotations for set06, video_0001\n"}
+,{"stream_name":"stdout","time":94.916220409,"data":"/tmp/pilot1/PIE_data/annotations/set06/video_0001_annt.xml\n"}
+,{"stream_name":"stdout","time":95.649599094,"data":"Getting annotations for set06, video_0002\n"}
+,{"stream_name":"stdout","time":95.649630223,"data":"/tmp/pilot1/PIE_data/annotations/set06/video_0002_annt.xml\n"}
+,{"stream_name":"stdout","time":97.044881755,"data":"Getting annotations for set06, video_0003\n"}
+,{"stream_name":"stdout","time":97.044914339,"data":"/tmp/pilot1/PIE_data/annotations/set06/video_0003_annt.xml\n"}
+,{"stream_name":"stdout","time":97.531740974,"data":"Getting annotations for set06, video_0004\n"}
+,{"stream_name":"stdout","time":97.531785241,"data":"/tmp/pilot1/PIE_data/annotations/set06/video_0004_annt.xml\n"}
+,{"stream_name":"stdout","time":98.583977463,"data":"Getting annotations for set06, video_0005\n"}
+,{"stream_name":"stdout","time":98.584013426,"data":"/tmp/pilot1/PIE_data/annotations/set06/video_0005_annt.xml\n"}
+,{"stream_name":"stdout","time":99.145305674,"data":"Getting annotations for set06, video_0006\n"}
+,{"stream_name":"stdout","time":99.145329112,"data":"/tmp/pilot1/PIE_data/annotations/set06/video_0006_annt.xml\n"}
+,{"stream_name":"stdout","time":99.588065949,"data":"Getting annotations for set06, video_0007\n"}
+,{"stream_name":"stdout","time":99.588097764,"data":"/tmp/pilot1/PIE_data/annotations/set06/video_0007_annt.xml\n"}
+,{"stream_name":"stdout","time":100.555355272,"data":"Getting annotations for set06, video_0008\n"}
+,{"stream_name":"stdout","time":100.555389301,"data":"/tmp/pilot1/PIE_data/annotations/set06/video_0008_annt.xml\n"}
+,{"stream_name":"stdout","time":101.684204803,"data":"Getting annotations for set06, video_0009\n"}
+,{"stream_name":"stdout","time":101.684251611,"data":"/tmp/pilot1/PIE_data/annotations/set06/video_0009_annt.xml\n"}
+,{"stream_name":"stdout","time":105.074257448,"data":"The database is written to /tmp/pilot1/PIE_data/data_cache/pie_database.pkl\n"}
+,{"stream_name":"stdout","time":105.074293752,"data":"[time] load PIE database: 81.5 s\n"}
+,{"stream_name":"stdout","time":105.074301634,"data":"sets: ['set01', 'set02', 'set03', 'set04', 'set05', 'set06'] | videos: 53 | pedestrians: 1842\n"}
+,{"stream_name":"stdout","time":106.591036688,"data":"[time] track table: 1.5 s\n"}
+,{"stream_name":"stdout","time":106.591065623,"data":"tracks: 1842 kept, 0 dropped (crossing_point not annotated), 63 with frame gaps (windows use list positions, as WACV'21)\n"}
+,{"stream_name":"stdout","time":107.015659853,"data":"[time] onset detection: 0.3 s\n"}
+,{"stream_name":"stdout","time":107.015688015,"data":"stratum      non-reacting  reacting  stationary\n"}
+,{"stream_name":"stdout","time":107.015693737,"data":"split label                                    \n"}
+,{"stream_name":"stdout","time":107.015698686,"data":"test  0               258       169          85\n"}
+,{"stream_name":"stdout","time":107.015703036,"data":"      1                62        35         110\n"}
+,{"stream_name":"stdout","time":107.015707374,"data":"train 0               232       295          96\n"}
+,{"stream_name":"stdout","time":107.015711483,"data":"      1               103        73          81\n"}
+,{"stream_name":"stdout","time":107.01571636,"data":"val   0                94        75          19\n"}
+,{"stream_name":"stdout","time":107.015721199,"data":"      1                18        28           9\n"}
+,{"stream_name":"stdout","time":107.015725586,"data":"online detection delay (frames), reacting tracks: {'count': 150.0, 'mean': 73.5, 'std': 76.2, 'min': -43.0, '25%': 27.0, '50%': 52.0, '75%': 101.0, 'max': 417.0}\n"}
+,{"stream_name":"stdout","time":107.187559327,"data":"annotation sheets: 120 validation tracks, 354 attribution onsets\n"}
+,{"stream_name":"stdout","time":107.187584328,"data":"DEVIATION: OBD-video lag not measured (needs full video, not available on Kaggle); no shift applied. Attach obd_video_lag.json to apply one.\n"}
+,{"stream_name":"stdout","time":107.187591707,"data":"DEVIATION: No attribution labels: ped_hi is unavailable; primary analyses fall back to ped_any (provisional).\n"}
+,{"stream_name":"stdout","time":107.254355534,"data":"validation: {\"status\": \"pending\", \"notes\": [], \"lag_shift_applied_frames\": 0, \"onset_interval_widened_by_frames\": 0}\n"}
+,{"stream_name":"stdout","time":107.254389373,"data":"attribution: {\"status\": \"pending\"}\n"}
+,{"stream_name":"stdout","time":107.876924796,"data":"pseudo-onsets: {'train': {'positive_onset_rate': 0.4323, 'n_neg_nonstationary': 520, 'n_pseudo': 225}, 'val': {'positive_onset_rate': 0.6, 'n_neg_nonstationary': 167, 'n_pseudo': 100}, 'test': {'positive_onset_rate': 0.3977, 'n_neg_nonstationary': 412, 'n_pseudo': 164}}\n"}
+,{"stream_name":"stdout","time":107.876954613,"data":"onsets.parquet: (1842, 39)\n"}
+,{"stream_name":"stdout","time":110.483214227,"data":"[time] window index: 2.4 s\n"}
+,{"stream_name":"stdout","time":110.48324627,"data":"windows: 10290 from 1776 tracks\n"}
+,{"stream_name":"stdout","time":110.48325197,"data":"label     0     1\n"}
+,{"stream_name":"stdout","time":110.483255661,"data":"split            \n"}
+,{"stream_name":"stdout","time":110.483259099,"data":"test   2875  1122\n"}
+,{"stream_name":"stdout","time":110.483262538,"data":"train  3635  1272\n"}
+,{"stream_name":"stdout","time":110.48326663,"data":"val    1087   299\n"}
+,{"stream_name":"stdout","time":110.806883328,"data":"[time] matching: 0.1 s\n"}
+,{"stream_name":"stdout","time":110.80691435,"data":"split  subset                  set  n_windows  n_tracks  pos_share  speed_end_ms  box_h_end_px  signalized_share  intersection_share  crosswalk_share\n"}
+,{"stream_name":"stdout","time":110.806918954,"data":" test ped_any standard (unmatched)       3997       694      0.281         4.515       151.813             0.761               0.751            0.758\n"}
+,{"stream_name":"stdout","time":110.8069229,"data":" test ped_any   standard (matched)       1149       222      0.976         1.230       169.164             0.926               0.926            0.926\n"}
+,{"stream_name":"stdout","time":110.806926598,"data":" test ped_any        pre (matched)        303        65      0.974         2.204       149.498             0.868               0.838            0.868\n"}
+,{"stream_name":"stdout","time":110.806930207,"data":" test ped_any   straddle (matched)         16         7      1.000         5.730        87.779             0.938               0.875            0.938\n"}
+,{"stream_name":"stdout","time":110.940137493,"data":"windows.parquet: (10290, 76)\n"}
+,{"stream_name":"stdout","time":111.089680371,"data":"G0: PASS rho=0.165\n"}
+,{"stream_name":"stdout","time":111.119007909,"data":"G1: FAIL {'coverage_ped_any_test': 0.17766497461928935, 'coverage_ped_hi_test': None}\n"}
+,{"stream_name":"stderr","time":111.580847362,"data":"/usr/local/lib/python3.13/dist-packages/statsmodels/genmod/generalized_linear_model.py:1269: PerfectSeparationWarning: Perfect separation or prediction detected, parameter may not be identified\n"}
+,{"stream_name":"stderr","time":111.580879029,"data":"  return self._fit_irls(\n"}
+,{"stream_name":"stderr","time":111.580883905,"data":"/usr/local/lib/python3.13/dist-packages/statsmodels/genmod/generalized_linear_model.py:1269: PerfectSeparationWarning: Perfect separation or prediction detected, parameter may not be identified\n"}
+,{"stream_name":"stderr","time":111.580888671,"data":"  return self._fit_irls(\n"}
+,{"stream_name":"stderr","time":111.580893263,"data":"/usr/local/lib/python3.13/dist-packages/statsmodels/genmod/generalized_linear_model.py:1269: PerfectSeparationWarning: Perfect separation or prediction detected, parameter may not be identified\n"}
+,{"stream_name":"stderr","time":111.580897778,"data":"  return self._fit_irls(\n"}
+,{"stream_name":"stderr","time":111.580901451,"data":"/usr/local/lib/python3.13/dist-packages/statsmodels/genmod/generalized_linear_model.py:1269: PerfectSeparationWarning: Perfect separation or prediction detected, parameter may not be identified\n"}
+,{"stream_name":"stderr","time":111.58090577,"data":"  return self._fit_irls(\n"}
+,{"stream_name":"stderr","time":111.580909816,"data":"/usr/local/lib/python3.13/dist-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n"}
+,{"stream_name":"stderr","time":111.580928565,"data":"  wls_results = wls_model.fit(method=wls_method2)\n"}
+,{"stream_name":"stderr","time":111.580934027,"data":"/usr/local/lib/python3.13/dist-packages/statsmodels/genmod/families/links.py:244: RuntimeWarning: overflow encountered in exp\n"}
+,{"stream_name":"stderr","time":111.580943877,"data":"  t = np.exp(z)\n"}
+,{"stream_name":"stderr","time":111.580946732,"data":"/usr/local/lib/python3.13/dist-packages/statsmodels/genmod/families/links.py:245: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":111.580949301,"data":"  return t / (1 + t) ** 2\n"}
+,{"stream_name":"stderr","time":111.580951671,"data":"/usr/local/lib/python3.13/dist-packages/statsmodels/genmod/families/links.py:245: RuntimeWarning: overflow encountered in square\n"}
+,{"stream_name":"stderr","time":111.58095454,"data":"  return t / (1 + t) ** 2\n"}
+,{"stream_name":"stderr","time":111.580957237,"data":"\n"}
+,{"stream_name":"stderr","time":111.580959513,"data":"/usr/local/lib/python3.13/dist-packages/statsmodels/genmod/generalized_linear_model.py:1269: PerfectSeparationWarning: Perfect separation or prediction detected, parameter may not be identified\n"}
+,{"stream_name":"stderr","time":111.580962233,"data":"  return self._fit_irls(\n"}
+,{"stream_name":"stderr","time":111.580964542,"data":"/usr/local/lib/python3.13/dist-packages/statsmodels/genmod/generalized_linear_model.py:1269: PerfectSeparationWarning: Perfect separation or prediction detected, parameter may not be identified\n"}
+,{"stream_name":"stderr","time":111.580967191,"data":"  return self._fit_irls(\n"}
+,{"stream_name":"stderr","time":111.580970788,"data":"/usr/local/lib/python3.13/dist-packages/statsmodels/genmod/generalized_linear_model.py:1269: PerfectSeparationWarning: Perfect separation or prediction detected, parameter may not be identified\n"}
+,{"stream_name":"stderr","time":111.580973575,"data":"  return self._fit_irls(\n"}
+,{"stream_name":"stderr","time":111.580975899,"data":"/usr/local/lib/python3.13/dist-packages/statsmodels/genmod/generalized_linear_model.py:1269: PerfectSeparationWarning: Perfect separation or prediction detected, parameter may not be identified\n"}
+,{"stream_name":"stderr","time":111.580978475,"data":"  return self._fit_irls(\n"}
+,{"stream_name":"stderr","time":111.580980811,"data":"/usr/local/lib/python3.13/dist-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n"}
+,{"stream_name":"stderr","time":111.580983514,"data":"  wls_results = wls_model.fit(method=wls_method2)\n"}
+,{"stream_name":"stderr","time":111.580985943,"data":"/usr/local/lib/python3.13/dist-packages/statsmodels/genmod/families/links.py:244: RuntimeWarning: overflow encountered in exp\n"}
+,{"stream_name":"stderr","time":111.580988461,"data":"  t = np.exp(z)\n"}
+,{"stream_name":"stderr","time":111.580990814,"data":"/usr/local/lib/python3.13/dist-packages/statsmodels/genmod/families/links.py:245: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":111.580993408,"data":"  return t / (1 + t) ** 2\n"}
+,{"stream_name":"stderr","time":111.580995722,"data":"/usr/local/lib/python3.13/dist-packages/statsmodels/genmod/families/links.py:245: RuntimeWarning: overflow encountered in square\n"}
+,{"stream_name":"stderr","time":111.580998236,"data":"  return t / (1 + t) ** 2\n"}
+,{"stream_name":"stderr","time":117.366441484,"data":"/usr/local/lib/python3.13/dist-packages/statsmodels/genmod/generalized_linear_model.py:1269: PerfectSeparationWarning: Perfect separation or prediction detected, parameter may not be identified\n"}
+,{"stream_name":"stderr","time":117.366488589,"data":"  return self._fit_irls(\n"}
+,{"stream_name":"stderr","time":117.366494378,"data":"/usr/local/lib/python3.13/dist-packages/statsmodels/genmod/generalized_linear_model.py:1269: PerfectSeparationWarning: Perfect separation or prediction detected, parameter may not be identified\n"}
+,{"stream_name":"stderr","time":117.366498437,"data":"  return self._fit_irls(\n"}
+,{"stream_name":"stderr","time":117.366501698,"data":"/usr/local/lib/python3.13/dist-packages/statsmodels/genmod/generalized_linear_model.py:1269: PerfectSeparationWarning: Perfect separation or prediction detected, parameter may not be identified\n"}
+,{"stream_name":"stderr","time":117.366505496,"data":"  return self._fit_irls(\n"}
+,{"stream_name":"stderr","time":117.366508693,"data":"/usr/local/lib/python3.13/dist-packages/statsmodels/genmod/generalized_linear_model.py:1269: PerfectSeparationWarning: Perfect separation or prediction detected, parameter may not be identified\n"}
+,{"stream_name":"stderr","time":117.366513887,"data":"  return self._fit_irls(\n"}
+,{"stream_name":"stderr","time":117.366521406,"data":"/usr/local/lib/python3.13/dist-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n"}
+,{"stream_name":"stderr","time":117.366524241,"data":"  wls_results = wls_model.fit(method=wls_method2)\n"}
+,{"stream_name":"stderr","time":117.366526534,"data":"/usr/local/lib/python3.13/dist-packages/statsmodels/genmod/families/links.py:244: RuntimeWarning: overflow encountered in exp\n"}
+,{"stream_name":"stderr","time":117.366528915,"data":"  t = np.exp(z)\n"}
+,{"stream_name":"stderr","time":117.366531135,"data":"/usr/local/lib/python3.13/dist-packages/statsmodels/genmod/families/links.py:245: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":117.366533566,"data":"  return t / (1 + t) ** 2\n"}
+,{"stream_name":"stderr","time":117.366535761,"data":"/usr/local/lib/python3.13/dist-packages/statsmodels/genmod/families/links.py:245: RuntimeWarning: overflow encountered in square\n"}
+,{"stream_name":"stderr","time":117.36653815,"data":"  return t / (1 + t) ** 2\n"}
+,{"stream_name":"stderr","time":117.366540346,"data":"\n"}
+,{"stream_name":"stderr","time":117.366542575,"data":"/usr/local/lib/python3.13/dist-packages/statsmodels/genmod/generalized_linear_model.py:1269: PerfectSeparationWarning: Perfect separation or prediction detected, parameter may not be identified\n"}
+,{"stream_name":"stderr","time":117.366545392,"data":"  return self._fit_irls(\n"}
+,{"stream_name":"stderr","time":117.366547599,"data":"/usr/local/lib/python3.13/dist-packages/statsmodels/genmod/generalized_linear_model.py:1269: PerfectSeparationWarning: Perfect separation or prediction detected, parameter may not be identified\n"}
+,{"stream_name":"stderr","time":117.366550044,"data":"  return self._fit_irls(\n"}
+,{"stream_name":"stderr","time":117.366553405,"data":"/usr/local/lib/python3.13/dist-packages/statsmodels/genmod/generalized_linear_model.py:1269: PerfectSeparationWarning: Perfect separation or prediction detected, parameter may not be identified\n"}
+,{"stream_name":"stderr","time":117.366555941,"data":"  return self._fit_irls(\n"}
+,{"stream_name":"stderr","time":117.366558118,"data":"/usr/local/lib/python3.13/dist-packages/statsmodels/genmod/generalized_linear_model.py:1269: PerfectSeparationWarning: Perfect separation or prediction detected, parameter may not be identified\n"}
+,{"stream_name":"stderr","time":117.366560551,"data":"  return self._fit_irls(\n"}
+,{"stream_name":"stderr","time":117.36656622,"data":"/usr/local/lib/python3.13/dist-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n"}
+,{"stream_name":"stderr","time":117.36656888,"data":"  wls_results = wls_model.fit(method=wls_method2)\n"}
+,{"stream_name":"stderr","time":117.366571341,"data":"/usr/local/lib/python3.13/dist-packages/statsmodels/genmod/families/links.py:244: RuntimeWarning: overflow encountered in exp\n"}
+,{"stream_name":"stderr","time":117.366573763,"data":"  t = np.exp(z)\n"}
+,{"stream_name":"stderr","time":117.366575953,"data":"/usr/local/lib/python3.13/dist-packages/statsmodels/genmod/families/links.py:245: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":117.366578296,"data":"  return t / (1 + t) ** 2\n"}
+,{"stream_name":"stderr","time":117.36658049,"data":"/usr/local/lib/python3.13/dist-packages/statsmodels/genmod/families/links.py:245: RuntimeWarning: overflow encountered in square\n"}
+,{"stream_name":"stderr","time":117.366582866,"data":"  return t / (1 + t) ** 2\n"}
+,{"stream_name":"stdout","time":120.214315697,"data":"G2: FAIL {\"primary\": {\"n_windows\": 1149, \"n_tracks\": 222, \"auc_base\": 1.0, \"auc_full\": 0.9986312706900943, \"delta_auc\": -0.0013687293099057252, \"delta_auc_ci\": [-0.004651033775043889, 0.0], \"delta_auc_boot_se\": 0.0012804358738137233, \"ll_improvement_per_window\": -0.020904394719786324, \"ll_improvement_ci\": [-0.0491741459801245, -0.002404233177218879]}, \"gee_p\": NaN, \"probes\": {\"has_onset_auc_nonstationary\": 0.4966280340942252, \"has_onset_auc_all\": 0.5782538944431528, \"mask_leak_auc\": 0.5658240719212586}}\n"}
+,{"stream_name":"stdout","time":120.238498779,"data":"G3: FAIL {'subset': 'ped_any', 'crossing_tracks_pre': 57, 'crossing_tracks_straddle': 7, 'mde_paired_delta_auc': nan, 'g2_effect_delta_auc': -0.0013687293099057252, 'status': 'FAIL'}\n"}
+,{"stream_name":"stdout","time":152.686736194,"data":"G4: FAIL compare step at pedestrian vs placebo onsets: speed_only: ped 0.135 vs placebo -0.091; box_only: ped -0.048 vs placebo -0.109; box_speed: ped 0.009 vs placebo -0.115\n"}
+,{"stream_name":"stdout","time":153.433792247,"data":"GATES: {'G0': 'PASS', 'G1': 'FAIL', 'G2': 'FAIL', 'G3': 'FAIL', 'G4': 'FAIL'} | proceed to features: False\n"}
+,{"stream_name":"stdout","time":153.433817201,"data":"wrote gate_failure_memo.md\n"}
+,{"stream_name":"stdout","time":153.47493824,"data":"feature extraction: SKIPPED\n"}
+,{"stream_name":"stdout","time":153.685202305,"data":"outputs:\n"}
+,{"stream_name":"stdout","time":153.685227141,"data":"  __notebook__.ipynb  0.3 MB\n"}
+,{"stream_name":"stdout","time":153.685232093,"data":"  config.json  0.0 MB\n"}
+,{"stream_name":"stdout","time":153.685236342,"data":"  config.sha256  0.0 MB\n"}
+,{"stream_name":"stdout","time":153.6852411,"data":"  deviations.md  0.0 MB\n"}
+,{"stream_name":"stdout","time":153.685245782,"data":"  g4_leakage_curves.png  0.2 MB\n"}
+,{"stream_name":"stdout","time":153.685250404,"data":"  gate_failure_memo.md  0.0 MB\n"}
+,{"stream_name":"stdout","time":153.685255386,"data":"  gates.json  0.0 MB\n"}
+,{"stream_name":"stdout","time":153.685259379,"data":"  matching_composition.csv  0.0 MB\n"}
+,{"stream_name":"stdout","time":153.685264223,"data":"  matching_log.csv  0.0 MB\n"}
+,{"stream_name":"stdout","time":153.685268313,"data":"  n1_log.txt  0.0 MB\n"}
+,{"stream_name":"stdout","time":153.685272698,"data":"  onset_attribution.parquet  0.0 MB\n"}
+,{"stream_name":"stdout","time":153.685277293,"data":"  onset_validation.json  0.0 MB\n"}
+,{"stream_name":"stdout","time":153.6852817,"data":"  onsets.parquet  0.1 MB\n"}
+,{"stream_name":"stdout","time":153.685295962,"data":"  windows.parquet  3.0 MB\n"}
+,{"stream_name":"stdout","time":153.685300141,"data":"GATES: {'G0': 'PASS', 'G1': 'FAIL', 'G2': 'FAIL', 'G3': 'FAIL', 'G4': 'FAIL'} | provisional: True\n"}
+,{"stream_name":"stderr","time":158.426573803,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":158.426605388,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":158.590622737,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":158.590647083,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":159.337431533,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":159.441447861,"data":"[NbConvertApp] Writing 310996 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":161.850189067,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":162.830132268,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":162.830155313,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":162.830418831,"data":"[NbConvertApp] Writing 735580 bytes to __results__.html\n"}
+]

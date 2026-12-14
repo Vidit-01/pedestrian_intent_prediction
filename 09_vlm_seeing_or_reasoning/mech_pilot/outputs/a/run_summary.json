@@ -1,0 +1,8 @@
+{
+ "stage": "A",
+ "kernel_hours": 1.368138569858339,
+ "ngpu": 2,
+ "gpu_hours": 2.736277144882414,
+ "torch": "2.11.0+cu130",
+ "transformers": "4.51.3"
+}

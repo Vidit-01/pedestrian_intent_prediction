@@ -1,0 +1,81 @@
+[{"stream_name":"stderr","time":7.126085071,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.126129916,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.126134074,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.126136628,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":7.736112666,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.736151759,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.736157019,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.736161736,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":9.048960491,"data":"GPU 0: Tesla T4 (UUID: GPU-1b9b6dae-676c-9e03-ac78-82558a2d13c1)\r\n"}
+,{"stream_name":"stdout","time":9.048984022,"data":"GPU 1: Tesla T4 (UUID: GPU-8b12b3b1-9b08-d449-7444-a666148d345c)\r\n"}
+,{"stream_name":"stdout","time":9.164225771,"data":"Writing /kaggle/working/code/routed_vit/__init__.py\n"}
+,{"stream_name":"stdout","time":9.1776896,"data":"Writing /kaggle/working/code/routed_vit/metrics.py\n"}
+,{"stream_name":"stdout","time":9.190902893,"data":"Writing /kaggle/working/code/routed_vit/cv.py\n"}
+,{"stream_name":"stdout","time":9.202634806,"data":"Writing /kaggle/working/code/pedgraph/__init__.py\n"}
+,{"stream_name":"stdout","time":9.219038808,"data":"Writing /kaggle/working/code/pedgraph/fastdata.py\n"}
+,{"stream_name":"stdout","time":9.231501536,"data":"Writing /kaggle/working/code/vitped/__init__.py\n"}
+,{"stream_name":"stdout","time":9.246837021,"data":"Writing /kaggle/working/code/vitped/cache.py\n"}
+,{"stream_name":"stdout","time":9.264521259,"data":"Writing /kaggle/working/code/vitped/model.py\n"}
+,{"stream_name":"stdout","time":9.279855141,"data":"Writing /kaggle/working/code/vitped/data.py\n"}
+,{"stream_name":"stdout","time":9.296973346,"data":"Writing /kaggle/working/code/vitped/train.py\n"}
+,{"stream_name":"stdout","time":9.311538318,"data":"Writing /kaggle/working/code/vitped/launcher.py\n"}
+,{"stream_name":"stdout","time":9.324908447,"data":"Writing /kaggle/working/code/vitped/load.py\n"}
+,{"stream_name":"stdout","time":22.032094952,"data":"data root: /kaggle/input/datasets/nadkarnisiddhesh/jaad-vitped-data | GPUs: 2\n"}
+,{"stream_name":"stdout","time":24.146239896,"data":"[start] beh_ours6_small_s42 on GPU 0\n"}
+,{"stream_name":"stdout","time":24.147714451,"data":"[start] beh_ours2_small_s42 on GPU 1\n"}
+,{"stream_name":"stdout","time":64.153380846,"data":"[done]  beh_ours6_small_s42 exit=0  (1 min elapsed)\n"}
+,{"stream_name":"stdout","time":64.15429943,"data":"[done]  beh_ours2_small_s42 exit=0  (1 min elapsed)\n"}
+,{"stream_name":"stdout","time":69.152750456,"data":"[start] beh_ours4_small_s42 on GPU 0\n"}
+,{"stream_name":"stdout","time":69.154651395,"data":"[start] beh_ours4_large_s42 on GPU 1\n"}
+,{"stream_name":"stdout","time":339.179116344,"data":"[done]  beh_ours4_small_s42 exit=0  (5 min elapsed)\n"}
+,{"stream_name":"stdout","time":344.17969575,"data":"[start] all_ours6_small_s42 on GPU 0\n"}
+,{"stream_name":"stdout","time":434.188841105,"data":"[done]  all_ours6_small_s42 exit=0  (7 min elapsed)\n"}
+,{"stream_name":"stdout","time":439.185150458,"data":"[start] all_ours2_small_s42 on GPU 0\n"}
+,{"stream_name":"stdout","time":524.195868174,"data":"[done]  all_ours2_small_s42 exit=0  (8 min elapsed)\n"}
+,{"stream_name":"stdout","time":529.19527799,"data":"[start] all_ours4_small_s42 on GPU 0\n"}
+,{"stream_name":"stdout","time":944.231666668,"data":"[done]  beh_ours4_large_s42 exit=0  (15 min elapsed)\n"}
+,{"stream_name":"stdout","time":949.228596558,"data":"[start] all_ours4_large_s42 on GPU 1\n"}
+,{"stream_name":"stdout","time":1254.257069475,"data":"[done]  all_ours4_small_s42 exit=0  (21 min elapsed)\n"}
+,{"stream_name":"stdout","time":1259.254704915,"data":"[start] beh_ours6_small_s7 on GPU 0\n"}
+,{"stream_name":"stdout","time":1294.265644565,"data":"[done]  beh_ours6_small_s7 exit=0  (21 min elapsed)\n"}
+,{"stream_name":"stdout","time":1299.26053319,"data":"[start] beh_ours2_small_s7 on GPU 0\n"}
+,{"stream_name":"stdout","time":1329.269384307,"data":"[done]  beh_ours2_small_s7 exit=0  (22 min elapsed)\n"}
+,{"stream_name":"stdout","time":1334.26462213,"data":"[start] beh_ours4_small_s7 on GPU 0\n"}
+,{"stream_name":"stdout","time":1534.28520381,"data":"[done]  beh_ours4_small_s7 exit=0  (25 min elapsed)\n"}
+,{"stream_name":"stdout","time":1539.280182306,"data":"[start] beh_ours4_large_s7 on GPU 0\n"}
+,{"stream_name":"stdout","time":2334.333265516,"data":"[done]  beh_ours4_large_s7 exit=0  (39 min elapsed)\n"}
+,{"stream_name":"stdout","time":2339.331495987,"data":"[start] all_ours6_small_s7 on GPU 0\n"}
+,{"stream_name":"stdout","time":2419.339493451,"data":"[done]  all_ours6_small_s7 exit=0  (40 min elapsed)\n"}
+,{"stream_name":"stdout","time":2424.336727608,"data":"[start] all_ours2_small_s7 on GPU 0\n"}
+,{"stream_name":"stdout","time":2514.345636497,"data":"[done]  all_ours2_small_s7 exit=0  (42 min elapsed)\n"}
+,{"stream_name":"stdout","time":2519.344310156,"data":"[start] all_ours4_small_s7 on GPU 0\n"}
+,{"stream_name":"stdout","time":2604.36467713,"data":"[done]  all_ours4_large_s42 exit=0  (43 min elapsed)\n"}
+,{"stream_name":"stdout","time":2609.358349934,"data":"[start] all_ours4_large_s7 on GPU 1\n"}
+,{"stream_name":"stdout","time":3279.407633505,"data":"[done]  all_ours4_small_s7 exit=0  (54 min elapsed)\n"}
+,{"stream_name":"stdout","time":3284.406515116,"data":"[start] beh_ours6_small_s97 on GPU 0\n"}
+,{"stream_name":"stdout","time":3314.410813726,"data":"[done]  beh_ours6_small_s97 exit=0  (55 min elapsed)\n"}
+,{"stream_name":"stdout","time":3319.409054217,"data":"[start] beh_ours2_small_s97 on GPU 0\n"}
+,{"stream_name":"stdout","time":3359.414878531,"data":"[done]  beh_ours2_small_s97 exit=0  (56 min elapsed)\n"}
+,{"stream_name":"stdout","time":3364.413512975,"data":"[start] beh_ours4_small_s97 on GPU 0\n"}
+,{"stream_name":"stdout","time":3554.443366042,"data":"[done]  beh_ours4_small_s97 exit=0  (59 min elapsed)\n"}
+,{"stream_name":"stdout","time":3559.438234983,"data":"[start] beh_ours4_large_s97 on GPU 0\n"}
+,{"stream_name":"stdout","time":4369.494486714,"data":"[done]  all_ours4_large_s7 exit=0  (72 min elapsed)\n"}
+,{"stream_name":"stdout","time":4374.491207919,"data":"[start] all_ours6_small_s97 on GPU 1\n"}
+,{"stream_name":"stdout","time":4374.49226038,"data":"[done]  beh_ours4_large_s97 exit=0  (73 min elapsed)\n"}
+,{"stream_name":"stdout","time":4379.4940133,"data":"[start] all_ours2_small_s97 on GPU 0\n"}
+,{"stream_name":"stdout","time":4469.509859268,"data":"[done]  all_ours6_small_s97 exit=0  (74 min elapsed)\n"}
+,{"stream_name":"stdout","time":4474.500258903,"data":"[start] all_ours4_small_s97 on GPU 1\n"}
+,{"stream_name":"stdout","time":4474.501207786,"data":"[done]  all_ours2_small_s97 exit=0  (74 min elapsed)\n"}
+,{"stream_name":"stdout","time":4479.502740683,"data":"[start] all_ours4_large_s97 on GPU 0\n"}
+,{"stream_name":"stdout","time":5239.56320381,"data":"[done]  all_ours4_small_s97 exit=0  (87 min elapsed)\n"}
+,{"stream_name":"stdout","time":5969.582619861,"data":"[done]  all_ours4_large_s97 exit=0  (99 min elapsed)\n"}
+,{"stream_name":"stdout","time":6108.903881455,"data":"24 models reloaded; worst difference to the recorded test metrics: 0.00e+00 | total 141 MB\n"}
+,{"stream_name":"stderr","time":6112.695214591,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":6112.695255998,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":6112.865612978,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":6112.865644957,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":6113.647080964,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":6113.744538105,"data":"[NbConvertApp] Writing 117594 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":6116.283970976,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":6117.083562364,"data":"[NbConvertApp] Writing 630473 bytes to __results__.html\n"}
+]

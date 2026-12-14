@@ -1,0 +1,15 @@
+{
+ "id": "rushabh26/pid-vlm-7b-t7-d5",
+ "title": "pid-vlm-7b-t7-d5",
+ "code_file": "pid-vlm-7b-t7-d5.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": true,
+ "enable_gpu": true,
+ "enable_internet": true,
+ "dataset_sources": [],
+ "kernel_sources": [],
+ "competition_sources": [],
+ "model_sources": [],
+ "machine_shape": "NvidiaTeslaT4"
+}

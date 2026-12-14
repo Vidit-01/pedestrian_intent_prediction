@@ -1,0 +1,31 @@
+I8_TD3b: 4620/4620 jobs, 231 peds; conds {'P': 4620}; views {'full': 2310, 'person': 924, 'scene': 1386}; GPUs ['GPU-7d4a732d-8c5a-e53f-9399-561b64d5defb', 'GPU-12694c85-9441-7679-647e-9bf323d268dd']
+data: /kaggle/input/notebooks/rushabh26/pid-vlm-pilot-data-test/pie_test/samples_test_S1.jsonl sha256 cb02d817eb8c5fd4 rows 694
+torch 2.11.0+cu130 transformers 4.51.3
+loaded; params by device {'cuda:0': 469, 'cuda:1': 216} template internvl2_5 num_image_token 256
+4620 jobs to score, 0 already done
+0/4620 0.1 min s=-2.061 mass=1.000 top='No' 5.59s/pass
+200/4620 22.3 min s=-1.136 mass=1.000 top='No' 6.50s/pass
+400/4620 44.6 min s=3.349 mass=1.000 top='Yes' 6.46s/pass
+600/4620 66.9 min s=-0.915 mass=1.000 top='No' 6.46s/pass
+800/4620 89.1 min s=0.649 mass=1.000 top='Yes' 6.51s/pass
+1000/4620 111.4 min s=2.224 mass=1.000 top='Yes' 6.50s/pass
+1200/4620 133.7 min s=2.023 mass=1.000 top='Yes' 6.53s/pass
+1400/4620 156.0 min s=-3.060 mass=1.000 top='No' 6.51s/pass
+1600/4620 178.2 min s=-1.098 mass=1.000 top='No' 6.46s/pass
+1800/4620 200.5 min s=1.947 mass=1.000 top='Yes' 6.52s/pass
+2000/4620 222.8 min s=-1.022 mass=1.000 top='No' 6.51s/pass
+2200/4620 245.1 min s=4.081 mass=1.000 top='Yes' 6.50s/pass
+2400/4620 267.4 min s=-0.267 mass=1.000 top='No' 6.49s/pass
+2600/4620 289.6 min s=4.526 mass=1.000 top='Yes' 6.48s/pass
+2800/4620 311.9 min s=1.549 mass=1.000 top='Yes' 6.51s/pass
+3000/4620 334.1 min s=2.761 mass=1.000 top='Yes' 6.51s/pass
+3200/4620 356.5 min s=1.091 mass=1.000 top='Yes' 6.53s/pass
+3400/4620 378.8 min s=0.518 mass=1.000 top='Yes' 6.52s/pass
+3600/4620 401.0 min s=2.355 mass=1.000 top='Yes' 6.52s/pass
+3800/4620 423.4 min s=1.536 mass=1.000 top='Yes' 6.51s/pass
+4000/4620 445.6 min s=-3.310 mass=1.000 top='No' 6.51s/pass
+4200/4620 467.9 min s=1.972 mass=1.000 top='Yes' 6.52s/pass
+4400/4620 490.2 min s=3.512 mass=1.000 top='Yes' 6.49s/pass
+4600/4620 512.5 min s=-4.000 mass=1.000 top='No' 6.49s/pass
+determinism max |ds| = 0.0
+DONE

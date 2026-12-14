@@ -1,0 +1,21 @@
+[{"stream_name":"stdout","time":21.013375434,"data":"239 tracks; clips: /kaggle/input/datasets/trnhuminhtr/pedestrian-intention-estimation-pie/PIE/PIE_clips\n"}
+,{"stream_name":"stdout","time":161.559232378,"data":"set05 video_0001 13 tracks 141s\n"}
+,{"stream_name":"stdout","time":218.012649391,"data":"set05 video_0002 3 tracks 56s\n"}
+,{"stream_name":"stdout","time":347.459790125,"data":"set06 video_0001 9 tracks 129s\n"}
+,{"stream_name":"stdout","time":488.712227174,"data":"set06 video_0002 40 tracks 141s\n"}
+,{"stream_name":"stdout","time":624.108539081,"data":"set06 video_0003 14 tracks 135s\n"}
+,{"stream_name":"stdout","time":755.712811168,"data":"set06 video_0004 31 tracks 132s\n"}
+,{"stream_name":"stdout","time":897.080148969,"data":"set06 video_0005 22 tracks 141s\n"}
+,{"stream_name":"stdout","time":1038.41791323,"data":"set06 video_0006 15 tracks 141s\n"}
+,{"stream_name":"stdout","time":1190.009293258,"data":"set06 video_0007 24 tracks 152s\n"}
+,{"stream_name":"stdout","time":1329.006233707,"data":"set06 video_0008 19 tracks 139s\n"}
+,{"stream_name":"stdout","time":1474.828191228,"data":"set06 video_0009 49 tracks 146s\n"}
+,{"stream_name":"stdout","time":1474.871031108,"data":"validity: True [] {'person': {'w_median': 111.0, 'h_median': 336.0, 'upscaled': 195}, 'scene': {'w_median': 228.0, 'h_median': 672.0, 'upscaled': 129}}\n"}
+,{"stream_name":"stdout","time":1477.948297458,"data":"DONE crops.tar 215.27552 MB\n"}
+,{"stream_name":"stderr","time":1481.950418808,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":1481.950478723,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":1482.431067944,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":1482.431165705,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":1485.358867366,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":1487.467861854,"data":"[NbConvertApp] Writing 316350 bytes to __results__.html\n"}
+]

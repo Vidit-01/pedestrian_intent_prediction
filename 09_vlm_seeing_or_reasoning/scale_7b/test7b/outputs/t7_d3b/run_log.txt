@@ -1,0 +1,73 @@
+T7_D3b: 4620 jobs; conds {'P': 4620}; views {'full': 2310, 'person': 924, 'scene': 1386}; GPUs GPU 0: Tesla T4 (UUID: GPU-a5f45f8c-40bd-ad53-6bde-7fd349ca0a8b)
+GPU 1: Tesla T4 (UUID: GPU-9b2f7b5c-2aa6-3655-9fe0-0c9a515ae5d7)
+torch 2.11.0+cu130 transformers 4.51.3
+device map {'0': 13, '1': 20} head on cuda:1 inputs to cuda:0
+4620 jobs to score, 0 already done
+0/4620 0.1 min s=-3.388 mass=1.000 top='No' 7.21s/pass
+200/4620 19.5 min s=-3.848 mass=1.000 top='No' 8.11s/pass
+400/4620 40.2 min s=-0.977 mass=0.999 top='No' 8.07s/pass
+600/4620 59.4 min s=-2.828 mass=1.000 top='No' 7.99s/pass
+800/4620 78.9 min s=-1.268 mass=0.999 top='No' 7.97s/pass
+1000/4620 98.1 min s=-1.330 mass=0.999 top='No' 8.06s/pass
+1200/4620 116.8 min s=-2.056 mass=1.000 top='No' 8.02s/pass
+1400/4620 135.9 min s=-2.759 mass=1.000 top='No' 7.98s/pass
+1600/4620 155.5 min s=-4.285 mass=1.000 top='No' 8.09s/pass
+1800/4620 176.3 min s=-1.047 mass=0.999 top='No' 7.98s/pass
+2000/4620 195.0 min s=-3.330 mass=1.000 top='No' 8.05s/pass
+2200/4620 212.9 min s=-0.641 mass=0.999 top='No' 8.03s/pass
+2400/4620 231.6 min s=-1.411 mass=0.999 top='No' 8.07s/pass
+2600/4620 249.2 min s=-0.974 mass=0.999 top='No' 8.03s/pass
+2800/4620 268.8 min s=-2.581 mass=1.000 top='No' 7.98s/pass
+3000/4620 286.5 min s=-0.690 mass=0.999 top='No' 8.01s/pass
+3200/4620 305.0 min s=-2.008 mass=1.000 top='No' 8.00s/pass
+3400/4620 322.9 min s=-1.988 mass=1.000 top='No' 8.02s/pass
+3600/4620 342.0 min s=-1.968 mass=1.000 top='No' 8.00s/pass
+3800/4620 360.9 min s=-2.731 mass=1.000 top='No' 8.09s/pass
+4000/4620 379.9 min s=-5.935 mass=1.000 top='No' 8.02s/pass
+4200/4620 401.0 min s=-1.099 mass=0.999 top='No' 8.03s/pass
+4400/4620 420.2 min s=-0.864 mass=0.999 top='No' 8.02s/pass
+4600/4620 440.5 min s=-7.040 mass=1.000 top='No' 8.02s/pass
+determinism max |ds| = 0.0
+{
+ "run": "T7_D3b",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+ "family": "qwen",
+ "n_passes": 4620,
+ "expected": 4620,
+ "n_missing": 0,
+ "stopped_by_time_guard": false,
+ "secs_mean": 5.551827046881506,
+ "secs_by_view": {
+  "full": 8.037951981866515,
+  "person": 0.8275419496870661,
+  "scene": 4.557808886702786
+ },
+ "n_tok_mean": 1994.1948051948052,
+ "n_nan": 0,
+ "n_retry": 0,
+ "mass_median": 0.999311625957489,
+ "mass_min": 0.05015343427658081,
+ "top_tokens": {
+  "No": 3098,
+  "Yes": 991,
+  "Traffic": 525,
+  "Stop": 6
+ },
+ "logits_dtype": {
+  "torch.float32": 4620
+ },
+ "sd_s": 1.8801370088261788,
+ "yes_rate": 0.24761904761904763,
+ "peak_alloc_gb": {
+  "cuda:0": 9.91,
+  "cuda:1": 12.3
+ },
+ "device_map_counts": {
+  "0": 13,
+  "1": 20
+ },
+ "kernel_hours": 7.477386634548505,
+ "determinism_max_abs_ds": 0.0
+}
+DONE

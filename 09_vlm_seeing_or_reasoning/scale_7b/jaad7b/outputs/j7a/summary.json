@@ -1,0 +1,41 @@
+{
+ "run": "J7a",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+ "family": "qwen",
+ "n_passes": 3170,
+ "expected": 3170,
+ "n_missing": 0,
+ "stopped_by_time_guard": false,
+ "secs_mean": 5.876751437247363,
+ "secs_by_view": {
+  "full": 7.596940320898902,
+  "person": 1.1329876755442574,
+  "scene": 7.7266243067374125
+ },
+ "n_tok_mean": 2151.5337539432176,
+ "n_nan": 0,
+ "n_retry": 0,
+ "mass_median": 0.9993258714675903,
+ "mass_min": 0.11391208320856094,
+ "top_tokens": {
+  "No": 2415,
+  "Yes": 725,
+  "Traffic": 30
+ },
+ "logits_dtype": {
+  "torch.float32": 3170
+ },
+ "sd_s": 2.329122281674721,
+ "yes_rate": 0.23249211356466876,
+ "peak_alloc_gb": {
+  "cuda:0": 9.91,
+  "cuda:1": 12.3
+ },
+ "device_map_counts": {
+  "0": 13,
+  "1": 20
+ },
+ "kernel_hours": 5.469436631467607,
+ "determinism_max_abs_ds": 0.0
+}

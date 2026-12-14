@@ -1,0 +1,13 @@
+I2_JTR: 1110/2230 jobs, 111 peds; conds {'P': 1110}; views {'person': 444, 'full': 666}; GPUs ['GPU-d57607f3-a723-82c2-6e92-9885e88b6cd9', 'GPU-e74b00d8-aae0-f702-bfdd-d432c8048160']
+data: /kaggle/input/notebooks/sumeetnadkarni/pid-vlm-jaad-data/samples_jaad_all_S1.jsonl sha256 15227cd704bd0eaa rows 530
+torch 2.11.0+cu130 transformers 4.51.3
+loaded; params by device {'cuda:0': 685} template internvl2_5 num_image_token 256
+1110 jobs to score, 0 already done
+0/1110 0.0 min s=1.239 mass=1.000 top='Yes' 2.26s/pass
+200/1110 9.0 min s=0.676 mass=1.000 top='Yes' 2.49s/pass
+400/1110 17.9 min s=-6.449 mass=1.000 top='No' 2.49s/pass
+600/1110 26.9 min s=-1.620 mass=1.000 top='No' 2.49s/pass
+800/1110 35.9 min s=2.217 mass=1.000 top='Yes' 2.49s/pass
+1000/1110 44.9 min s=-1.226 mass=1.000 top='No' 2.49s/pass
+determinism max |ds| = 0.0
+DONE

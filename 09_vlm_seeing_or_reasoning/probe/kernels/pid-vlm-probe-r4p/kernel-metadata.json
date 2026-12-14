@@ -1,0 +1,17 @@
+{
+ "id": "sumeetnadkarni/pid-vlm-probe-r4p",
+ "title": "pid-vlm-probe-r4p",
+ "code_file": "pid-vlm-probe-r4p.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": true,
+ "enable_gpu": true,
+ "enable_internet": true,
+ "dataset_sources": [
+  "sumeetnadkarni/pid-vlm-probe-r4p-jobs"
+ ],
+ "kernel_sources": [],
+ "competition_sources": [],
+ "model_sources": [],
+ "machine_shape": "NvidiaTeslaT4"
+}

@@ -1,0 +1,38 @@
+{
+  "pilot": "ICE-PRISM computational pilot (ICE/pilot.md): Gates 0, 1 (predictive parts) and 1b. Gate 2 and Gate 3 on human data are blocked.",
+  "frozen_before": "any model test result was computed on these datasets",
+  "gate1": {
+    "target": "crossing initiation (first frame of the dataset 'cross' state) within 1.5 s after the 16-frame observation window; windows with crossing in the observation window are excluded",
+    "L_frames": 16, "horizon_frames": 45, "stride_frames": 6, "future_step_frames": 5,
+    "baselines": ["B0", "B1", "B2", "B2c", "B3"],
+    "seeds": [0, 1, 2],
+    "epochs": 30, "batch": 256, "lr": 0.001, "patience": 5,
+    "n_boot": 2000,
+    "criteria": {
+      "agreement_target": 0.70,
+      "agreement_status": "NOT EVALUABLE: requires independent human double annotation",
+      "events_beat_baseline": "B2 test event NLL below both the Markov (persistence-style) and marginal baselines, in all 3 seeds",
+      "event_signal_auroc_gain_min": 0.005,
+      "event_signal": "paired, video-clustered bootstrap: B2 minus B1 crossing AUROC >= event_signal_auroc_gain_min and CI excludes 0"
+    }
+  },
+  "gate1b": {
+    "dt_s": 0.25, "L_steps": 8, "K_steps": 8,
+    "levels": "maintain; gradual d=1,2,3 (floor 0.5 v0); yield d=2.5, 4. Train levels 0,1,3,4; interpolation hold-out d=2 gradual; extrapolation hold-out d=4 yield",
+    "models": ["M0", "M1", "M2f", "M2a", "M3", "M3s", "M4"],
+    "power_models": ["M2a", "M3", "M4"],
+    "n_participants": [20, 30, 60, 120],
+    "n_full_models_at": 30,
+    "replicates": 6,
+    "trials_train": 12, "trials_test": 8, "n_test_participants": 20, "mc_draws": 200,
+    "steps": 1500, "batch": 256, "lr": 0.001, "lambda_resp": 1.0,
+    "n_boot": 2000,
+    "criteria": {
+      "primary_endpoint": "held-out-profile event NLL on held-out participants, M4 vs M2-all",
+      "equivalence_margin_rel": 0.02,
+      "go_threshold_rel_reduction": 0.05,
+      "contrast_recovery": "M2-all: mean Pearson r between predicted and true contrasts >= 0.70 on training levels and >= 0.50 on the held-out levels, averaged over the replicates at N = 30",
+      "m3_vs_m2a_and_m4_vs_m2a": "a replicate 'detects' an improvement if the relative NLL reduction >= 0.05 and the 95% participant-bootstrap CI excludes 0"
+    }
+  }
+}

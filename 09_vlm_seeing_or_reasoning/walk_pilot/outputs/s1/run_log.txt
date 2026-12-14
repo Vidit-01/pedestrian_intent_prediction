@@ -1,0 +1,177 @@
+torch 2.11.0+cu130 GPU 0: Tesla T4 (UUID: GPU-123e3be2-57d1-18cf-4534-5e65f7c6df38)
+GPU 1: Tesla T4 (UUID: GPU-b5201fa9-3abe-5d23-18b9-563107ed987e)
+
+transformers 4.51.3 | jobs train 1686 val 40
+[gpu0] warm-up done
+[gpu1] warm-up done
+[gpu1] V1 1/20 s_un=-0.6779 s_rd=-0.6779 cached=-0.6766
+[gpu0] V1 1/20 s_un=-0.4096 s_rd=-0.4096 cached=-0.4096
+[gpu1] V1 2/20 s_un=-0.3658 s_rd=-0.3658 cached=-0.3621
+[gpu0] V1 2/20 s_un=-0.1990 s_rd=-0.1990 cached=-0.1990
+alive [True, True] 11:19:38
+[gpu1] V1 3/20 s_un=-0.5227 s_rd=-0.5227 cached=-0.5227
+[gpu0] V1 3/20 s_un=-0.5012 s_rd=-0.5012 cached=-0.4977
+[gpu1] V1 4/20 s_un=-0.2987 s_rd=-0.2987 cached=-0.2987
+[gpu0] V1 4/20 s_un=-0.1706 s_rd=-0.1706 cached=-0.1687
+[gpu1] V1 5/20 s_un=-0.5415 s_rd=-0.5415 cached=-0.5443
+[gpu0] V1 5/20 s_un=-0.3939 s_rd=-0.3939 cached=-0.3939
+[gpu1] V1 6/20 s_un=-0.3062 s_rd=-0.3062 cached=-0.3051
+[gpu0] V1 6/20 s_un=-0.1049 s_rd=-0.1049 cached=-0.1049
+[gpu1] V1 7/20 s_un=-0.5513 s_rd=-0.5513 cached=-0.5513
+alive [True, True] 11:21:38
+[gpu0] V1 7/20 s_un=-0.6578 s_rd=-0.6578 cached=-0.6578
+[gpu1] V1 8/20 s_un=-0.2305 s_rd=-0.2305 cached=-0.2305
+[gpu0] V1 8/20 s_un=-0.3507 s_rd=-0.3507 cached=-0.3507
+[gpu1] V1 9/20 s_un=-0.5805 s_rd=-0.5805 cached=-0.5775
+[gpu0] V1 9/20 s_un=-0.4313 s_rd=-0.4313 cached=-0.4313
+[gpu1] V1 10/20 s_un=-0.3181 s_rd=-0.3181 cached=-0.3169
+[gpu0] V1 10/20 s_un=-0.2652 s_rd=-0.2652 cached=-0.2652
+[gpu1] V1 11/20 s_un=-0.4462 s_rd=-0.4462 cached=-0.4475
+[gpu0] V1 11/20 s_un=-0.3605 s_rd=-0.3605 cached=-0.3603
+[gpu1] V1 12/20 s_un=-0.2731 s_rd=-0.2731 cached=-0.2718
+alive [True, True] 11:23:38
+[gpu0] V1 12/20 s_un=-0.1963 s_rd=-0.1963 cached=-0.2018
+[gpu1] V1 13/20 s_un=-0.4129 s_rd=-0.4129 cached=-0.4043
+[gpu0] V1 13/20 s_un=-0.7390 s_rd=-0.7390 cached=-0.7361
+[gpu1] V1 14/20 s_un=-0.2283 s_rd=-0.2283 cached=-0.2186
+[gpu0] V1 14/20 s_un=-0.3981 s_rd=-0.3981 cached=-0.3979
+[gpu1] V1 15/20 s_un=-0.6470 s_rd=-0.6470 cached=-0.6522
+[gpu0] V1 15/20 s_un=-0.1492 s_rd=-0.1492 cached=-0.1492
+[gpu1] V1 16/20 s_un=-0.4550 s_rd=-0.4550 cached=-0.4599
+[gpu0] V1 16/20 s_un=0.0975 s_rd=0.0975 cached=0.0975
+alive [True, True] 11:25:38
+[gpu1] V1 17/20 s_un=-0.4524 s_rd=-0.4524 cached=-0.4477
+[gpu0] V1 17/20 s_un=-0.3604 s_rd=-0.3604 cached=-0.3617
+[gpu1] V1 18/20 s_un=-0.1738 s_rd=-0.1738 cached=-0.1743
+[gpu0] V1 18/20 s_un=-0.1677 s_rd=-0.1677 cached=-0.1704
+[gpu1] V1 19/20 s_un=-0.4058 s_rd=-0.4058 cached=-0.4075
+[gpu0] V1 19/20 s_un=-0.5624 s_rd=-0.5624 cached=-0.5625
+[gpu1] V1 20/20 s_un=-0.1523 s_rd=-0.1523 cached=-0.1532
+[gpu0] V1 20/20 s_un=-0.2821 s_rd=-0.2821 cached=-0.2801
+alive [True, True] 11:27:38
+[gpu0] V2 1/20
+[gpu1] V2 1/20
+alive [True, True] 11:29:38
+[gpu1] V2 2/20
+[gpu0] V2 2/20
+[gpu1] V2 3/20
+[gpu0] V2 3/20
+alive [True, True] 11:31:38
+[gpu1] V2 4/20
+[gpu0] V2 4/20
+[gpu1] V2 5/20
+[gpu0] V2 5/20
+alive [True, True] 11:33:38
+[gpu1] V2 6/20
+[gpu0] V2 6/20
+alive [True, True] 11:35:38
+[gpu1] V2 7/20
+[gpu0] V2 7/20
+[gpu1] V2 8/20
+[gpu0] V2 8/20
+alive [True, True] 11:37:38
+[gpu1] V2 9/20
+[gpu0] V2 9/20
+[gpu1] V2 10/20
+[gpu0] V2 10/20
+alive [True, True] 11:39:38
+[gpu1] V2 11/20
+[gpu0] V2 11/20
+alive [True, True] 11:41:38
+[gpu1] V2 12/20
+[gpu0] V2 12/20
+[gpu1] V2 13/20
+[gpu0] V2 13/20
+alive [True, True] 11:43:38
+[gpu1] V2 14/20
+[gpu0] V2 14/20
+[gpu1] V2 15/20
+alive [True, True] 11:45:38
+[gpu0] V2 15/20
+[gpu1] V2 16/20
+[gpu0] V2 16/20
+alive [True, True] 11:47:38
+[gpu1] V2 17/20
+[gpu0] V2 17/20
+[gpu1] V2 18/20
+[gpu0] V2 18/20
+alive [True, True] 11:49:38
+[gpu1] V2 19/20
+[gpu0] V2 19/20
+[gpu1] V2 20/20
+[gpu1] E 1/842 0.1 min s=-0.180 5.72s/pass
+alive [True, True] 11:51:38
+[gpu0] V2 20/20
+[gpu0] E 1/844 0.1 min s=-0.230 5.92s/pass
+alive [True, True] 11:53:38
+alive [True, True] 11:55:38
+alive [True, True] 11:57:38
+alive [True, True] 11:59:38
+alive [True, True] 12:01:38
+[gpu1] E 101/842 11.0 min s=-0.180 5.74s/pass
+[gpu0] E 101/844 11.2 min s=0.088 5.93s/pass
+alive [True, True] 12:03:38
+alive [True, True] 12:05:38
+alive [True, True] 12:07:38
+alive [True, True] 12:09:38
+alive [True, True] 12:11:38
+[gpu1] E 201/842 22.0 min s=-0.033 5.72s/pass
+alive [True, True] 12:13:38
+[gpu0] E 201/844 22.4 min s=-0.070 5.88s/pass
+alive [True, True] 12:15:38
+alive [True, True] 12:17:38
+alive [True, True] 12:19:38
+alive [True, True] 12:21:38
+alive [True, True] 12:23:38
+[gpu1] E 301/842 32.9 min s=-0.047 5.70s/pass
+[gpu0] E 301/844 33.5 min s=0.045 5.95s/pass
+alive [True, True] 12:25:38
+alive [True, True] 12:27:38
+alive [True, True] 12:29:38
+alive [True, True] 12:31:38
+alive [True, True] 12:33:38
+[gpu1] E 401/842 44.0 min s=-0.258 5.72s/pass
+alive [True, True] 12:35:38
+[gpu0] E 401/844 44.5 min s=-0.191 5.90s/pass
+alive [True, True] 12:37:38
+alive [True, True] 12:39:38
+alive [True, True] 12:41:38
+alive [True, True] 12:43:38
+alive [True, True] 12:45:38
+[gpu1] E 501/842 55.1 min s=-0.508 5.73s/pass
+[gpu0] E 501/844 55.7 min s=-0.194 5.89s/pass
+alive [True, True] 12:47:38
+alive [True, True] 12:49:38
+alive [True, True] 12:51:38
+alive [True, True] 12:53:38
+[gpu1] NaN at 4_3_1166|R0|C2|full|NY -> retry s=-0.0482330322265625 nan=False
+[gpu1] NaN at 4_3_1166|R0|C2|full|YN -> retry s=-0.3728752136230469 nan=False
+alive [True, True] 12:55:38
+alive [True, True] 12:57:38
+[gpu1] E 601/842 66.8 min s=-0.037 5.72s/pass
+[gpu0] E 601/844 66.9 min s=-0.398 5.91s/pass
+alive [True, True] 12:59:38
+alive [True, True] 13:01:38
+alive [True, True] 13:03:38
+alive [True, True] 13:05:38
+alive [True, True] 13:07:38
+[gpu1] E 701/842 77.8 min s=-0.358 5.72s/pass
+alive [True, True] 13:09:38
+[gpu0] E 701/844 78.0 min s=-0.328 5.95s/pass
+alive [True, True] 13:11:38
+alive [True, True] 13:13:38
+alive [True, True] 13:15:38
+alive [True, True] 13:17:38
+alive [True, True] 13:19:38
+[gpu1] E 801/842 88.9 min s=-0.171 5.81s/pass
+[gpu0] E 801/844 89.2 min s=-0.394 5.94s/pass
+alive [True, True] 13:21:38
+alive [True, True] 13:23:38
+[gpu1] E 842/842 93.5 min s=-0.888 5.72s/pass
+alive [True, True] 13:25:38
+[gpu1] done
+[gpu0] E 844/844 93.9 min s=-0.276 5.87s/pass
+[gpu0] done
+alive [False, False] 13:27:38
+exit codes [0, 0]
+DONE

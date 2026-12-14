@@ -1,0 +1,21 @@
+model_id: Qwen/Qwen2.5-VL-3B-Instruct
+model_revision: 66285546d2b821cf421d4f5eb2576359d3770cd3
+dtype: float16
+attn: sdpa
+canvas:
+- 672
+- 378
+fps: 30.0
+n_frames: 16
+seeds:
+  samples: 0
+  areamask: 0
+areamask_k: 3
+mask_expand: 1.1
+ring_px: 10
+system: You are the perception module of a car with a front-facing camera.
+speed_sentence: Over the last 0.5 seconds, the car's speed changed from {v0:.0f} km/h
+  to {v1:.0f} km/h.
+question: Will this pedestrian start crossing the road in front of the car within
+  the next 2 seconds?
+transformers: 4.51.3

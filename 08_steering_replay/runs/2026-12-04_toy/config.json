@@ -1,0 +1,23 @@
+{
+ "seeds": "0,1,2",
+ "steps": 1500,
+ "batch": 512,
+ "lr": 0.001,
+ "n_construct": 4000,
+ "n_eval": 2000,
+ "n_probe": 4000,
+ "sweep": [
+  0.5,
+  0.6,
+  0.7,
+  0.8,
+  0.9,
+  0.95,
+  1.0
+ ],
+ "reference": "results/toy/confound_sweep.csv",
+ "out": "runs/2026-12-04_toy",
+ "device": "cuda",
+ "torch": "2.9.0+cu126",
+ "V": 51
+}

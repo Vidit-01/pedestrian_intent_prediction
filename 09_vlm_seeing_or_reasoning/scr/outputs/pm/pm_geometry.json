@@ -1,0 +1,35 @@
+{
+ "sha256": "6d54cac3d4bb73a99b749424b72aa81bc9ec1517e86a8be6d7ee0b56c267ba82",
+ "n": 694,
+ "crossers": 197,
+ "clips": 19,
+ "sampling_log": {
+  "neg_noncontiguous": 1,
+  "neg_bin_redrawn": 30,
+  "pos_r_hist": [
+   22,
+   36,
+   25,
+   17,
+   13,
+   27,
+   17,
+   23,
+   16,
+   1
+  ]
+ },
+ "new_noncrosser_windows": 494,
+ "noncrossers": 497,
+ "noncontiguous_new": 1,
+ "relpos_mean": {
+  "pos": 0.420243748520024,
+  "neg": 0.4303437180934985
+ },
+ "geometry_auc_pm": {
+  "G": 0.7561613334831323,
+  "G6": 0.7021213575871472,
+  "G_speed_only": 0.8232542462899224
+ },
+ "note": "G reproduces audit_geometry.json phase_matched AUC exactly."
+}

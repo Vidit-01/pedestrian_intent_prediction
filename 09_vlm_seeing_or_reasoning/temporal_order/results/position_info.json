@@ -1,0 +1,86 @@
+{
+ "ENC": {
+  "raw": {
+   "group_index_acc": 0.18776150627615062,
+   "chance": 0.125,
+   "kendall_tau_mean": 0.3777644949193066
+  },
+  "track_mean_removed": {
+   "group_index_acc": 0.23535564853556484,
+   "chance": 0.125,
+   "kendall_tau_mean": 0.38374178123132097
+  }
+ },
+ "VIS@4": {
+  "raw": {
+   "group_index_acc": 0.6312761506276151,
+   "chance": 0.125,
+   "kendall_tau_mean": 0.9719067543335326
+  },
+  "track_mean_removed": {
+   "group_index_acc": 0.7301255230125523,
+   "chance": 0.125,
+   "kendall_tau_mean": 0.9790794979079498
+  }
+ },
+ "VIS@9": {
+  "raw": {
+   "group_index_acc": 0.6710251046025104,
+   "chance": 0.125,
+   "kendall_tau_mean": 0.9793783622235505
+  },
+  "track_mean_removed": {
+   "group_index_acc": 0.698744769874477,
+   "chance": 0.125,
+   "kendall_tau_mean": 0.9713090257023311
+  }
+ },
+ "VIS@14": {
+  "raw": {
+   "group_index_acc": 0.6511506276150628,
+   "chance": 0.125,
+   "kendall_tau_mean": 0.9710101613867304
+  },
+  "track_mean_removed": {
+   "group_index_acc": 0.7018828451882845,
+   "chance": 0.125,
+   "kendall_tau_mean": 0.9602510460251046
+  }
+ },
+ "VIS@18": {
+  "raw": {
+   "group_index_acc": 0.7003138075313807,
+   "chance": 0.125,
+   "kendall_tau_mean": 0.9784817692767482
+  },
+  "track_mean_removed": {
+   "group_index_acc": 0.8096234309623431,
+   "chance": 0.125,
+   "kendall_tau_mean": 0.9880454273759711
+  }
+ },
+ "VIS@23": {
+  "raw": {
+   "group_index_acc": 0.6924686192468619,
+   "chance": 0.125,
+   "kendall_tau_mean": 0.9695158398087269
+  },
+  "track_mean_removed": {
+   "group_index_acc": 0.768305439330544,
+   "chance": 0.125,
+   "kendall_tau_mean": 0.9728033472803347
+  }
+ },
+ "VIS@27": {
+  "raw": {
+   "group_index_acc": 0.6521966527196653,
+   "chance": 0.125,
+   "kendall_tau_mean": 0.962044231918709
+  },
+  "track_mean_removed": {
+   "group_index_acc": 0.7165271966527197,
+   "chance": 0.125,
+   "kendall_tau_mean": 0.9656306037059175
+  }
+ }
+}

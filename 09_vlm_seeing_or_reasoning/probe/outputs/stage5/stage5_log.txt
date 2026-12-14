@@ -1,0 +1,17 @@
+20:10:41 PIE train 843, PIE test 694 (19 clips), JAAD test 206 (93 clips)
+20:10:41 mismatched passes: test 43 jaad 8
+20:14:57 [walking] PIE test primary 0.862 vs native 0.771 | JAAD 0.890 vs 0.863 | 4.3 min
+20:18:35 PIE train 843, PIE test 694 (19 clips), JAAD test 206 (93 clips)
+20:18:35 mismatched passes: test 43 jaad 8
+20:29:38 [walking] PIE test primary 0.862 vs native 0.771 | JAAD 0.890 vs 0.863 | 11.0 min
+20:38:56 [signal] PIE test primary 0.938 vs native 0.841 | JAAD 0.528 vs 0.507 | 9.3 min
+20:48:30 [crosswalk] PIE test primary 0.949 vs native 0.882 | JAAD 0.673 vs 0.790 | 9.6 min
+20:58:29 [looking] PIE test primary 0.731 vs native 0.660 | JAAD 0.774 vs 0.763 | 10.0 min
+21:08:15 [intersection] PIE test primary 0.939 vs native 0.835 | JAAD 0.792 vs 0.786 | 9.8 min
+21:08:16 H1/H2 written
+21:09:52 PIE train 843, PIE test 694 (19 clips), JAAD test 206 (93 clips)
+21:09:52 mismatched passes: test 43 jaad 8
+21:09:52 H3 only: H1/H2 predictions reloaded
+21:10:59 PIE S1 +0.042 [-0.0326096520438612, 0.10663673860278637] | R4 rebuild TD5 2776/2776, C2L 2776/2776 | jobs 11104
+21:11:58 JAAD S1 -0.068 [-0.14038474902512588, -0.0017043315641542339] | JR4 rebuild 1648/1648 | jobs 3296
+21:11:58 done

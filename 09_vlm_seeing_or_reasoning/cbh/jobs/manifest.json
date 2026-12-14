@@ -1,0 +1,84 @@
+{
+ "S0_J3B": {
+  "model": [
+   "Qwen/Qwen2.5-VL-3B-Instruct",
+   "66285546d2b821cf421d4f5eb2576359d3770cd3"
+  ],
+  "layers": [
+   4,
+   9,
+   14,
+   18,
+   23,
+   27,
+   32,
+   36
+  ],
+  "views": {
+   "walking": "person",
+   "looking": "person",
+   "crosswalk": "full",
+   "signal": "scene",
+   "intersection": "full"
+  },
+  "peds": [
+   "0_111_628b",
+   "0_120_701b",
+   "0_133_789b",
+   "0_147_949b",
+   "0_175_1241b",
+   "0_188_1348b",
+   "0_242_1866b",
+   "0_290_2248b",
+   "0_325_2564b",
+   "0_325_2565b"
+  ],
+  "n": 50,
+  "sha256": "dcde1523045bd3285150f351c783e02af2ecf3cc9fa4b26da823222d8f66446b",
+  "samples_file": "samples_jaad_all_S1.jsonl",
+  "samples_sha256": "15227cd704bd0eaa56c586c510e8ca9dc67ed43e3b5d57cbf5e597345da9ef9a",
+  "user": "sumeetnadkarni",
+  "cap_h": 1.0
+ },
+ "S0_P7B": {
+  "model": [
+   "Qwen/Qwen2.5-VL-7B-Instruct",
+   "cc594898137f460bfe9f0759e9844b3ce807cfb5"
+  ],
+  "layers": [
+   3,
+   7,
+   11,
+   14,
+   18,
+   21,
+   25,
+   28
+  ],
+  "views": {
+   "walking": "person",
+   "looking": "person",
+   "crosswalk": "full",
+   "signal": "full",
+   "intersection": "full"
+  },
+  "peds": [
+   "5_1_1739",
+   "5_1_1746",
+   "6_1_1754",
+   "6_2_1779",
+   "6_2_1804",
+   "6_3_1815",
+   "6_5_1864",
+   "6_7_1895",
+   "6_9_1943",
+   "6_9_1944"
+  ],
+  "n": 50,
+  "sha256": "ebded90ea7688d05233d9fe1ce03da8acee8b562cb9fc03d317fb807fcdf8d79",
+  "samples_file": "samples_val_S1.jsonl",
+  "samples_sha256": "c273fd6eecd60b6fa73c8c14650d2ca3ceed53900023fb06921ae0307cb141af",
+  "user": "rushabh26",
+  "cap_h": 1.5
+ }
+}

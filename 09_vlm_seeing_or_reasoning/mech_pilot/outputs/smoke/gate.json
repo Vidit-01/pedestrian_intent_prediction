@@ -1,0 +1,26 @@
+{
+ "d_split_vs_full": 0.008062362670898438,
+ "d_hooks": 0.0,
+ "d_embeds": 0.0,
+ "d_full_vs_frozen_cached": 0.0046710968017578125,
+ "temporal_offgroup_max": 0.0,
+ "temporal_ongroup_min": 46.625,
+ "temporal_offgroup_max_f6": 0.0,
+ "b1_complete_err": 0.0,
+ "b1_pre_err": 0.0,
+ "b1_final36_err": 0.0,
+ "b2_complete_err": 0.1265850067138672,
+ "b2_sham_err": 0.0,
+ "det_spread": 0.0,
+ "det_feat": 0.0,
+ "checks": {
+  "split_equals_full": true,
+  "hooks_neutral": true,
+  "embeds_equal": true,
+  "full_matches_frozen": true,
+  "temporal_confined": true,
+  "b1_patch_identity": true,
+  "b2_patch_identity": false
+ },
+ "PASS": false
+}

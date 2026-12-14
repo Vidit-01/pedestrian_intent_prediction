@@ -1,0 +1,75 @@
+{
+ "cues": {
+  "walking": {
+   "view": "person",
+   "t": 0.7272663414478302,
+   "alpha": 1.5368262476597179,
+   "beta": -1.700341136738368,
+   "val_n": 239,
+   "val_prevalence": 0.3179916317991632,
+   "val_yes_rate_a": 0.694560669456067,
+   "val_yes_rate_b": 0.3179916317991632,
+   "val_yes_rate_c": 0.20502092050209206,
+   "val_brier_c": 0.15321766333496512,
+   "val_brier_sigmoid_s": 0.2395731859168916
+  },
+  "looking": {
+   "view": "person",
+   "t": -0.26071977615356445,
+   "alpha": 2.211206263712131,
+   "beta": -0.42377963057550916,
+   "val_n": 239,
+   "val_prevalence": 0.18410041841004185,
+   "val_yes_rate_a": 0.03765690376569038,
+   "val_yes_rate_b": 0.18410041841004185,
+   "val_yes_rate_c": 0.02092050209205021,
+   "val_brier_c": 0.13651341695220334,
+   "val_brier_sigmoid_s": 0.17065197462025333
+  },
+  "crosswalk": {
+   "view": "full",
+   "t": -0.02276134490966797,
+   "alpha": 2.1597791358410117,
+   "beta": 0.2674702460500861,
+   "val_n": 239,
+   "val_prevalence": 0.6443514644351465,
+   "val_yes_rate_a": 0.6234309623430963,
+   "val_yes_rate_b": 0.6443514644351465,
+   "val_yes_rate_c": 0.702928870292887,
+   "val_brier_c": 0.16732476645013789,
+   "val_brier_sigmoid_s": 0.18597978678079405
+  },
+  "signal": {
+   "view": "scene",
+   "t": -0.47462938725948334,
+   "alpha": 2.6828903845211483,
+   "beta": 1.4358002613258876,
+   "val_n": 239,
+   "val_prevalence": 0.6317991631799164,
+   "val_yes_rate_a": 0.4100418410041841,
+   "val_yes_rate_b": 0.6317991631799164,
+   "val_yes_rate_c": 0.6652719665271967,
+   "val_brier_c": 0.14692159418555353,
+   "val_brier_sigmoid_s": 0.2091402187017056
+  },
+  "intersection": {
+   "view": "full",
+   "t": 0.42980194091796875,
+   "alpha": 3.615741122089315,
+   "beta": -1.293995250273283,
+   "val_n": 239,
+   "val_prevalence": 0.6820083682008368,
+   "val_yes_rate_a": 0.9079497907949791,
+   "val_yes_rate_b": 0.6820083682008368,
+   "val_yes_rate_c": 0.7238493723849372,
+   "val_brier_c": 0.13055265652317247,
+   "val_brier_sigmoid_s": 0.17123888555194314
+  }
+ },
+ "control_rule": "2 if signal yes else (1 if crosswalk yes else 0); 'yes' = s > 0 (a), s > t_c (b), sigmoid(alpha_c*s+beta_c) > 0.5 (c)",
+ "fitted_on": "PIE val only (239 tracks), existing D3 perception scores, frozen views, order-mean s",
+ "d3_sha256": [
+  "613e8347d1c7303696c88048f3248d51fdc11f239be665cbf1ff3a8a2a46ae40"
+ ],
+ "note": "Never refit after the Phase 2a commit."
+}

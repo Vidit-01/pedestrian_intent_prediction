@@ -1,0 +1,44 @@
+{
+ "pass_": false,
+ "noninferior_vs_trained_lewm": true,
+ "diff_rf_minus_lewm_points": 0.0,
+ "ci": [
+  -10.666666666666663,
+  10.01666666666659
+ ],
+ "repro_ok": false,
+ "official_success": 88.0,
+ "published": 96.0,
+ "repro_gap_points": -8.0,
+ "trained_lewm_success": 36.0,
+ "trained_rf_success": 36.0,
+ "trained_lewm_minus_official_points": -52.0,
+ "tblock_reactivity": [
+  {
+   "r_agent": 0.02383994683623314,
+   "r_block": 0.0002890494652092457,
+   "err_with_code_block": 0.021216891705989838,
+   "err_no_code_block": 0.20666047930717468,
+   "err_with_code_agent": 0.03201627358794212,
+   "err_no_code_agent": 0.3829488456249237
+  },
+  {
+   "r_agent": 0.018914852291345596,
+   "r_block": 0.0014454479096457362,
+   "err_with_code_block": 0.019411243498325348,
+   "err_no_code_block": 0.2008785903453827,
+   "err_with_code_agent": 0.027689382433891296,
+   "err_no_code_agent": 0.2686072587966919
+  },
+  {
+   "r_agent": 0.03325175121426582,
+   "r_block": 0.006312642712146044,
+   "err_with_code_block": 0.01636190339922905,
+   "err_no_code_block": 0.10483533143997192,
+   "err_with_code_agent": 0.03450555354356766,
+   "err_no_code_agent": 0.4047630727291107
+  }
+ ],
+ "hours": 4.098343016439014,
+ "smoke": false
+}

@@ -1,0 +1,18 @@
+{
+ "id": "sumeetnadkarni/pid-vlm-sor-crops-test",
+ "title": "pid-vlm-sor-crops-test",
+ "code_file": "script.py",
+ "language": "python",
+ "kernel_type": "script",
+ "is_private": true,
+ "enable_gpu": false,
+ "enable_internet": true,
+ "dataset_sources": [
+  "trnhuminhtr/pedestrian-intention-estimation-pie"
+ ],
+ "kernel_sources": [
+  "sumeetnadkarni/pid-vlm-pilot-data-test"
+ ],
+ "competition_sources": [],
+ "model_sources": []
+}

@@ -1,0 +1,72 @@
+21:39:07 PIE train 843, PIE test 694 (19 clips), JAAD test 206 (93 clips)
+21:39:08 mismatched passes: test 43 jaad 8
+21:39:11 readers rebuilt; R3(a) and R3-probe reproduce the frozen / Stage 5 predictions
+21:40:50 A2 pie 3L: R1 0.777 | R3_a 0.614 | R3_probe 0.656 | R3_probe_walk 0.627 | R3_probe_control 0.633 | R3_truewalk 0.727 | R3_truecontrol 0.684 || R3_probe +0.042 [-0.033,+0.107] | R3_probe_walk +0.013 [-0.008,+0.036] | R3_probe_control +0.019 [-0.055,+0.075] | R3_truewalk +0.112 [+0.060,+0.164] | R3_truecontrol +0.070 [-0.009,+0.131]
+21:42:23 A2 pie 2L: R1 0.778 | R3_a 0.668 | R3_probe 0.697 | R3_probe_walk 0.698 | R3_probe_control 0.668 | R3_truewalk 0.782 | R3_truecontrol 0.683 || R3_probe +0.028 [-0.002,+0.057] | R3_probe_walk +0.030 [-0.001,+0.063] | R3_probe_control -0.000 [-0.023,+0.017] | R3_truewalk +0.114 [+0.046,+0.177] | R3_truecontrol +0.014 [-0.003,+0.029]
+21:43:47 A2 jaad 3L: R1 0.738 | R3_a 0.677 | R3_probe 0.629 | R3_probe_walk 0.687 | R3_probe_control 0.641 | R3_truewalk 0.697 | R3_truecontrol 0.750 || R3_probe -0.048 [-0.142,+0.035] | R3_probe_walk +0.010 [-0.010,+0.031] | R3_probe_control -0.036 [-0.113,+0.031] | R3_truewalk +0.020 [-0.017,+0.058] | R3_truecontrol +0.073 [+0.012,+0.137]
+21:45:01 A2 jaad 2L: R1 0.745 | R3_a 0.665 | R3_probe 0.597 | R3_probe_walk 0.676 | R3_probe_control 0.607 | R3_truewalk 0.686 | R3_truecontrol 0.741 || R3_probe -0.068 [-0.140,-0.002] | R3_probe_walk +0.011 [-0.009,+0.034] | R3_probe_control -0.058 [-0.116,-0.005] | R3_truewalk +0.021 [-0.015,+0.060] | R3_truecontrol +0.077 [+0.004,+0.151]
+21:45:07 [walking] cross-fit OOF train AUC 0.838 | val AUC frozen 0.8548 (Stage 4 0.8548) | 0.1 min
+21:45:12 [signal] cross-fit OOF train AUC 0.912 | val AUC frozen 0.8828 (Stage 4 0.8828) | 0.1 min
+21:45:17 [crosswalk] cross-fit OOF train AUC 0.943 | val AUC frozen 0.9401 (Stage 4 0.9401) | 0.1 min
+21:45:37 A3 pie: R1 0.777 | learned-probe 0.737 | learned-native 0.676 | probe-native +0.061 [0.025, 0.106] | R1-probe +0.040 [-0.003, 0.091]
+21:46:08 A3 jaad: R1 0.745 | learned-probe 0.540 | learned-native 0.653 | probe-native -0.113 [-0.186, -0.047] | R1-probe +0.204 [0.087, 0.328]
+21:46:08 A4.1 pie walking: prev 0.313 | yes probe 0.262 native 0.673 | Brier 0.136/0.248 | ECE 0.046/0.273
+21:46:08 A4.1 pie signal: prev 0.749 | yes probe 0.762 native 0.504 | Brier 0.082/0.222 | ECE 0.025/0.276
+21:46:08 A4.1 pie crosswalk: prev 0.755 | yes probe 0.774 native 0.794 | Brier 0.066/0.146 | ECE 0.037/0.186
+21:46:08 A4.1 pie looking: prev 0.255 | yes probe 0.085 native 0.037 | Brier 0.164/0.196 | ECE 0.031/0.126
+21:46:08 A4.1 pie intersection: prev 0.751 | yes probe 0.781 native 0.951 | Brier 0.077/0.151 | ECE 0.025/0.148
+21:46:08 A4.1 jaad walking: prev 0.782 | yes probe 0.709 native 0.874 | Brier 0.123/0.123 | ECE 0.114/0.075
+21:46:08 A4.1 jaad signal: prev 0.112 | yes probe 0.160 native 0.010 | Brier 0.166/0.126 | ECE 0.176/0.149
+21:46:08 A4.1 jaad crosswalk: prev 0.626 | yes probe 0.117 native 0.621 | Brier 0.473/0.179 | ECE 0.518/0.096
+21:46:08 A4.1 jaad looking: prev 0.340 | yes probe 0.155 native 0.068 | Brier 0.181/0.192 | ECE 0.095/0.104
+21:46:08 A4.1 jaad intersection: prev 0.796 | yes probe 0.359 native 0.879 | Brier 0.313/0.148 | ECE 0.381/0.146
+21:47:32 A4.2 pie 3L: R3_probe_frozen_0p5 0.656 (+0.042) | R3_probe_control_at_t 0.650 (+0.036) | R3_probe_walkbin0p5 0.642 (+0.028) | R3_probe_walkbin_t_control_t 0.641 (+0.027)
+21:48:46 A4.2 jaad 2L: R3_probe_frozen_0p5 0.597 (-0.068) | R3_probe_control_at_t 0.582 (-0.083) | R3_probe_walkbin0p5 0.589 (-0.076) | R3_probe_walkbin_t_control_t 0.586 (-0.079)
+21:48:46 A4.4 pie walking: constant in 0.00 of 19 clips (0 single-track); tracks in constant clips 0.00 | shuffle within 0.5508506506680578 across 0.5234713889613464
+21:48:46 A4.4 pie signal: constant in 0.00 of 19 clips (0 single-track); tracks in constant clips 0.00 | shuffle within 0.7311339522546418 across 0.5034151193633951
+21:48:46 A4.4 pie crosswalk: constant in 0.00 of 19 clips (0 single-track); tracks in constant clips 0.00 | shuffle within 0.7457453973955994 across 0.4898181409968567
+21:48:46 A4.4 pie looking: constant in 0.00 of 19 clips (0 single-track); tracks in constant clips 0.00 | shuffle within 0.5008141275721514 across 0.4669923176955273
+21:48:46 A4.4 pie intersection: constant in 0.00 of 19 clips (0 single-track); tracks in constant clips 0.00 | shuffle within 0.8562124859929217 across 0.5204198240378108
+21:48:46 A4.4 jaad walking: constant in 0.84 of 93 clips (45 single-track); tracks in constant clips 0.68 | shuffle within 0.45024154589371984 across 0.6005521048999309
+21:48:46 A4.4 jaad signal: constant in 0.98 of 93 clips (45 single-track); tracks in constant clips 0.96 | shuffle within 0.5588025659301497 across 0.4872891423140888
+21:48:46 A4.4 jaad crosswalk: constant in 0.94 of 93 clips (45 single-track); tracks in constant clips 0.85 | shuffle within 0.48837209302325574 across 0.4035034732709152
+21:48:46 A4.4 jaad looking: constant in 0.72 of 93 clips (45 single-track); tracks in constant clips 0.48 | shuffle within 0.371218487394958 across 0.5026260504201681
+21:48:46 A4.4 jaad intersection: constant in 0.98 of 93 clips (45 single-track); tracks in constant clips 0.93 | shuffle within 0.7293844367015099 across 0.45121951219512196
+21:48:53 A4.5 JAAD crosswalk: prev 0.626 | AUC probe 0.673 native 0.790 | yes probe 0.117 native 0.621 | acc probe 0.422 (best-t 0.714) native 0.772 | T0 n=52 probe 0.491 native 0.585 | T1 n=57 probe 0.762 native 0.787 | T2 n=97 probe 0.783 native 0.917
+21:48:53 stage6_extra done
+21:49:08 PIE train 843, PIE test 694 (19 clips), JAAD test 206 (93 clips)
+21:49:08 mismatched passes: test 43 jaad 8
+21:49:09 readers rebuilt; R3(a) and R3-probe reproduce the frozen / Stage 5 predictions
+21:50:54 A2 pie 3L: R1 0.777 | R3_a 0.614 | R3_probe 0.656 | R3_probe_walk 0.627 | R3_probe_control 0.633 | R3_truewalk 0.727 | R3_truecontrol 0.684 || R3_probe +0.042 [-0.033,+0.107] | R3_probe_walk +0.013 [-0.008,+0.036] | R3_probe_control +0.019 [-0.055,+0.075] | R3_truewalk +0.112 [+0.060,+0.164] | R3_truecontrol +0.070 [-0.009,+0.131]
+21:52:36 A2 pie 2L: R1 0.778 | R3_a 0.668 | R3_probe 0.697 | R3_probe_walk 0.698 | R3_probe_control 0.668 | R3_truewalk 0.782 | R3_truecontrol 0.683 || R3_probe +0.028 [-0.002,+0.057] | R3_probe_walk +0.030 [-0.001,+0.063] | R3_probe_control -0.000 [-0.023,+0.017] | R3_truewalk +0.114 [+0.046,+0.177] | R3_truecontrol +0.014 [-0.003,+0.029]
+21:54:07 A2 jaad 3L: R1 0.738 | R3_a 0.677 | R3_probe 0.629 | R3_probe_walk 0.687 | R3_probe_control 0.641 | R3_truewalk 0.697 | R3_truecontrol 0.750 || R3_probe -0.048 [-0.142,+0.035] | R3_probe_walk +0.010 [-0.010,+0.031] | R3_probe_control -0.036 [-0.113,+0.031] | R3_truewalk +0.020 [-0.017,+0.058] | R3_truecontrol +0.073 [+0.012,+0.137]
+21:55:40 A2 jaad 2L: R1 0.745 | R3_a 0.665 | R3_probe 0.597 | R3_probe_walk 0.676 | R3_probe_control 0.607 | R3_truewalk 0.686 | R3_truecontrol 0.741 || R3_probe -0.068 [-0.140,-0.002] | R3_probe_walk +0.011 [-0.009,+0.034] | R3_probe_control -0.058 [-0.116,-0.005] | R3_truewalk +0.021 [-0.015,+0.060] | R3_truecontrol +0.077 [+0.004,+0.151]
+21:55:58 [walking] cross-fit OOF train AUC 0.838 | val AUC frozen 0.8548 (Stage 4 0.8548) | 0.3 min
+21:56:15 [signal] cross-fit OOF train AUC 0.912 | val AUC frozen 0.8828 (Stage 4 0.8828) | 0.3 min
+21:56:33 [crosswalk] cross-fit OOF train AUC 0.943 | val AUC frozen 0.9401 (Stage 4 0.9401) | 0.3 min
+21:57:08 A3 pie: R1 0.777 | learned-probe 0.737 | learned-native 0.676 | probe-native +0.061 [0.025, 0.106] | R1-probe +0.040 [-0.003, 0.091]
+21:57:42 A3 jaad: R1 0.745 | learned-probe 0.540 | learned-native 0.653 | probe-native -0.113 [-0.186, -0.047] | R1-probe +0.204 [0.087, 0.328]
+21:57:42 A4.1 pie walking: prev 0.313 | yes probe 0.262 native 0.673 | Brier 0.136/0.248 | ECE 0.046/0.273
+21:57:42 A4.1 pie signal: prev 0.749 | yes probe 0.762 native 0.504 | Brier 0.082/0.222 | ECE 0.025/0.276
+21:57:42 A4.1 pie crosswalk: prev 0.755 | yes probe 0.774 native 0.794 | Brier 0.066/0.146 | ECE 0.037/0.186
+21:57:42 A4.1 pie looking: prev 0.255 | yes probe 0.085 native 0.037 | Brier 0.164/0.196 | ECE 0.031/0.126
+21:57:42 A4.1 pie intersection: prev 0.751 | yes probe 0.781 native 0.951 | Brier 0.077/0.151 | ECE 0.025/0.148
+21:57:42 A4.1 jaad walking: prev 0.782 | yes probe 0.709 native 0.874 | Brier 0.123/0.123 | ECE 0.114/0.075
+21:57:42 A4.1 jaad signal: prev 0.112 | yes probe 0.160 native 0.010 | Brier 0.166/0.126 | ECE 0.176/0.149
+21:57:42 A4.1 jaad crosswalk: prev 0.626 | yes probe 0.117 native 0.621 | Brier 0.473/0.179 | ECE 0.518/0.096
+21:57:42 A4.1 jaad looking: prev 0.340 | yes probe 0.155 native 0.068 | Brier 0.181/0.192 | ECE 0.095/0.104
+21:57:42 A4.1 jaad intersection: prev 0.796 | yes probe 0.359 native 0.879 | Brier 0.313/0.148 | ECE 0.381/0.146
+21:59:14 A4.2 pie 3L: R3_probe_frozen_0p5 0.656 (+0.042) | R3_probe_control_at_t 0.650 (+0.036) | R3_probe_walkbin0p5 0.642 (+0.028) | R3_probe_walkbin_t_control_t 0.641 (+0.027)
+22:00:25 A4.2 jaad 2L: R3_probe_frozen_0p5 0.597 (-0.068) | R3_probe_control_at_t 0.582 (-0.083) | R3_probe_walkbin0p5 0.589 (-0.076) | R3_probe_walkbin_t_control_t 0.586 (-0.079)
+22:00:25 A4.4 pie walking: constant in 0.00 of 19 clips (0 single-track); tracks in constant clips 0.00 | majority share 0.70 | clip-mean AUC 0.666 | shuffle within 0.5508506506680578 across 0.5234713889613464
+22:00:25 A4.4 pie signal: constant in 0.00 of 19 clips (0 single-track); tracks in constant clips 0.00 | majority share 0.77 | clip-mean AUC 0.704 | shuffle within 0.7311339522546418 across 0.5034151193633951
+22:00:25 A4.4 pie crosswalk: constant in 0.00 of 19 clips (0 single-track); tracks in constant clips 0.00 | majority share 0.77 | clip-mean AUC 0.713 | shuffle within 0.7457453973955994 across 0.4898181409968567
+22:00:25 A4.4 pie looking: constant in 0.00 of 19 clips (0 single-track); tracks in constant clips 0.00 | majority share 0.74 | clip-mean AUC 0.627 | shuffle within 0.5008141275721514 across 0.4669923176955273
+22:00:25 A4.4 pie intersection: constant in 0.00 of 19 clips (0 single-track); tracks in constant clips 0.00 | majority share 0.75 | clip-mean AUC 0.676 | shuffle within 0.8562124859929217 across 0.5204198240378108
+22:00:25 A4.4 jaad walking: constant in 0.84 of 93 clips (45 single-track); tracks in constant clips 0.68 | majority share 0.89 | clip-mean AUC 0.954 | shuffle within 0.45024154589371984 across 0.6005521048999309
+22:00:25 A4.4 jaad signal: constant in 0.98 of 93 clips (45 single-track); tracks in constant clips 0.96 | majority share 0.99 | clip-mean AUC 0.999 | shuffle within 0.5588025659301497 across 0.4872891423140888
+22:00:25 A4.4 jaad crosswalk: constant in 0.94 of 93 clips (45 single-track); tracks in constant clips 0.85 | majority share 0.94 | clip-mean AUC 0.990 | shuffle within 0.48837209302325574 across 0.4035034732709152
+22:00:25 A4.4 jaad looking: constant in 0.72 of 93 clips (45 single-track); tracks in constant clips 0.48 | majority share 0.83 | clip-mean AUC 0.917 | shuffle within 0.371218487394958 across 0.5026260504201681
+22:00:25 A4.4 jaad intersection: constant in 0.98 of 93 clips (45 single-track); tracks in constant clips 0.93 | majority share 0.99 | clip-mean AUC 0.999 | shuffle within 0.7293844367015099 across 0.45121951219512196
+22:00:31 A4.5 JAAD crosswalk: prev 0.626 | AUC probe 0.673 native 0.790 | yes probe 0.117 native 0.621 | acc probe 0.422 (best-t 0.714) native 0.772 | T0 n=52 probe 0.491 native 0.585 | T1 n=57 probe 0.762 native 0.787 | T2 n=97 probe 0.783 native 0.917
+22:00:31 stage6_extra done

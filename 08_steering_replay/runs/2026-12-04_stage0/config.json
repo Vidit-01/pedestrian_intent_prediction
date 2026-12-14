@@ -1,0 +1,30 @@
+{
+ "date": "2026-12-04",
+ "stage": "Stage 0 on PIE",
+ "features": "activation_steering_pilot/revision2/artifacts/features.npz",
+ "manifest": "activation_steering_pilot/revision2/revision2_manifest.csv (data_audit copy absent; same R3 ordering rule; id-asserted)",
+ "rows_used": "train 647 + val 180 (indices 0..826); test never pooled/scored/differentiated",
+ "start_layer": 8,
+ "pool": "post_layernorm per token, mean over ROI patch tokens",
+ "edit_tokens": "per-sample ROI patch tokens",
+ "readouts_main": "R3 L=logistic_boot_1 (C=0.01), M=fit_mlp seed 3401 (hidden 256, alpha 0.1)",
+ "first_order": "uncapped, fp32, TF32 off",
+ "cap_side_note": "R2 cap 0.1*|h_t| at m=0.5*token_norm used only for S0.2",
+ "confounds_binary": [
+  "action",
+  "box",
+  "vertical",
+  "context"
+ ],
+ "confounds_continuous": [
+  "action",
+  "log_area",
+  "y_center",
+  "context"
+ ],
+ "bootstrap": "val videos (9), B=2000, seed 20261204",
+ "interaction_null": "200 within-stratum label permutations, seed 7",
+ "actual_edit": "cap OFF, |s mu_c| = 0.05 token_norm, +/- s",
+ "audit_cmd": "rashomon_steering_audit.py --h8 <scratch>/h8_trainval.npy --meta meta.csv --roi-json rois_trainval.json --start-layer 8 --pool roi_mean --edit-tokens roi --eval-split val --confounds action,box,vertical,context --directions r2_directions.npz --directions-meta r2_directions_meta.json --nuisance nuisance_raw_fields.npz --empirical 50 --device cuda --bs 32",
+ "env": "RTX 3050 6GB, torch 2.9.0+cu126, transformers 4.57.1"
+}

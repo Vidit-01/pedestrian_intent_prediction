@@ -1,0 +1,6 @@
+{
+ "alpha_star": 0.5,
+ "r_bar": 111.65921096801758,
+ "fixed": true,
+ "note": "alpha* recomputed offline on val (finite tracks), MP-05"
+}

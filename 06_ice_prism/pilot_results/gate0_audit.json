@@ -1,0 +1,87 @@
+{
+ "pie": {
+  "tracks": 1842,
+  "peds_with_behaviour_attrs": 1374,
+  "frames_used": 538405,
+  "event_frames": {
+   "unknown": 111094,
+   "waiting": 168681,
+   "assessing": 28977,
+   "preparing": 134465,
+   "initiating": 6403,
+   "crossing": 88785
+  },
+  "future_step_event_counts": [
+   211833,
+   36354,
+   153517,
+   8020,
+   7285
+  ],
+  "splits": {
+   "train": {
+    "windows": 27399,
+    "positive_rate": 0.06011168286204338,
+    "pedestrians": 569,
+    "videos": 23
+   },
+   "val": {
+    "windows": 5857,
+    "positive_rate": 0.04985487461090088,
+    "pedestrians": 158,
+    "videos": 11
+   },
+   "test": {
+    "windows": 24932,
+    "positive_rate": 0.05270335450768471,
+    "pedestrians": 536,
+    "videos": 19
+   }
+  },
+  "ego_signal": "GPS speed + derived acceleration"
+ },
+ "jaad": {
+  "tracks": 648,
+  "peds_with_behaviour_attrs": 551,
+  "frames_used": 105628,
+  "event_frames": {
+   "unknown": 8487,
+   "waiting": 5410,
+   "assessing": 7078,
+   "preparing": 21621,
+   "initiating": 3985,
+   "crossing": 59047
+  },
+  "future_step_event_counts": [
+   4830,
+   6355,
+   17635,
+   4346,
+   4073
+  ],
+  "splits": {
+   "train": {
+    "windows": 2425,
+    "positive_rate": 0.36412370204925537,
+    "pedestrians": 179,
+    "videos": 109
+   },
+   "val": {
+    "windows": 338,
+    "positive_rate": 0.43491125106811523,
+    "pedestrians": 28,
+    "videos": 16
+   },
+   "test": {
+    "windows": 1728,
+    "positive_rate": 0.38657405972480774,
+    "pedestrians": 141,
+    "videos": 73
+   }
+  },
+  "ego_signal": "categorical: accelerating, decelerating, moving_fast, moving_slow, stopped"
+ },
+ "identifiers": "Pedestrian ids are per-track; no participant identity across videos in either dataset. Participant-grouped splits are not possible; splits are by video (PIE: official set split, JAAD: official default split).",
+ "event_labels": "Neither dataset has event-state labels. Proxy states are derived by rule from per-frame action, look and cross annotations; they are not independent annotations.",
+ "pie_intention_prob": "PIE provides a per-pedestrian intention estimate averaged across annotators (intention_prob); it is not event-level."
+}

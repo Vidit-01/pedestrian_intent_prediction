@@ -1,0 +1,40 @@
+{
+ "valid": false,
+ "probe_px_seed0": {
+  "lewmg": 18.81681251525879,
+  "cfg": 18.77768325805664
+ },
+ "valid_px": 6.0,
+ "g1_pass_published_form": null,
+ "status": "unanswered: global latents did not learn positions",
+ "rows": [
+  {
+   "model": "lewmg",
+   "cond": "mixed",
+   "seeds": 1,
+   "reactive_err": 25.145675783369278,
+   "exo_err": 22.997769842995538,
+   "follower_err": 18.02198316139604,
+   "avoider_err": 27.981984426670724,
+   "yielder_err": 31.434490511858908,
+   "ratio": 1.093396270813969,
+   "ci_lo": 1.025127226513115,
+   "ci_hi": 1.1628244388404838
+  },
+  {
+   "model": "cfg",
+   "cond": "mixed",
+   "seeds": 1,
+   "reactive_err": 30.006446622212728,
+   "exo_err": 26.392962273491754,
+   "follower_err": 22.03776245534497,
+   "avoider_err": 29.771276389327003,
+   "yielder_err": 40.93216319048847,
+   "ratio": 1.1369109049327988,
+   "ci_lo": 1.0699596934001059,
+   "ci_hi": 1.2049739844791478
+  }
+ ],
+ "hours": 1.0610028304656347,
+ "cfg_hash": "6466212c3da4c668e9f2ac44c6b043f63a5e4f425661cbd9e1916d53dcbdd466"
+}

@@ -1,0 +1,251 @@
+{
+ "train": {
+  "n": 72,
+  "n_mismatched_passes": 22,
+  "fresh_vs_stored": {
+   "max_abs_ds": 0.06661045551300049,
+   "share_exact": 0.8611111111111112,
+   "max_ds_on_mismatched": 0.06661045551300049,
+   "features_max_abs": {
+    "Q": 2.0,
+    "ENC": 0.2890625,
+    "VIS": 1.3125
+   },
+   "features_share_exact": {
+    "Q": 0.8611111111111112,
+    "ENC": 0.8636363636363636,
+    "VIS": 0.8636363636363636
+   }
+  },
+  "hooked_vs_unhooked": {
+   "n": 71,
+   "max": 0.0,
+   "on_mismatched": 0.0
+  },
+  "fresh_vs_cached_on_mismatched": {
+   "min": 0.0,
+   "max": 0.04428672790527344
+  },
+  "within_run_determinism": {
+   "n": 20,
+   "max_ds": 0.023668289184570312,
+   "Q": 1.0,
+   "ENC": 0.0625,
+   "VIS": 0.8125
+  },
+  "n_retry": 1,
+  "n_missing": 0,
+  "retry_in_old": 1,
+  "retry_in_new": 1,
+  "retry_disagree": 0,
+  "non_exact_passes": {
+   "4_10_1485|PR|walking|person|YN": {
+    "ds": 0.030664443969726562,
+    "old_retry": false,
+    "new_retry": false
+   },
+   "4_10_1515|PR|signal|scene|YN": {
+    "ds": 0.03110504150390625,
+    "old_retry": false,
+    "new_retry": false
+   },
+   "4_11_1526|PR|walking|person|YN": {
+    "ds": 0.030546188354492188,
+    "old_retry": false,
+    "new_retry": false
+   },
+   "4_11_1537|PR|intersection|full|YN": {
+    "ds": 0.05103874206542969,
+    "old_retry": false,
+    "new_retry": false
+   },
+   "4_15_1709|PR|intersection|full|YN": {
+    "ds": 0.024049758911132812,
+    "old_retry": false,
+    "new_retry": false
+   },
+   "4_16_1714|PR|crosswalk|full|YN": {
+    "ds": 0.03349494934082031,
+    "old_retry": false,
+    "new_retry": false
+   },
+   "4_16_1714|PR|signal|scene|YN": {
+    "ds": 0.0210951566696167,
+    "old_retry": false,
+    "new_retry": false
+   },
+   "4_5_1230|PR|signal|scene|YN": {
+    "ds": 0.025545120239257812,
+    "old_retry": false,
+    "new_retry": false
+   },
+   "4_6_1252|PR|intersection|full|YN": {
+    "ds": 0.06661045551300049,
+    "old_retry": false,
+    "new_retry": false
+   },
+   "4_7_1286|PR|intersection|full|YN": {
+    "ds": 0.027639389038085938,
+    "old_retry": false,
+    "new_retry": false
+   }
+  }
+ },
+ "test": {
+  "n": 93,
+  "n_mismatched_passes": 43,
+  "fresh_vs_stored": {
+   "max_abs_ds": 0.07723236083984375,
+   "share_exact": 0.7526881720430108,
+   "max_ds_on_mismatched": 0.07723236083984375,
+   "features_max_abs": {
+    "Q": 1.25,
+    "ENC": 0.25,
+    "VIS": 2.46875
+   },
+   "features_share_exact": {
+    "Q": 0.7526881720430108,
+    "ENC": 0.7543859649122807,
+    "VIS": 0.7543859649122807
+   }
+  },
+  "hooked_vs_unhooked": {
+   "n": 92,
+   "max": 0.0,
+   "on_mismatched": 0.0
+  },
+  "fresh_vs_cached_on_mismatched": {
+   "min": 0.0,
+   "max": 0.0764312744140625
+  },
+  "within_run_determinism": {
+   "n": 20,
+   "max_ds": 0.012807846069335938,
+   "Q": 0.5,
+   "ENC": 0.015625,
+   "VIS": 1.0
+  },
+  "n_retry": 1,
+  "n_missing": 0,
+  "retry_in_old": 1,
+  "retry_in_new": 1,
+  "retry_disagree": 0,
+  "non_exact_passes": {
+   "3_15_883|PR|crosswalk|full|YN": {
+    "ds": 0.07723236083984375,
+    "old_retry": false,
+    "new_retry": false
+   },
+   "3_15_894|PR|walking|person|YN": {
+    "ds": 0.03239631652832031,
+    "old_retry": false,
+    "new_retry": false
+   },
+   "3_16_909|PR|signal|scene|YN": {
+    "ds": 0.0250244140625,
+    "old_retry": false,
+    "new_retry": false
+   },
+   "3_16_926|PR|looking|person|YN": {
+    "ds": 0.029703140258789062,
+    "old_retry": false,
+    "new_retry": false
+   },
+   "3_16_926|PR|walking|person|YN": {
+    "ds": 0.06454849243164062,
+    "old_retry": false,
+    "new_retry": false
+   },
+   "3_16_928|PR|crosswalk|full|YN": {
+    "ds": 0.027109205722808838,
+    "old_retry": false,
+    "new_retry": false
+   },
+   "3_17_955|PR|intersection|full|YN": {
+    "ds": 0.026968061923980713,
+    "old_retry": false,
+    "new_retry": false
+   },
+   "3_17_955|PR|signal|scene|YN": {
+    "ds": 0.024496078491210938,
+    "old_retry": false,
+    "new_retry": false
+   },
+   "3_18_970|PR|signal|scene|YN": {
+    "ds": 0.023986756801605225,
+    "old_retry": false,
+    "new_retry": false
+   },
+   "3_18_973|PR|intersection|full|YN": {
+    "ds": 0.021371841430664062,
+    "old_retry": false,
+    "new_retry": false
+   },
+   "3_18_973|PR|signal|scene|YN": {
+    "ds": 0.025453567504882812,
+    "old_retry": false,
+    "new_retry": false
+   },
+   "3_19_994|PR|walking|person|YN": {
+    "ds": 0.023624390363693237,
+    "old_retry": false,
+    "new_retry": false
+   },
+   "3_1_250|PR|signal|scene|YN": {
+    "ds": 0.021755218505859375,
+    "old_retry": false,
+    "new_retry": false
+   },
+   "3_2_282|PR|signal|scene|YN": {
+    "ds": 0.021825790405273438,
+    "old_retry": false,
+    "new_retry": false
+   },
+   "3_2_299|PR|intersection|full|YN": {
+    "ds": 0.020414352416992188,
+    "old_retry": false,
+    "new_retry": false
+   },
+   "3_4_372|PR|intersection|full|YN": {
+    "ds": 0.02806854248046875,
+    "old_retry": false,
+    "new_retry": false
+   },
+   "3_4_379|PR|crosswalk|full|YN": {
+    "ds": 0.0284576416015625,
+    "old_retry": false,
+    "new_retry": false
+   },
+   "3_4_382|PR|intersection|full|YN": {
+    "ds": 0.021978378295898438,
+    "old_retry": false,
+    "new_retry": false
+   },
+   "3_5_396|PR|intersection|full|YN": {
+    "ds": 0.021528244018554688,
+    "old_retry": false,
+    "new_retry": false
+   },
+   "3_5_396|PR|walking|person|YN": {
+    "ds": 0.021881043910980225,
+    "old_retry": false,
+    "new_retry": false
+   },
+   "3_5_413|PR|intersection|full|YN": {
+    "ds": 0.021488189697265625,
+    "old_retry": false,
+    "new_retry": false
+   },
+   "3_5_420|PR|crosswalk|full|YN": {
+    "ds": 0.024557113647460938,
+    "old_retry": false,
+    "new_retry": false
+   },
+   "3_6_457|PR|looking|person|YN": {
+    "ds": 0.03350257873535156,
+    "old_retry": false,
+    "new_retry": false
+   }
+  }
+ }
+}

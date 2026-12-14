@@ -1,0 +1,7 @@
+pm  ordered -pooled   -0.0120 [-0.0436,+0.0156] seeds [ 0.007 -0.026 -0.029 -0.027  0.015]
+pm  ordered -shuffled -0.0142 [-0.0411,+0.0096] seeds [-0.015 -0.014 -0.018 -0.04   0.016]
+pm  shuffled-pooled   +0.0022 [-0.0095,+0.0119] seeds [ 0.022 -0.012 -0.011  0.013 -0.001]
+std ordered -pooled   +0.0346 [+0.0072,+0.0566] seeds [0.044 0.033 0.02  0.042 0.034]
+std ordered -shuffled +0.0350 [+0.0119,+0.0551] seeds [0.039 0.04  0.034 0.03  0.031]
+std shuffled-pooled   -0.0004 [-0.0105,+0.0085] seeds [ 0.005 -0.007 -0.014  0.012  0.003]
+gate {'c1_pass': False, 'c2_pass': False}

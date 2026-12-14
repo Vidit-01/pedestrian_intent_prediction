@@ -1,0 +1,77 @@
+S0_P7B: 50 jobs, 10 tracks; views {'person': 20, 'full': 30}
+data gate passed: samples sha256 c273fd6eecd6..., 239 rows
+torch 2.11.0+cu130 transformers 4.51.3 GPU 0: Tesla T4 (UUID: GPU-af421e95-5819-2ac7-5906-4bdaabde10d9)
+GPU 1: Tesla T4 (UUID: GPU-82f819ee-2721-bf2d-b722-20085542f808)
+
+device map {'0': 13, '1': 20} LM layers 28 hooked [3, 7, 11, 14, 18, 21, 25, 28] d 3584
+track 1/10 4.4 min s=-2.070 1.07s/pass
+{
+ "run": "S0_P7B",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+ "layers": [
+  3,
+  7,
+  11,
+  14,
+  18,
+  21,
+  25,
+  28
+ ],
+ "n_layers_model": 28,
+ "d": 3584,
+ "smoke": true,
+ "n_passes": 50,
+ "expected": 50,
+ "n_nan_logits": 0,
+ "n_retry": 0,
+ "n_feat_nonfinite": 0,
+ "secs_by_view": {
+  "full": 7.57,
+  "person": 0.95
+ },
+ "secs_unhooked_by_view": {
+  "full": 7.601,
+  "person": 0.906
+ },
+ "n_tok_by_view": {
+  "full": 2749.0,
+  "person": 479.4
+ },
+ "T_by_view": {
+  "full": [
+   8
+  ],
+  "person": [
+   8
+  ]
+ },
+ "feat_mb_per_pass": {
+  "vis": 0.5734
+ },
+ "feat_mb_total": 28.69,
+ "max_d_hook": 0.0,
+ "max_d_cached": 0.0,
+ "d_cached_by_view": {
+  "full": 0.0,
+  "person": 0.0
+ },
+ "determinism": {
+  "n": 10,
+  "max_ds": 0.0,
+  "Q": 0.0,
+  "ENC": 0.0,
+  "VIS": 0.0
+ },
+ "peak_alloc_gb": {
+  "cuda:0": 8.75,
+  "cuda:1": 11.44
+ },
+ "device_map_counts": {
+  "0": 13,
+  "1": 20
+ },
+ "kernel_hours": 0.21626562966240778
+}
+DONE

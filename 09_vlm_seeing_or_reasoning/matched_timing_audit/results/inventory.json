@@ -1,0 +1,44 @@
+{
+ "qwen2.5-vl-3b": {
+  "status": "eligible if V1-V3 pass",
+  "per_split_tracks": {
+   "train": {
+    "person": 843,
+    "scene": 843
+   },
+   "val": {
+    "person": 239,
+    "scene": 239
+   },
+   "test": {
+    "person": 694,
+    "scene": 694
+   },
+   "pm_cache": {
+    "person": 504,
+    "scene": 504
+   }
+  },
+  "native_grid": "8 groups x 2 frames (Qwen temporal patch 2)",
+  "hooks": "ENC (vision tower+merger) and LM hidden states at visual tokens, layers [4,9,14,18,23,27,32,36], per group, d=2048"
+ },
+ "qwen2.5-vl-7b": {
+  "status": "BLOCKED",
+  "found": {
+   "files": 1,
+   "tracks": 10,
+   "note": "smoke run S0_P7B: 10 tracks, d=3584, not the PIE train/val/test/PM caches"
+  },
+  "missing": "PIE train (843), val (239), standard test (694) and PM (494 re-sampled windows + 10 anchors) hidden-state extraction with the probe hooks at the 7B layers [3,7,11,14,18,21,25,28], person and scene views. Needs a Kaggle GPU extraction (7B split over 2xT4) with an authorised account; earlier 7B runs stored prompt scores only."
+ },
+ "internvl3-2b": {
+  "status": "BLOCKED",
+  "found": "no feature cache (only prompt scores, parquet/csv/json, and stageB_models.pkl in internvl/study_2b)",
+  "missing": "Per-frame visual hidden states for PIE train/val/test/PM windows, person and scene views, then frame-pair pooling to the 8-step grid; GPU extraction on Kaggle with an authorised account. Native grouping: per frame (no temporal merge)."
+ },
+ "internvl3-8b": {
+  "status": "BLOCKED",
+  "found": "no feature cache (internvl/study_8b: scores only)",
+  "missing": "same as InternVL3-2B for the 8B checkpoint."
+ }
+}

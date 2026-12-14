@@ -1,0 +1,1 @@
+TD3a_qwen: 4620 jobs from /kaggle/input/datasets/rushabh26/pid-vlm-sor-jobs/jobs_D3_test_a.jsonl; kinds {'video': 4620}; views {'full': 2310, 'person': 924, 'scene': 1386}

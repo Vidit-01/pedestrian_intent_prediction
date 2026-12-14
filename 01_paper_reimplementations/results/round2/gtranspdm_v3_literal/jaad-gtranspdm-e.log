@@ -1,0 +1,46 @@
+[{"stream_name":"stderr","time":7.630266632,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.630322434,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.630328007,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.63033144,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.24255695,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.242585786,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.242590977,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.242612063,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":9.548319476,"data":"GPU 0: Tesla T4 (UUID: GPU-567f63f8-91cc-f27e-8bf1-9ca81d0a12b3)\r\n"}
+,{"stream_name":"stdout","time":9.548348218,"data":"GPU 1: Tesla T4 (UUID: GPU-da080272-33d0-414b-27a4-91d0e32e1108)\r\n"}
+,{"stream_name":"stdout","time":9.663735449,"data":"Writing /kaggle/working/code/routed_vit/__init__.py\n"}
+,{"stream_name":"stdout","time":9.678657292,"data":"Writing /kaggle/working/code/routed_vit/metrics.py\n"}
+,{"stream_name":"stdout","time":9.692482355,"data":"Writing /kaggle/working/code/routed_vit/cv.py\n"}
+,{"stream_name":"stdout","time":9.704667395,"data":"Writing /kaggle/working/code/pedgraph/__init__.py\n"}
+,{"stream_name":"stdout","time":9.721148185,"data":"Writing /kaggle/working/code/pedgraph/model.py\n"}
+,{"stream_name":"stdout","time":9.739721592,"data":"Writing /kaggle/working/code/pedgraph/fastdata.py\n"}
+,{"stream_name":"stdout","time":9.754656034,"data":"Writing /kaggle/working/code/pedgraph/net.py\n"}
+,{"stream_name":"stdout","time":9.771940665,"data":"Writing /kaggle/working/code/pedgraph/gtranspdm.py\n"}
+,{"stream_name":"stdout","time":9.789741228,"data":"Writing /kaggle/working/code/pedgraph/cvfit.py\n"}
+,{"stream_name":"stdout","time":9.805717298,"data":"Writing /kaggle/working/code/pedgraph/report.py\n"}
+,{"stream_name":"stdout","time":9.821449685,"data":"Writing /kaggle/working/code/pedgraph/run_gtrans.py\n"}
+,{"stream_name":"stdout","time":9.836742467,"data":"Writing /kaggle/working/code/pedgraph/gtrans_ablation.py\n"}
+,{"stream_name":"stdout","time":9.85126446,"data":"Writing /kaggle/working/code/pedgraph/launcher.py\n"}
+,{"stream_name":"stdout","time":21.360354932,"data":"data root: /kaggle/input/datasets/nadkarnisiddhesh/jaad-vitped-data | GPUs: 2\n"}
+,{"stream_name":"stdout","time":25.24087707,"data":"parameters 245,708 (paper: 0.23 M); without the skeleton encoder 132,692 (paper: 0.13 M); output (4, 1)\n"}
+,{"stream_name":"stdout","time":25.266571366,"data":"[start] lit_all_paper on GPU 0\n"}
+,{"stream_name":"stdout","time":25.268082277,"data":"[start] lit_all_cv on GPU 1\n"}
+,{"stream_name":"stdout","time":490.287774425,"data":"[done]  lit_all_paper exit=0  (8 min elapsed)\n"}
+,{"stream_name":"stdout","time":495.284781438,"data":"[start] lit_beh_main on GPU 0\n"}
+,{"stream_name":"stdout","time":950.303147179,"data":"[done]  lit_beh_main exit=0  (15 min elapsed)\n"}
+,{"stream_name":"stdout","time":2160.340295883,"data":"[done]  lit_all_cv exit=0  (36 min elapsed)\n"}
+,{"stream_name":"stdout","time":2165.399163372,"data":"== JAAD_all, paper protocol (mean / std over seeds; test split)\n"}
+,{"stream_name":"stdout","time":2165.412555069,"data":"== JAAD_all, cv protocol (mean / std over seeds; test split)\n"}
+,{"stream_name":"stdout","time":2165.424414252,"data":"== JAAD_beh, paper protocol (mean / std over seeds; test split)\n"}
+,{"stream_name":"stdout","time":2165.435759049,"data":"== JAAD_beh, cv protocol (mean / std over seeds; test split)\n"}
+,{"stream_name":"stdout","time":2165.437838645,"data":"paper JAAD_all: {'acc': 0.8743, 'bench_auc (paper AUC)': 0.7816, 'f1': 0.64, 'precision': 0.6411, 'recall': 0.6389}\n"}
+,{"stream_name":"stdout","time":2165.514757246,"data":"48K\t/kaggle/working/out/gtranspdm\r\n"}
+,{"stream_name":"stderr","time":2169.022836784,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":2169.022865271,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":2169.204190745,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":2169.204211923,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":2169.971258515,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":2170.062502668,"data":"[NbConvertApp] Writing 106426 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":2172.572706474,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":2173.367015118,"data":"[NbConvertApp] Writing 673294 bytes to __results__.html\n"}
+]

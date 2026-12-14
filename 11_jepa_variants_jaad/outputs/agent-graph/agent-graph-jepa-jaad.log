@@ -1,0 +1,94 @@
+[{"stream_name":"stderr","time":7.9444546240000005,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":7.944516669,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":8.971322593,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.971355914,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.971360985,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.971364836,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.589654233,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.589685086,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.589689744,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.589693499,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":46.672830085,"data":"\u001b[31mERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\r\n"}
+,{"stream_name":"stdout","time":46.67286556,"data":"bigframes 2.51.0 requires google-cloud-bigquery-storage\u003c3.0.0,\u003e=2.30.0, which is not installed.\r\n"}
+,{"stream_name":"stdout","time":46.672869641,"data":"ydata-profiling 4.18.4 requires pandas!=1.4.0,\u003c3.0,\u003e1.5, but you have pandas 3.1.2 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":46.672875828,"data":"litellm 1.109.1 requires huggingface-hub\u003c2.0,\u003e=0.34.0, but you have huggingface-hub 2.7.0 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":46.672878919,"data":"google-colab 1.0.0 requires jupyter-server==2.20.0, but you have jupyter-server 2.12.5 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":46.672882061,"data":"google-colab 1.0.0 requires pandas==2.2.3, but you have pandas 3.1.2 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":46.67288505,"data":"google-colab 1.0.0 requires requests==2.32.4, but you have requests 2.34.2 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":46.672888287,"data":"dopamine-rl 4.1.2 requires gym\u003c=0.25.2, but you have gym 0.26.2 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":46.672891257,"data":"datasets 4.8.5 requires huggingface-hub\u003c2.0,\u003e=0.25.0, but you have huggingface-hub 2.7.0 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":46.672894103,"data":"moviepy 1.0.3 requires decorator\u003c5.0,\u003e=4.0.2, but you have decorator 5.3.1 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":46.672896997,"data":"dask-cudf-cu13 26.6.0 requires pandas\u003c2.4.0,\u003e=2.0, but you have pandas 3.1.2 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":46.67289988,"data":"sklearn-compat 0.1.6 requires scikit-learn\u003c1.10,\u003e=1.2, but you have scikit-learn 1.10.0 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":46.67290276,"data":"cudf-cu13 26.6.0 requires pandas\u003c2.4.0,\u003e=2.0, but you have pandas 3.1.2 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":46.672914018,"data":"gradio 6.30.0 requires pillow\u003c13.0,\u003e=8.0, but you have pillow 13.0.0 which is incompatible.\u001b[0m\u001b[31m\r\n"}
+,{"stream_name":"stderr","time":47.54401286,"data":"/usr/local/lib/python3.13/dist-packages/pandas/core/arrays/masked.py:63: UserWarning: Pandas requires version '1.5.0' or newer of 'bottleneck' (version '1.4.2' currently installed).\n"}
+,{"stream_name":"stderr","time":47.544041773000004,"data":"  from pandas.core import (\n"}
+,{"stream_name":"stderr","time":47.54404642,"data":"\n"}
+,{"stream_name":"stderr","time":47.544049792,"data":"/usr/local/lib/python3.13/dist-packages/pandas/core/arrays/masked.py:63: UserWarning: Pandas requires version '1.5.0' or newer of 'bottleneck' (version '1.4.2' currently installed).\n"}
+,{"stream_name":"stderr","time":47.544053558,"data":"  from pandas.core import (\n"}
+,{"stream_name":"stdout","time":55.869087781,"data":"\u001b[0mDevice: cuda\n"}
+,{"stream_name":"stdout","time":57.315895911,"data":"Dataset root exists: True | manifest exists: True\n"}
+,{"stream_name":"stdout","time":59.036561125,"data":"Rows: 116484\n"}
+,{"stream_name":"stdout","time":59.036594806,"data":"Videos: 296\n"}
+,{"stream_name":"stdout","time":59.036598604,"data":"Tracks: 586\n"}
+,{"stream_name":"stdout","time":59.036601231,"data":"Cross label counts: {0: 11458, 1: 105026}\n"}
+,{"stream_name":"stdout","time":60.812279588,"data":"Valid windows: 4570\n"}
+,{"stream_name":"stdout","time":60.812314766,"data":"Window label counts: {1: 3922, 0: 648}\n"}
+,{"stream_name":"stdout","time":60.90059725,"data":"Windows: 2819 768 983\n"}
+,{"stream_name":"stdout","time":60.900630596,"data":"Videos: 188 47 59\n"}
+,{"stream_name":"stderr","time":69.356656245,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":69.356696724,"data":"\n"}
+,{"stream_name":"stderr","time":69.356702159,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":81.062495032,"data":"Loaded: facebook/vjepa2-vitl-fpc64-256\n"}
+,{"stream_name":"stdout","time":81.06253724,"data":"Hidden size: 1024\n"}
+,{"stream_name":"stdout","time":87.566481031,"data":"Feature shape [temporal_slots, 17_tokens, hidden]: (8, 17, 1024)\n"}
+,{"stream_name":"stdout","time":36352.401042628,"data":"Saved: /kaggle/working/vjepa2_features.npz (4570, 8, 17, 1024)\n"}
+,{"stream_name":"stdout","time":36353.181332815,"data":"AE epoch 01/15 | recon=0.05595\n"}
+,{"stream_name":"stdout","time":36353.181371998,"data":"AE epoch 02/15 | recon=0.00680\n"}
+,{"stream_name":"stdout","time":36353.388716461,"data":"AE epoch 03/15 | recon=0.00342\n"}
+,{"stream_name":"stdout","time":36353.388755356,"data":"AE epoch 04/15 | recon=0.00223\n"}
+,{"stream_name":"stdout","time":36353.592070278,"data":"AE epoch 05/15 | recon=0.00166\n"}
+,{"stream_name":"stdout","time":36353.592126538,"data":"AE epoch 06/15 | recon=0.00122\n"}
+,{"stream_name":"stdout","time":36353.804153111,"data":"AE epoch 07/15 | recon=0.00093\n"}
+,{"stream_name":"stdout","time":36353.804189241,"data":"AE epoch 08/15 | recon=0.00079\n"}
+,{"stream_name":"stdout","time":36354.010356912,"data":"AE epoch 09/15 | recon=0.00068\n"}
+,{"stream_name":"stdout","time":36354.01039379,"data":"AE epoch 10/15 | recon=0.00061\n"}
+,{"stream_name":"stdout","time":36354.227592615,"data":"AE epoch 11/15 | recon=0.00057\n"}
+,{"stream_name":"stdout","time":36354.227643069,"data":"AE epoch 12/15 | recon=0.00052\n"}
+,{"stream_name":"stdout","time":36354.434656002,"data":"AE epoch 13/15 | recon=0.00047\n"}
+,{"stream_name":"stdout","time":36354.434705342,"data":"AE epoch 14/15 | recon=0.00043\n"}
+,{"stream_name":"stdout","time":36354.44180806,"data":"AE epoch 15/15 | recon=0.00040\n"}
+,{"stream_name":"stdout","time":36354.481560509,"data":"(2819, 256) (768, 256) (983, 256)\n"}
+,{"stream_name":"stdout","time":36378.381131886,"data":"Graph examples: 4570 mean neighbours: 1.636542669584245\n"}
+,{"stream_name":"stdout","time":36384.802644912,"data":"Epoch 1/20: loss=0.23921\n"}
+,{"stream_name":"stdout","time":36390.516988764,"data":"Epoch 2/20: loss=0.17187\n"}
+,{"stream_name":"stdout","time":36396.454244178,"data":"Epoch 3/20: loss=0.13947\n"}
+,{"stream_name":"stdout","time":36402.428196198,"data":"Epoch 4/20: loss=0.12084\n"}
+,{"stream_name":"stdout","time":36407.942256021,"data":"Epoch 5/20: loss=0.11795\n"}
+,{"stream_name":"stdout","time":36413.656680651,"data":"Epoch 6/20: loss=0.10228\n"}
+,{"stream_name":"stdout","time":36419.207354305,"data":"Epoch 7/20: loss=0.08594\n"}
+,{"stream_name":"stdout","time":36424.916795104,"data":"Epoch 8/20: loss=0.08738\n"}
+,{"stream_name":"stdout","time":36430.363983168,"data":"Epoch 9/20: loss=0.07755\n"}
+,{"stream_name":"stdout","time":36436.076687777,"data":"Epoch 10/20: loss=0.07364\n"}
+,{"stream_name":"stdout","time":36441.606084736,"data":"Epoch 11/20: loss=0.06995\n"}
+,{"stream_name":"stdout","time":36446.948698993,"data":"Epoch 12/20: loss=0.06849\n"}
+,{"stream_name":"stdout","time":36452.492359164,"data":"Epoch 13/20: loss=0.05676\n"}
+,{"stream_name":"stdout","time":36457.973522206,"data":"Epoch 14/20: loss=0.05963\n"}
+,{"stream_name":"stdout","time":36463.7106814,"data":"Epoch 15/20: loss=0.04385\n"}
+,{"stream_name":"stdout","time":36469.172158419,"data":"Epoch 16/20: loss=0.05301\n"}
+,{"stream_name":"stdout","time":36474.778028742,"data":"Epoch 17/20: loss=0.05400\n"}
+,{"stream_name":"stdout","time":36480.117000726,"data":"Epoch 18/20: loss=0.05059\n"}
+,{"stream_name":"stdout","time":36485.719834814,"data":"Epoch 19/20: loss=0.04068\n"}
+,{"stream_name":"stdout","time":36491.577417201,"data":"Epoch 20/20: loss=0.03527\n"}
+,{"stream_name":"stdout","time":36493.780464636,"data":"Intent: {'accuracy': 0.8555442522889115, 'f1': 0.9175377468060395, 'precision': 0.919674039580908, 'auc': 0.8378476245654695}\n"}
+,{"stream_name":"stdout","time":36493.780492664,"data":"Crowded cases: 771 Lone cases: 212\n"}
+,{"stream_name":"stderr","time":36499.922819043,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":36499.922858165,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":36500.082965758,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":36500.082992292,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":36500.909082527,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":36501.011704292,"data":"[NbConvertApp] Writing 133200 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":36503.672501217,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":36504.309303472,"data":"[NbConvertApp] Writing 471573 bytes to __results__.html\n"}
+]

@@ -1,0 +1,95 @@
+{
+ "first_order": {
+  "slope": 1.0012415578134333,
+  "intercept": -0.011406759713639152,
+  "max_dev_identity": 0.026486596641987936,
+  "n": 21
+ },
+ "alpha1": {
+  "slope": 1.1019936738274378,
+  "intercept": -0.07309200939823715,
+  "max_dev_identity": 0.15634535216037393,
+  "n": 21
+ },
+ "reference_first_order": {
+  "slope": 0.9995276863409194,
+  "intercept": -0.0036479218917288944,
+  "max_dev_identity": 0.0129068407557524,
+  "n": 21
+ },
+ "reference_alpha1": {
+  "slope": 1.137909413345756,
+  "intercept": -0.07061554704708439,
+  "max_dev_identity": 0.1716899658026921,
+  "n": 21
+ },
+ "gate_slope_within_0.05_of_1": true,
+ "accuracies": [
+  {
+   "seed": 0,
+   "native_acc": 1.0,
+   "z_probe_acc": 1.0,
+   "w_probe_acc": 0.9640000462532043
+  },
+  {
+   "seed": 1,
+   "native_acc": 1.0,
+   "z_probe_acc": 0.999000072479248,
+   "w_probe_acc": 0.9810000658035278
+  },
+  {
+   "seed": 2,
+   "native_acc": 1.0,
+   "z_probe_acc": 1.0,
+   "w_probe_acc": 0.987000048160553
+  }
+ ],
+ "decomp_native_first_order_median_relerr": 0.010199068928626596,
+ "decomp_first_order_median_relerr_by_evaluator": {
+  "native": 0.010199068928626596,
+  "w_probe": 0.006157803489201169,
+  "z_probe": 0.0016063699852108659
+ },
+ "decomp_alpha1_median_relerr_by_evaluator": {
+  "native": 0.05982469776070956,
+  "w_probe": 0.07509206275904466,
+  "z_probe": 0.09531690393829584
+ },
+ "native_mu_w_balanced_effect_a1": [
+  -0.06258703768253326,
+  -0.04629167169332504,
+  -0.1044500470161438
+ ],
+ "native_mu_z_effect_a1": [
+  10.516660690307617,
+  11.306479454040527,
+  10.691349029541016
+ ],
+ "wprobe_mu_w_balanced_effect_a1": [
+  5.473288536071777,
+  5.849693775177002,
+  5.516831398010254
+ ],
+ "wprobe_mu_w_balanced_margin": [
+  5.62969446182251,
+  6.121053695678711,
+  6.131478309631348
+ ],
+ "rho_first_order": {
+  "native|mu_z": [
+   0.15663536841713638,
+   0.278047083695287,
+   0.22636821564195425
+  ],
+  "z_probe|mu_z": [
+   0.45794971008320123,
+   0.5903392150754707,
+   0.6388690096390445
+  ],
+  "w_probe|mu_w_balanced": [
+   0.9520262232320388,
+   0.962204774094438,
+   0.9853280774128403
+  ]
+ }
+}

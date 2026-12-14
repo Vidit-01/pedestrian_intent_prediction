@@ -1,0 +1,61 @@
+[seed 0] step 0 loss 4.2388
+[seed 0] step 500 loss 0.0014
+[seed 0] step 1000 loss 0.0003
+[seed 0] step 1499 loss 0.0001
+[seed 0] trained in 16.9s
+[seed 0] acc {'seed': 0, 'native_acc': 1.0, 'z_probe_acc': 1.0, 'w_probe_acc': 0.9640000462532043}
+[seed 0] p=0.50 delta=+0.0000 ratio1=-0.0174 ratioA1=-0.0092
+[seed 0] p=0.60 delta=+0.2320 ratio1=+0.2230 ratioA1=+0.1017
+[seed 0] p=0.70 delta=+0.4015 ratio1=+0.3820 ratioA1=+0.3165
+[seed 0] p=0.80 delta=+0.5937 ratio1=+0.5834 ratioA1=+0.7318
+[seed 0] p=0.90 delta=+0.8243 ratio1=+0.8156 ratioA1=+0.9463
+[seed 0] p=0.95 delta=+0.8991 ratio1=+0.8793 ratioA1=+0.9644
+[seed 0] p=1.00 delta=+1.0000 ratio1=+0.9909 ratioA1=+0.9889
+[seed 1] step 0 loss 3.9065
+[seed 1] step 500 loss 0.0014
+[seed 1] step 1000 loss 0.0004
+[seed 1] step 1499 loss 0.0002
+[seed 1] trained in 15.1s
+[seed 1] acc {'seed': 1, 'native_acc': 1.0, 'z_probe_acc': 0.999000072479248, 'w_probe_acc': 0.9810000658035278}
+[seed 1] p=0.50 delta=-0.0182 ratio1=-0.0167 ratioA1=-0.0101
+[seed 1] p=0.60 delta=+0.1920 ratio1=+0.1969 ratioA1=+0.1084
+[seed 1] p=0.70 delta=+0.4036 ratio1=+0.4117 ratioA1=+0.3013
+[seed 1] p=0.80 delta=+0.6025 ratio1=+0.6047 ratioA1=+0.5910
+[seed 1] p=0.90 delta=+0.8015 ratio1=+0.8003 ratioA1=+0.8475
+[seed 1] p=0.95 delta=+0.8955 ratio1=+0.8982 ratioA1=+0.9307
+[seed 1] p=1.00 delta=+1.0000 ratio1=+1.0028 ratioA1=+0.9934
+[seed 2] step 0 loss 3.9365
+[seed 2] step 500 loss 0.0016
+[seed 2] step 1000 loss 0.0005
+[seed 2] step 1499 loss 0.0002
+[seed 2] trained in 16.1s
+[seed 2] acc {'seed': 2, 'native_acc': 1.0, 'z_probe_acc': 1.0, 'w_probe_acc': 0.987000048160553}
+[seed 2] p=0.50 delta=-0.0114 ratio1=-0.0322 ratioA1=-0.0115
+[seed 2] p=0.60 delta=+0.2084 ratio1=+0.1838 ratioA1=+0.0890
+[seed 2] p=0.70 delta=+0.3631 ratio1=+0.3429 ratioA1=+0.2068
+[seed 2] p=0.80 delta=+0.5868 ratio1=+0.5608 ratioA1=+0.4957
+[seed 2] p=0.90 delta=+0.8025 ratio1=+0.7835 ratioA1=+0.8311
+[seed 2] p=0.95 delta=+0.8989 ratio1=+0.8725 ratioA1=+0.9214
+[seed 2] p=1.00 delta=+1.0000 ratio1=+0.9850 ratioA1=+0.9970
+{
+ "first_order": {
+  "slope": 1.0012415578134333,
+  "intercept": -0.011406759713639152,
+  "max_dev_identity": 0.026486596641987936,
+  "n": 21
+ },
+ "alpha1": {
+  "slope": 1.1019936738274378,
+  "intercept": -0.07309200939823715,
+  "max_dev_identity": 0.15634535216037393,
+  "n": 21
+ },
+ "reference_first_order": {
+  "slope": 0.9995276863409194,
+  "intercept": -0.0036479218917288944,
+  "max_dev_identity": 0.0129068407557524,
+  "n": 21
+ },
+ "gate_slope_within_0.05_of_1": true
+}
+[saved] runs/2026-12-04_toy

@@ -1,0 +1,62 @@
+inner grid 540 fits x4 in 3.8 min
+site A fold 0: L34 C=3e-03 inner 0.729 heldout 0.733 | sep 1.62 SD (within-class 2.65) | per-token gap 3.462 | delta true/opp median 1.282/2.408 | synthetic 1.007438674734664 | SD random dir 1.086
+site A fold 1: L16 C=2e-02 inner 0.703 heldout 0.763 | sep 1.68 SD (within-class 2.90) | per-token gap 0.589 | delta true/opp median 0.222/0.446 | synthetic 0.6398929054476461 | SD random dir 0.808
+site A fold 2: L16 C=3e-03 inner 0.730 heldout 0.739 | sep 1.48 SD (within-class 2.10) | per-token gap 0.871 | delta true/opp median 0.373/0.655 | synthetic 0.6398929054476461 | SD random dir 0.842
+site A fold 3: L28 C=3e-03 inner 0.736 heldout 0.699 | sep 1.53 SD (within-class 2.31) | per-token gap 1.319 | delta true/opp median 0.565/0.977 | synthetic 0.821070552256283 | SD random dir 0.798
+site A fold 4: L16 C=3e-03 inner 0.740 heldout 0.698 | sep 1.46 SD (within-class 2.10) | per-token gap 0.878 | delta true/opp median 0.378/0.673 | synthetic 0.6398929054476461 | SD random dir 0.814
+site B fold 0: L22 C=3e-03 inner 0.763 heldout 0.733 | sep 1.45 SD (within-class 2.06) | per-token gap 0.291 | delta true/opp median 0.138/0.209 | synthetic None | SD random dir 0.085
+site B fold 1: L28 C=6e-04 inner 0.752 heldout 0.751 | sep 1.18 SD (within-class 1.43) | per-token gap 1.348 | delta true/opp median 0.660/1.239 | synthetic None | SD random dir 0.301
+site B fold 2: L22 C=3e-03 inner 0.753 heldout 0.775 | sep 1.45 SD (within-class 2.02) | per-token gap 0.272 | delta true/opp median 0.110/0.219 | synthetic None | SD random dir 0.084
+site B fold 3: L22 C=2e-02 inner 0.758 heldout 0.782 | sep 1.61 SD (within-class 2.60) | per-token gap 0.171 | delta true/opp median 0.065/0.140 | synthetic None | SD random dir 0.086
+site B fold 4: L22 C=2e-02 inner 0.778 heldout 0.756 | sep 1.61 SD (within-class 2.64) | per-token gap 0.169 | delta true/opp median 0.075/0.133 | synthetic None | SD random dir 0.084
+{
+ "A": {
+  "layers": [
+   34,
+   16,
+   16,
+   28,
+   16
+  ],
+  "layer_agreement": 3,
+  "heldout_walk_auc": [
+   0.7327,
+   0.7633,
+   0.7387,
+   0.6986,
+   0.6981
+  ],
+  "sep_sd": [
+   1.619,
+   1.675,
+   1.48,
+   1.531,
+   1.457
+  ]
+ },
+ "B": {
+  "layers": [
+   22,
+   28,
+   22,
+   22,
+   22
+  ],
+  "layer_agreement": 4,
+  "heldout_walk_auc": [
+   0.7333,
+   0.7506,
+   0.7748,
+   0.7824,
+   0.7556
+  ],
+  "sep_sd": [
+   1.452,
+   1.176,
+   1.45,
+   1.608,
+   1.607
+  ]
+ }
+}
+frozen_walk_pilot.json written

@@ -1,0 +1,308 @@
+[{"stream_name":"stderr","time":8.175547706,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":8.175608121,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":9.30954159,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.309578581,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.309584727,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.30958934,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":10.060133662,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.060177324,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.060184371,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.060189588,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":11.698302018,"data":"data dir /kaggle/input/notebooks/siddheshnadkarni242/mech-pilot-a labels /kaggle/input/datasets/siddheshnadkarni242/mech-pilot-labels\n"}
+,{"stream_name":"stdout","time":51.866278948,"data":"loaded (1082, 37, 8, 2, 2048) (1082, 6, 37, 2048) train 843 val 239 39s\n"}
+,{"stream_name":"stderr","time":53.22530224,"data":"[Parallel(n_jobs=4)]: Using backend LokyBackend with 4 concurrent workers.\n"}
+,{"stream_name":"stderr","time":53.225337386,"data":"\n"}
+,{"stream_name":"stderr","time":53.225343635,"data":"[Parallel(n_jobs=4)]: Using backend LokyBackend with 4 concurrent workers.\n"}
+,{"stream_name":"stderr","time":335.222336104,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/decomposition/_pca.py:789: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":335.222510645,"data":"  self.explained_variance_ratio_ = self.explained_variance_ / total_var\n"}
+,{"stream_name":"stderr","time":335.451048604,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/decomposition/_pca.py:789: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":335.451087463,"data":"  self.explained_variance_ratio_ = self.explained_variance_ / total_var\n"}
+,{"stream_name":"stderr","time":335.451096479,"data":"\n"}
+,{"stream_name":"stderr","time":335.451143658,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/decomposition/_pca.py:789: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":335.451173523,"data":"  self.explained_variance_ratio_ = self.explained_variance_ / total_var\n"}
+,{"stream_name":"stderr","time":337.177329515,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/decomposition/_pca.py:789: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":337.17737996,"data":"  self.explained_variance_ratio_ = self.explained_variance_ / total_var\n"}
+,{"stream_name":"stderr","time":337.382362601,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/decomposition/_pca.py:789: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":337.382433546,"data":"  self.explained_variance_ratio_ = self.explained_variance_ / total_var\n"}
+,{"stream_name":"stderr","time":337.382469092,"data":"\n"}
+,{"stream_name":"stderr","time":337.382475102,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/decomposition/_pca.py:789: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":337.382479913,"data":"  self.explained_variance_ratio_ = self.explained_variance_ / total_var\n"}
+,{"stream_name":"stderr","time":339.159472681,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/decomposition/_pca.py:789: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":339.159528946,"data":"  self.explained_variance_ratio_ = self.explained_variance_ / total_var\n"}
+,{"stream_name":"stderr","time":339.362222941,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/decomposition/_pca.py:789: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":339.362287653,"data":"  self.explained_variance_ratio_ = self.explained_variance_ / total_var\n"}
+,{"stream_name":"stderr","time":339.362295448,"data":"\n"}
+,{"stream_name":"stderr","time":339.362300292,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/decomposition/_pca.py:789: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":339.36230527,"data":"  self.explained_variance_ratio_ = self.explained_variance_ / total_var\n"}
+,{"stream_name":"stderr","time":341.109783513,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/decomposition/_pca.py:789: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":341.10985103,"data":"  self.explained_variance_ratio_ = self.explained_variance_ / total_var\n"}
+,{"stream_name":"stderr","time":341.314313949,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/decomposition/_pca.py:789: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":341.314377739,"data":"  self.explained_variance_ratio_ = self.explained_variance_ / total_var\n"}
+,{"stream_name":"stderr","time":341.314385001,"data":"\n"}
+,{"stream_name":"stderr","time":341.317032533,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/decomposition/_pca.py:789: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":341.317061857,"data":"  self.explained_variance_ratio_ = self.explained_variance_ / total_var\n"}
+,{"stream_name":"stderr","time":343.127911757,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/decomposition/_pca.py:789: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":343.127986757,"data":"  self.explained_variance_ratio_ = self.explained_variance_ / total_var\n"}
+,{"stream_name":"stderr","time":343.332058541,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/decomposition/_pca.py:789: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":343.3321044,"data":"  self.explained_variance_ratio_ = self.explained_variance_ / total_var\n"}
+,{"stream_name":"stderr","time":343.332111764,"data":"\n"}
+,{"stream_name":"stderr","time":343.332117789,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/decomposition/_pca.py:789: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":343.332124235,"data":"  self.explained_variance_ratio_ = self.explained_variance_ / total_var\n"}
+,{"stream_name":"stderr","time":345.125576572,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/decomposition/_pca.py:789: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":345.125623084,"data":"  self.explained_variance_ratio_ = self.explained_variance_ / total_var\n"}
+,{"stream_name":"stderr","time":345.32928179,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/decomposition/_pca.py:789: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":345.329325726,"data":"  self.explained_variance_ratio_ = self.explained_variance_ / total_var\n"}
+,{"stream_name":"stderr","time":345.329332489,"data":"\n"}
+,{"stream_name":"stderr","time":345.329337289,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/decomposition/_pca.py:789: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":345.329342346,"data":"  self.explained_variance_ratio_ = self.explained_variance_ / total_var\n"}
+,{"stream_name":"stderr","time":1177.747705802,"data":"[Parallel(n_jobs=4)]: Done  10 tasks      | elapsed: 18.7min\n"}
+,{"stream_name":"stderr","time":1177.748086589,"data":"\n"}
+,{"stream_name":"stderr","time":1177.74840531,"data":"[Parallel(n_jobs=4)]: Done  10 tasks      | elapsed: 18.7min\n"}
+,{"stream_name":"stderr","time":3430.040515389,"data":"[Parallel(n_jobs=4)]: Done  37 out of  37 | elapsed: 56.3min finished\n"}
+,{"stream_name":"stderr","time":3430.040633118,"data":"\n"}
+,{"stream_name":"stderr","time":3430.04064483,"data":"[Parallel(n_jobs=4)]: Done  37 out of  37 | elapsed: 56.3min finished\n"}
+,{"stream_name":"stderr","time":3587.406159565,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/decomposition/_pca.py:789: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":3587.406235632,"data":"  self.explained_variance_ratio_ = self.explained_variance_ / total_var\n"}
+,{"stream_name":"stderr","time":3587.406242217,"data":"/tmp/ipykernel_16/2573346179.py:269: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":3587.40624826,"data":"  dirs[f\"{c}|{kind}|{ell}|md\"] = (md / np.linalg.norm(md)).astype(np.float32)\n"}
+,{"stream_name":"stderr","time":3587.406255018,"data":"/tmp/ipykernel_16/2573346179.py:270: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":3587.406261367,"data":"  dirs[f\"{c}|{kind}|{ell}|lr\"] = (w / np.linalg.norm(w)).astype(np.float32)\n"}
+,{"stream_name":"stderr","time":3587.40626789,"data":"\n"}
+,{"stream_name":"stderr","time":3587.406399521,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/decomposition/_pca.py:789: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":3587.406413567,"data":"  self.explained_variance_ratio_ = self.explained_variance_ / total_var\n"}
+,{"stream_name":"stderr","time":3587.40641889,"data":"/tmp/ipykernel_16/2573346179.py:269: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":3587.406424135,"data":"  dirs[f\"{c}|{kind}|{ell}|md\"] = (md / np.linalg.norm(md)).astype(np.float32)\n"}
+,{"stream_name":"stderr","time":3587.406428861,"data":"/tmp/ipykernel_16/2573346179.py:270: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":3587.406434106,"data":"  dirs[f\"{c}|{kind}|{ell}|lr\"] = (w / np.linalg.norm(w)).astype(np.float32)\n"}
+,{"stream_name":"stderr","time":3635.847296691,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/decomposition/_pca.py:789: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":3635.847404569,"data":"  self.explained_variance_ratio_ = self.explained_variance_ / total_var\n"}
+,{"stream_name":"stderr","time":3635.847415281,"data":"/tmp/ipykernel_16/2573346179.py:269: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":3635.847422558,"data":"  dirs[f\"{c}|{kind}|{ell}|md\"] = (md / np.linalg.norm(md)).astype(np.float32)\n"}
+,{"stream_name":"stderr","time":3635.847445663,"data":"/tmp/ipykernel_16/2573346179.py:270: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":3635.847451484,"data":"  dirs[f\"{c}|{kind}|{ell}|lr\"] = (w / np.linalg.norm(w)).astype(np.float32)\n"}
+,{"stream_name":"stderr","time":3635.847456895,"data":"\n"}
+,{"stream_name":"stderr","time":3635.847466658,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/decomposition/_pca.py:789: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":3635.847472242,"data":"  self.explained_variance_ratio_ = self.explained_variance_ / total_var\n"}
+,{"stream_name":"stderr","time":3635.847477535,"data":"/tmp/ipykernel_16/2573346179.py:269: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":3635.847482778,"data":"  dirs[f\"{c}|{kind}|{ell}|md\"] = (md / np.linalg.norm(md)).astype(np.float32)\n"}
+,{"stream_name":"stderr","time":3635.847488139,"data":"/tmp/ipykernel_16/2573346179.py:270: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":3635.847493354,"data":"  dirs[f\"{c}|{kind}|{ell}|lr\"] = (w / np.linalg.norm(w)).astype(np.float32)\n"}
+,{"stream_name":"stderr","time":3779.61391484,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/decomposition/_pca.py:789: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":3779.613960352,"data":"  self.explained_variance_ratio_ = self.explained_variance_ / total_var\n"}
+,{"stream_name":"stderr","time":3779.613966409,"data":"/tmp/ipykernel_16/2573346179.py:269: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":3779.61397149,"data":"  dirs[f\"{c}|{kind}|{ell}|md\"] = (md / np.linalg.norm(md)).astype(np.float32)\n"}
+,{"stream_name":"stderr","time":3779.613977039,"data":"/tmp/ipykernel_16/2573346179.py:270: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":3779.613982004,"data":"  dirs[f\"{c}|{kind}|{ell}|lr\"] = (w / np.linalg.norm(w)).astype(np.float32)\n"}
+,{"stream_name":"stderr","time":3779.613987274,"data":"\n"}
+,{"stream_name":"stderr","time":3779.61399196,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/decomposition/_pca.py:789: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":3779.613997094,"data":"  self.explained_variance_ratio_ = self.explained_variance_ / total_var\n"}
+,{"stream_name":"stderr","time":3779.614001963,"data":"/tmp/ipykernel_16/2573346179.py:269: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":3779.614006939,"data":"  dirs[f\"{c}|{kind}|{ell}|md\"] = (md / np.linalg.norm(md)).astype(np.float32)\n"}
+,{"stream_name":"stderr","time":3779.614011949,"data":"/tmp/ipykernel_16/2573346179.py:270: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":3779.614016921,"data":"  dirs[f\"{c}|{kind}|{ell}|lr\"] = (w / np.linalg.norm(w)).astype(np.float32)\n"}
+,{"stream_name":"stderr","time":3822.507896072,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/decomposition/_pca.py:789: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":3822.50796223,"data":"  self.explained_variance_ratio_ = self.explained_variance_ / total_var\n"}
+,{"stream_name":"stderr","time":3822.50796993,"data":"/tmp/ipykernel_16/2573346179.py:269: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":3822.507975921,"data":"  dirs[f\"{c}|{kind}|{ell}|md\"] = (md / np.linalg.norm(md)).astype(np.float32)\n"}
+,{"stream_name":"stderr","time":3822.507982112,"data":"/tmp/ipykernel_16/2573346179.py:270: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":3822.508001126,"data":"  dirs[f\"{c}|{kind}|{ell}|lr\"] = (w / np.linalg.norm(w)).astype(np.float32)\n"}
+,{"stream_name":"stderr","time":3822.508006355,"data":"\n"}
+,{"stream_name":"stderr","time":3822.508011239,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/decomposition/_pca.py:789: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":3822.508016295,"data":"  self.explained_variance_ratio_ = self.explained_variance_ / total_var\n"}
+,{"stream_name":"stderr","time":3822.508021008,"data":"/tmp/ipykernel_16/2573346179.py:269: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":3822.508025807,"data":"  dirs[f\"{c}|{kind}|{ell}|md\"] = (md / np.linalg.norm(md)).astype(np.float32)\n"}
+,{"stream_name":"stderr","time":3822.508030636,"data":"/tmp/ipykernel_16/2573346179.py:270: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":3822.508035429,"data":"  dirs[f\"{c}|{kind}|{ell}|lr\"] = (w / np.linalg.norm(w)).astype(np.float32)\n"}
+,{"stream_name":"stderr","time":3965.948206738,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/decomposition/_pca.py:789: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":3965.948259431,"data":"  self.explained_variance_ratio_ = self.explained_variance_ / total_var\n"}
+,{"stream_name":"stderr","time":3965.948265562,"data":"/tmp/ipykernel_16/2573346179.py:269: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":3965.948279761,"data":"  dirs[f\"{c}|{kind}|{ell}|md\"] = (md / np.linalg.norm(md)).astype(np.float32)\n"}
+,{"stream_name":"stderr","time":3965.948285152,"data":"/tmp/ipykernel_16/2573346179.py:270: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":3965.94829028,"data":"  dirs[f\"{c}|{kind}|{ell}|lr\"] = (w / np.linalg.norm(w)).astype(np.float32)\n"}
+,{"stream_name":"stderr","time":3965.94829555,"data":"\n"}
+,{"stream_name":"stderr","time":3965.951057279,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/decomposition/_pca.py:789: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":3965.951077434,"data":"  self.explained_variance_ratio_ = self.explained_variance_ / total_var\n"}
+,{"stream_name":"stderr","time":3965.951110353,"data":"/tmp/ipykernel_16/2573346179.py:269: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":3965.951116726,"data":"  dirs[f\"{c}|{kind}|{ell}|md\"] = (md / np.linalg.norm(md)).astype(np.float32)\n"}
+,{"stream_name":"stderr","time":3965.951121979,"data":"/tmp/ipykernel_16/2573346179.py:270: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":3965.951126975,"data":"  dirs[f\"{c}|{kind}|{ell}|lr\"] = (w / np.linalg.norm(w)).astype(np.float32)\n"}
+,{"stream_name":"stderr","time":4012.34072914,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/decomposition/_pca.py:789: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":4012.340792867,"data":"  self.explained_variance_ratio_ = self.explained_variance_ / total_var\n"}
+,{"stream_name":"stderr","time":4012.340800209,"data":"/tmp/ipykernel_16/2573346179.py:269: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":4012.340806086,"data":"  dirs[f\"{c}|{kind}|{ell}|md\"] = (md / np.linalg.norm(md)).astype(np.float32)\n"}
+,{"stream_name":"stderr","time":4012.340812071,"data":"/tmp/ipykernel_16/2573346179.py:270: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":4012.340817772,"data":"  dirs[f\"{c}|{kind}|{ell}|lr\"] = (w / np.linalg.norm(w)).astype(np.float32)\n"}
+,{"stream_name":"stderr","time":4012.340851912,"data":"\n"}
+,{"stream_name":"stderr","time":4012.340874172,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/decomposition/_pca.py:789: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":4012.340879424,"data":"  self.explained_variance_ratio_ = self.explained_variance_ / total_var\n"}
+,{"stream_name":"stderr","time":4012.340883983,"data":"/tmp/ipykernel_16/2573346179.py:269: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":4012.340888497,"data":"  dirs[f\"{c}|{kind}|{ell}|md\"] = (md / np.linalg.norm(md)).astype(np.float32)\n"}
+,{"stream_name":"stderr","time":4012.340893127,"data":"/tmp/ipykernel_16/2573346179.py:270: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":4012.340897712,"data":"  dirs[f\"{c}|{kind}|{ell}|lr\"] = (w / np.linalg.norm(w)).astype(np.float32)\n"}
+,{"stream_name":"stderr","time":4158.755382204,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/decomposition/_pca.py:789: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":4158.755436847,"data":"  self.explained_variance_ratio_ = self.explained_variance_ / total_var\n"}
+,{"stream_name":"stderr","time":4158.755467816,"data":"/tmp/ipykernel_16/2573346179.py:269: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":4158.755475347,"data":"  dirs[f\"{c}|{kind}|{ell}|md\"] = (md / np.linalg.norm(md)).astype(np.float32)\n"}
+,{"stream_name":"stderr","time":4158.755482579,"data":"/tmp/ipykernel_16/2573346179.py:270: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":4158.755489637,"data":"  dirs[f\"{c}|{kind}|{ell}|lr\"] = (w / np.linalg.norm(w)).astype(np.float32)\n"}
+,{"stream_name":"stderr","time":4158.755496723,"data":"\n"}
+,{"stream_name":"stderr","time":4158.755503424,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/decomposition/_pca.py:789: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":4158.755510583,"data":"  self.explained_variance_ratio_ = self.explained_variance_ / total_var\n"}
+,{"stream_name":"stderr","time":4158.755517846,"data":"/tmp/ipykernel_16/2573346179.py:269: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":4158.755546566,"data":"  dirs[f\"{c}|{kind}|{ell}|md\"] = (md / np.linalg.norm(md)).astype(np.float32)\n"}
+,{"stream_name":"stderr","time":4158.755554155,"data":"/tmp/ipykernel_16/2573346179.py:270: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":4158.755561585,"data":"  dirs[f\"{c}|{kind}|{ell}|lr\"] = (w / np.linalg.norm(w)).astype(np.float32)\n"}
+,{"stream_name":"stderr","time":4205.881946258,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/decomposition/_pca.py:789: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":4205.882009438,"data":"  self.explained_variance_ratio_ = self.explained_variance_ / total_var\n"}
+,{"stream_name":"stderr","time":4205.882018097,"data":"/tmp/ipykernel_16/2573346179.py:269: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":4205.882023747,"data":"  dirs[f\"{c}|{kind}|{ell}|md\"] = (md / np.linalg.norm(md)).astype(np.float32)\n"}
+,{"stream_name":"stderr","time":4205.882029778,"data":"/tmp/ipykernel_16/2573346179.py:270: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":4205.882036217,"data":"  dirs[f\"{c}|{kind}|{ell}|lr\"] = (w / np.linalg.norm(w)).astype(np.float32)\n"}
+,{"stream_name":"stderr","time":4205.882042481,"data":"\n"}
+,{"stream_name":"stderr","time":4205.884056328,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/decomposition/_pca.py:789: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":4205.884235413,"data":"  self.explained_variance_ratio_ = self.explained_variance_ / total_var\n"}
+,{"stream_name":"stderr","time":4205.88425266,"data":"/tmp/ipykernel_16/2573346179.py:269: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":4205.884258602,"data":"  dirs[f\"{c}|{kind}|{ell}|md\"] = (md / np.linalg.norm(md)).astype(np.float32)\n"}
+,{"stream_name":"stderr","time":4205.884264144,"data":"/tmp/ipykernel_16/2573346179.py:270: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":4205.884280215,"data":"  dirs[f\"{c}|{kind}|{ell}|lr\"] = (w / np.linalg.norm(w)).astype(np.float32)\n"}
+,{"stream_name":"stderr","time":4355.735575678,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/decomposition/_pca.py:789: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":4355.735657738,"data":"  self.explained_variance_ratio_ = self.explained_variance_ / total_var\n"}
+,{"stream_name":"stderr","time":4355.735668955,"data":"/tmp/ipykernel_16/2573346179.py:269: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":4355.735678245,"data":"  dirs[f\"{c}|{kind}|{ell}|md\"] = (md / np.linalg.norm(md)).astype(np.float32)\n"}
+,{"stream_name":"stderr","time":4355.735687285,"data":"/tmp/ipykernel_16/2573346179.py:270: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":4355.735696254,"data":"  dirs[f\"{c}|{kind}|{ell}|lr\"] = (w / np.linalg.norm(w)).astype(np.float32)\n"}
+,{"stream_name":"stderr","time":4355.735704748,"data":"\n"}
+,{"stream_name":"stderr","time":4355.735713194,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/decomposition/_pca.py:789: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":4355.735721708,"data":"  self.explained_variance_ratio_ = self.explained_variance_ / total_var\n"}
+,{"stream_name":"stderr","time":4355.735730868,"data":"/tmp/ipykernel_16/2573346179.py:269: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":4355.735739981,"data":"  dirs[f\"{c}|{kind}|{ell}|md\"] = (md / np.linalg.norm(md)).astype(np.float32)\n"}
+,{"stream_name":"stderr","time":4355.735748727,"data":"/tmp/ipykernel_16/2573346179.py:270: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":4355.735757348,"data":"  dirs[f\"{c}|{kind}|{ell}|lr\"] = (w / np.linalg.norm(w)).astype(np.float32)\n"}
+,{"stream_name":"stderr","time":4400.697297289,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/decomposition/_pca.py:789: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":4400.697347246,"data":"  self.explained_variance_ratio_ = self.explained_variance_ / total_var\n"}
+,{"stream_name":"stderr","time":4400.697355517,"data":"/tmp/ipykernel_16/2573346179.py:269: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":4400.697361581,"data":"  dirs[f\"{c}|{kind}|{ell}|md\"] = (md / np.linalg.norm(md)).astype(np.float32)\n"}
+,{"stream_name":"stderr","time":4400.697367702,"data":"/tmp/ipykernel_16/2573346179.py:270: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":4400.697373675,"data":"  dirs[f\"{c}|{kind}|{ell}|lr\"] = (w / np.linalg.norm(w)).astype(np.float32)\n"}
+,{"stream_name":"stderr","time":4400.697379726,"data":"\n"}
+,{"stream_name":"stderr","time":4400.699050875,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/decomposition/_pca.py:789: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":4400.69908393,"data":"  self.explained_variance_ratio_ = self.explained_variance_ / total_var\n"}
+,{"stream_name":"stderr","time":4400.699892582,"data":"/tmp/ipykernel_16/2573346179.py:269: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":4400.699898011,"data":"  dirs[f\"{c}|{kind}|{ell}|md\"] = (md / np.linalg.norm(md)).astype(np.float32)\n"}
+,{"stream_name":"stderr","time":4400.699902977,"data":"/tmp/ipykernel_16/2573346179.py:270: RuntimeWarning: invalid value encountered in divide\n"}
+,{"stream_name":"stderr","time":4400.699908099,"data":"  dirs[f\"{c}|{kind}|{ell}|lr\"] = (w / np.linalg.norm(w)).astype(np.float32)\n"}
+,{"stream_name":"stdout","time":4446.453300505,"data":"{\n"}
+,{"stream_name":"stdout","time":4446.453342836,"data":" \"tests\": {\n"}
+,{"stream_name":"stdout","time":4446.453348015,"data":"  \"D1_region\": {\n"}
+,{"stream_name":"stdout","time":4446.453352148,"data":"   \"per_cue\": {\n"}
+,{"stream_name":"stdout","time":4446.453369421,"data":"    \"walking\": {\n"}
+,{"stream_name":"stdout","time":4446.45337603,"data":"     \"point\": -0.025477164280845257,\n"}
+,{"stream_name":"stdout","time":4446.45338231,"data":"     \"lo\": -0.10796054561359789,\n"}
+,{"stream_name":"stdout","time":4446.453388452,"data":"     \"hi\": 0.059401542835873435\n"}
+,{"stream_name":"stdout","time":4446.45339425,"data":"    },\n"}
+,{"stream_name":"stdout","time":4446.45339921,"data":"    \"looking\": {\n"}
+,{"stream_name":"stdout","time":4446.453404347,"data":"     \"point\": 0.06351010101010102,\n"}
+,{"stream_name":"stdout","time":4446.453409392,"data":"     \"lo\": -0.046634950713056275,\n"}
+,{"stream_name":"stdout","time":4446.453414579,"data":"     \"hi\": 0.15321350150057408\n"}
+,{"stream_name":"stdout","time":4446.453424346,"data":"    },\n"}
+,{"stream_name":"stdout","time":4446.453427999,"data":"    \"crosswalk\": {\n"}
+,{"stream_name":"stdout","time":4446.453431481,"data":"     \"point\": -0.049225447754859514,\n"}
+,{"stream_name":"stdout","time":4446.453434985,"data":"     \"lo\": -0.09055434567056378,\n"}
+,{"stream_name":"stdout","time":4446.453438415,"data":"     \"hi\": -0.008995392679471808\n"}
+,{"stream_name":"stdout","time":4446.453441891,"data":"    },\n"}
+,{"stream_name":"stdout","time":4446.453445182,"data":"    \"signal\": {\n"}
+,{"stream_name":"stdout","time":4446.453448571,"data":"     \"point\": -0.0503608100876313,\n"}
+,{"stream_name":"stdout","time":4446.453452032,"data":"     \"lo\": -0.08229709527300651,\n"}
+,{"stream_name":"stdout","time":4446.453456333,"data":"     \"hi\": -0.019409471328597272\n"}
+,{"stream_name":"stdout","time":4446.453472692,"data":"    },\n"}
+,{"stream_name":"stdout","time":4446.453478423,"data":"    \"intersection\": {\n"}
+,{"stream_name":"stdout","time":4446.453483996,"data":"     \"point\": -0.05859837477128403,\n"}
+,{"stream_name":"stdout","time":4446.45349015,"data":"     \"lo\": -0.11583497971655866,\n"}
+,{"stream_name":"stdout","time":4446.453495403,"data":"     \"hi\": 0.01630684549848507\n"}
+,{"stream_name":"stdout","time":4446.453500473,"data":"    }\n"}
+,{"stream_name":"stdout","time":4446.45350539,"data":"   },\n"}
+,{"stream_name":"stdout","time":4446.453510325,"data":"   \"contrast\": 0.07174467923588616,\n"}
+,{"stream_name":"stdout","time":4446.453515403,"data":"   \"lo\": -0.02574639059116303,\n"}
+,{"stream_name":"stdout","time":4446.453520421,"data":"   \"hi\": 0.1531163215986682,\n"}
+,{"stream_name":"stdout","time":4446.453525394,"data":"   \"p_one_sided\": 0.08591408591408592,\n"}
+,{"stream_name":"stdout","time":4446.453530487,"data":"   \"p_holm\": 0.17182817182817184\n"}
+,{"stream_name":"stdout","time":4446.453550738,"data":"  },\n"}
+,{"stream_name":"stdout","time":4446.453554357,"data":"  \"D2_temporal_gain\": {\n"}
+,{"stream_name":"stdout","time":4446.453569714,"data":"   \"per_cue\": {\n"}
+,{"stream_name":"stdout","time":4446.453574947,"data":"    \"walking\": {\n"}
+,{"stream_name":"stdout","time":4446.453579614,"data":"     \"point\": -0.04950461397277499,\n"}
+,{"stream_name":"stdout","time":4446.453583984,"data":"     \"lo\": -0.09315488063972563,\n"}
+,{"stream_name":"stdout","time":4446.453588716,"data":"     \"hi\": 0.0006022284205043429\n"}
+,{"stream_name":"stdout","time":4446.453593701,"data":"    },\n"}
+,{"stream_name":"stdout","time":4446.453614058,"data":"    \"looking\": {\n"}
+,{"stream_name":"stdout","time":4446.453618597,"data":"     \"point\": 4.2939516623742934e-05,\n"}
+,{"stream_name":"stdout","time":4446.453622731,"data":"     \"lo\": -0.04884036407146345,\n"}
+,{"stream_name":"stdout","time":4446.45362677,"data":"     \"hi\": 0.057267106227595496\n"}
+,{"stream_name":"stdout","time":4446.453630868,"data":"    },\n"}
+,{"stream_name":"stdout","time":4446.453634745,"data":"    \"crosswalk\": {\n"}
+,{"stream_name":"stdout","time":4446.453638733,"data":"     \"point\": -0.008640585420771197,\n"}
+,{"stream_name":"stdout","time":4446.45364279,"data":"     \"lo\": -0.02591798680263202,\n"}
+,{"stream_name":"stdout","time":4446.453646709,"data":"     \"hi\": 0.007681984460778502\n"}
+,{"stream_name":"stdout","time":4446.453655523,"data":"    },\n"}
+,{"stream_name":"stdout","time":4446.453669689,"data":"    \"signal\": {\n"}
+,{"stream_name":"stdout","time":4446.453674755,"data":"     \"point\": -0.014861053899046234,\n"}
+,{"stream_name":"stdout","time":4446.453679489,"data":"     \"lo\": -0.03702912257346684,\n"}
+,{"stream_name":"stdout","time":4446.453684602,"data":"     \"hi\": 0.008081848655247243\n"}
+,{"stream_name":"stdout","time":4446.4536895,"data":"    },\n"}
+,{"stream_name":"stdout","time":4446.453694023,"data":"    \"intersection\": {\n"}
+,{"stream_name":"stdout","time":4446.453698242,"data":"     \"point\": 0.011381982563771431,\n"}
+,{"stream_name":"stdout","time":4446.45370231,"data":"     \"lo\": 0.0014067599504820354,\n"}
+,{"stream_name":"stdout","time":4446.45370645,"data":"     \"hi\": 0.019976524132979463\n"}
+,{"stream_name":"stdout","time":4446.453710585,"data":"    }\n"}
+,{"stream_name":"stdout","time":4446.453714483,"data":"   },\n"}
+,{"stream_name":"stdout","time":4446.45371839,"data":"   \"contrast\": -0.020690951642726958,\n"}
+,{"stream_name":"stdout","time":4446.45372254,"data":"   \"lo\": -0.05323918947917332,\n"}
+,{"stream_name":"stdout","time":4446.453726521,"data":"   \"hi\": 0.02633325548821557,\n"}
+,{"stream_name":"stdout","time":4446.453730638,"data":"   \"p_one_sided\": 0.8371628371628371,\n"}
+,{"stream_name":"stdout","time":4446.453734695,"data":"   \"p_holm\": 0.8371628371628371\n"}
+,{"stream_name":"stdout","time":4446.453738807,"data":"  }\n"}
+,{"stream_name":"stdout","time":4446.453742685,"data":" },\n"}
+,{"stream_name":"stdout","time":4446.453746626,"data":" \"D3_person_pool_peak_layer\": {\n"}
+,{"stream_name":"stdout","time":4446.453755544,"data":"  \"walking\": 17,\n"}
+,{"stream_name":"stdout","time":4446.45375947,"data":"  \"looking\": 25,\n"}
+,{"stream_name":"stdout","time":4446.453774711,"data":"  \"crosswalk\": 23,\n"}
+,{"stream_name":"stdout","time":4446.453779411,"data":"  \"signal\": 34,\n"}
+,{"stream_name":"stdout","time":4446.453784182,"data":"  \"intersection\": 1\n"}
+,{"stream_name":"stdout","time":4446.453789115,"data":" },\n"}
+,{"stream_name":"stdout","time":4446.453798993,"data":" \"native_val\": {\n"}
+,{"stream_name":"stdout","time":4446.453803277,"data":"  \"walking\": {\n"}
+,{"stream_name":"stdout","time":4446.453807198,"data":"   \"auc\": 0.6547465288989345,\n"}
+,{"stream_name":"stdout","time":4446.453811307,"data":"   \"lo\": 0.5527809349984594,\n"}
+,{"stream_name":"stdout","time":4446.453815356,"data":"   \"hi\": 0.7055264153741311\n"}
+,{"stream_name":"stdout","time":4446.45381943,"data":"  },\n"}
+,{"stream_name":"stdout","time":4446.453826559,"data":"  \"looking\": {\n"}
+,{"stream_name":"stdout","time":4446.453830717,"data":"   \"auc\": 0.5651515151515152,\n"}
+,{"stream_name":"stdout","time":4446.453853485,"data":"   \"lo\": 0.4964246836747063,\n"}
+,{"stream_name":"stdout","time":4446.453863756,"data":"   \"hi\": 0.6580487314486989\n"}
+,{"stream_name":"stdout","time":4446.453868553,"data":"  },\n"}
+,{"stream_name":"stdout","time":4446.453872559,"data":"  \"crosswalk\": {\n"}
+,{"stream_name":"stdout","time":4446.45387661,"data":"   \"auc\": 0.8009931245225363,\n"}
+,{"stream_name":"stdout","time":4446.453880668,"data":"   \"lo\": 0.7015491763565892,\n"}
+,{"stream_name":"stdout","time":4446.453884727,"data":"   \"hi\": 0.8835423650843315\n"}
+,{"stream_name":"stdout","time":4446.453888827,"data":"  },\n"}
+,{"stream_name":"stdout","time":4446.453892767,"data":"  \"signal\": {\n"}
+,{"stream_name":"stdout","time":4446.453896676,"data":"   \"auc\": 0.7910897049969897,\n"}
+,{"stream_name":"stdout","time":4446.453900943,"data":"   \"lo\": 0.7027088018204769,\n"}
+,{"stream_name":"stdout","time":4446.453905053,"data":"   \"hi\": 0.8805736255827779\n"}
+,{"stream_name":"stdout","time":4446.453909067,"data":"  },\n"}
+,{"stream_name":"stdout","time":4446.453913085,"data":"  \"intersection\": {\n"}
+,{"stream_name":"stdout","time":4446.453921739,"data":"   \"auc\": 0.8496125282531483,\n"}
+,{"stream_name":"stdout","time":4446.453937321,"data":"   \"lo\": 0.7767984777772404,\n"}
+,{"stream_name":"stdout","time":4446.45394248,"data":"   \"hi\": 0.909183578403294\n"}
+,{"stream_name":"stdout","time":4446.453947156,"data":"  }\n"}
+,{"stream_name":"stdout","time":4446.453951421,"data":" }\n"}
+,{"stream_name":"stdout","time":4446.453956115,"data":"}\n"}
+,{"stream_name":"stderr","time":4452.866890499,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":4452.866958135,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":4453.104900474,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":4453.104935019,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":4454.09980243,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":4454.197431936,"data":"[NbConvertApp] Writing 31045 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":4457.354438455,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":4458.150701347,"data":"[NbConvertApp] Writing 386084 bytes to __results__.html\n"}
+]

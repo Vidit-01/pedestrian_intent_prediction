@@ -1,0 +1,33 @@
+{
+ "source": "InternVL3-8B frozen PIE test analysis (study_8b/analysis_test.json); control_any not run (IV-11)",
+ "cue_flip": {
+  "sp1": {
+   "walking": {
+    "delta": 0.5296313066990987
+   },
+   "looking": {
+    "delta": 1.771007319928418
+   },
+   "intersection": {
+    "delta": 0.24502918031871834
+   },
+   "control_any": {
+    "delta": null
+   }
+  },
+  "sp0": {
+   "walking": {
+    "delta": 0.6675751959899661
+   },
+   "looking": {
+    "delta": 1.2659347529284206
+   },
+   "intersection": {
+    "delta": 0.149832667809742
+   },
+   "control_any": {
+    "delta": null
+   }
+  }
+ }
+}

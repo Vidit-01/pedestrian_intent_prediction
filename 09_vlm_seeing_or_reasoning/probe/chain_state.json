@@ -1,0 +1,34 @@
+{
+ "watch": {},
+ "done": [
+  "DATA_train",
+  "VAL",
+  "DATA_test",
+  "JAAD",
+  "CROPS_train",
+  "CROPS_test",
+  "TRAIN",
+  "JAADR",
+  "TEST"
+ ],
+ "verified": [
+  "train",
+  "test"
+ ],
+ "failed": [],
+ "pushed": [
+  "VAL",
+  "JAAD",
+  "DATA_test",
+  "DATA_train",
+  "CROPS_train",
+  "CROPS_test",
+  "TRAIN",
+  "TRAIN_v2(PR-10)",
+  "TEST",
+  "JAADR"
+ ],
+ "setup_train": "C:\\Users\\Siddhesh\\OneDrive\\Desktop\\Sweden\\VLM\\PID_vlm_audit\\pilot\\probe\\data_check\\pid-vlm-pilot-data-train\\pie_train\\setup_report.json",
+ "setup_test": "C:\\Users\\Siddhesh\\OneDrive\\Desktop\\Sweden\\VLM\\PID_vlm_audit\\pilot\\probe\\data_check\\pid-vlm-pilot-data-test\\pie_test\\setup_report.json",
+ "note_PR10": "TRAIN v1 deleted (pre-PR-10 code); JAAD v2 = part 1 (GPU1, 116 tracks); JAADR on rushabh26 deleted (0.33 GPU-h left), queued on sumeetnadkarni after TEST"
+}

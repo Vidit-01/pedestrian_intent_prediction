@@ -1,0 +1,405 @@
+{
+ "status": "FROZEN (user approval 10 Dec 2026)",
+ "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+ "revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+ "layers": [
+  4,
+  9,
+  14,
+  18,
+  23,
+  27,
+  32,
+  36
+ ],
+ "layer_convention": "1-based decoder-layer output, before final norm",
+ "T_groups": 8,
+ "d": 2048,
+ "answer_order": "YN",
+ "views": {
+  "walking": "person",
+  "looking": "person",
+  "crosswalk": "full",
+  "signal": "scene",
+  "intersection": "full"
+ },
+ "primary_cues": [
+  "walking",
+  "signal",
+  "crosswalk"
+ ],
+ "secondary_cues": [
+  "looking",
+  "intersection"
+ ],
+ "probe": {
+  "pipeline": "StandardScaler > PCA(256, fit on train folds) > L2 LogisticRegression(lbfgs, max_iter 5000)",
+  "C_grid": "np.logspace(-4, 2, 13)",
+  "cv": "GroupKFold(5) by clip on PIE train, mean fold AUC",
+  "threshold": 0.5,
+  "seed": 0
+ },
+ "feature_sets": {
+  "static": "mean over 8 groups (Q: vector)",
+  "temporal": "[mean; mean|g_t+1 - g_t|; g_8 - g_1] (ENC, VIS only)"
+ },
+ "box_baseline": {
+  "PIE": [
+   "G10",
+   "G6"
+  ],
+  "JAAD": [
+   "G6"
+  ],
+  "G10": [
+   "G_v0",
+   "G_v1",
+   "G_dv",
+   "G_v_mean",
+   "G_cx",
+   "G_cy",
+   "G_w",
+   "G_h",
+   "G_dcx",
+   "G_dh"
+  ],
+  "G6": [
+   "G_cx",
+   "G_cy",
+   "G_w",
+   "G_h",
+   "G_dcx",
+   "G_dh"
+  ]
+ },
+ "bootstrap": {
+  "B": 2000,
+  "unit": "clip",
+  "seed": 0,
+  "p": "(1 + #{d* <= 0}) / (B + 1)",
+  "multiplicity": "Holm within family"
+ },
+ "control_rule": "2 if p_signal > 0.5 else (1 if p_crosswalk > 0.5 else 0)",
+ "selected": {
+  "filled_at": "Stage 4 (val), before any test metric",
+  "primary": null,
+  "ENC_best": null,
+  "VIS_best": null,
+  "Q_best": null
+ },
+ "tolerances": {
+  "hook_vs_unhooked": 1e-06,
+  "hook_vs_cached": 0.02
+ },
+ "jaad_h3_control_primary": "2-level (3-level alongside)",
+ "pie_h3_control_primary": "3-level (2-level alongside)",
+ "selection": {
+  "status": "Stage 4 selection on PIE val (10 Dec 2026); no PIE test or JAAD probe metric computed",
+  "script": "probe/stage4_fit.py",
+  "script_sha256": "b96a55c69f6a76d08b9e2821d28376ac44387231ba9f09ed4749082d001a29df",
+  "results_sha256": "8c3d1298c5c351fae335e731fa72f69aa5b82925c5848e2d94f113d1fe5342ba",
+  "tie_rule": "higher val AUC; ties: earlier layer (ENC earliest), static before temporal, then ENC<VIS<Q",
+  "cues": {
+   "walking": {
+    "primary": {
+     "loc": "Q",
+     "layer": 27,
+     "fs": "static",
+     "C": 0.0031622776601683794,
+     "cv_auc": 0.8376923061903956,
+     "val_auc": 0.8547788182111721,
+     "val_brier": 0.14026412925945073,
+     "val_acc": 0.7949790794979079,
+     "val_yes_rate": 0.3054393305439331
+    },
+    "ENC_best": {
+     "loc": "ENC",
+     "layer": null,
+     "fs": "static",
+     "C": 0.0031622776601683794,
+     "cv_auc": 0.8272341404658221,
+     "val_auc": 0.7988375847594446,
+     "val_brier": 0.1594656271256753,
+     "val_acc": 0.7573221757322176,
+     "val_yes_rate": 0.20920502092050208
+    },
+    "VIS_best": {
+     "loc": "VIS",
+     "layer": 36,
+     "fs": "temporal",
+     "C": 0.001,
+     "cv_auc": 0.7885404093580627,
+     "val_auc": 0.8157087504036163,
+     "val_brier": 0.16103483920489414,
+     "val_acc": 0.7740585774058577,
+     "val_yes_rate": 0.24267782426778242
+    },
+    "Q_best": {
+     "loc": "Q",
+     "layer": 27,
+     "fs": "static",
+     "C": 0.0031622776601683794,
+     "cv_auc": 0.8376923061903956,
+     "val_auc": 0.8547788182111721,
+     "val_brier": 0.14026412925945073,
+     "val_acc": 0.7949790794979079,
+     "val_yes_rate": 0.3054393305439331
+    },
+    "model_sha256": {
+     "primary": "260bf0db6c4292c1445ed782eedac150f17ae945840a8b46d65f95017120ad6b",
+     "ENC_best": "07bce0891517b624d240640ae7e1cd41ca28526c4ff53f9a1279bcaa396b2617",
+     "VIS_best": "a95fb64c382c2061a52e55824a30aec958eecf5425831254ecc1def4aa3e8ce4",
+     "Q_best": "260bf0db6c4292c1445ed782eedac150f17ae945840a8b46d65f95017120ad6b",
+     "G10": "354b29b0931f1d2a063a1d2e636a95c821d79fad155eef9436aef718a4743963",
+     "primary+G10": "56d1cccdb34b69c1e14924efe70c87de229d0e3868e495a55a72a91ec257535f",
+     "G6": "76b53b79d2cdc60c9478c67fef4f1ea2baebd763837a2b39b85fdcd6cd2629f1",
+     "primary+G6": "d0d35f81f3833fade225d4c86e1d8b60951bdc6e1b2407c9b8b53ef068f25256"
+    },
+    "native_val_auc": 0.8027930255085566,
+    "box": {
+     "G10": {
+      "C": 10.0,
+      "cv_auc": 0.7004687237465703,
+      "val_auc": 0.7080238940910558,
+      "val_brier": 0.1876701109539789
+     },
+     "G6": {
+      "C": 100.0,
+      "cv_auc": 0.6616125466127488,
+      "val_auc": 0.7374071682273168,
+      "val_brier": 0.20064957916267112
+     },
+     "primary+G10": {
+      "C": 0.0031622776601683794,
+      "cv_auc": 0.847272031264116,
+      "val_auc": 0.8722957701000968,
+      "val_brier": 0.130241039126903
+     },
+     "primary+G6": {
+      "C": 0.0031622776601683794,
+      "cv_auc": 0.8383952394588752,
+      "val_auc": 0.8554246044559252,
+      "val_brier": 0.14000996250595152
+     }
+    },
+    "shuffled_primary_val_auc": 0.6834840167904424
+   },
+   "signal": {
+    "primary": {
+     "loc": "VIS",
+     "layer": 32,
+     "fs": "static",
+     "C": 0.0031622776601683794,
+     "cv_auc": 0.9119785197460661,
+     "val_auc": 0.8828266104756173,
+     "val_brier": 0.131307663202909,
+     "val_acc": 0.8326359832635983,
+     "val_yes_rate": 0.5899581589958159
+    },
+    "ENC_best": {
+     "loc": "ENC",
+     "layer": null,
+     "fs": "static",
+     "C": 0.01,
+     "cv_auc": 0.907406715644694,
+     "val_auc": 0.8504665863937387,
+     "val_brier": 0.15831550552646675,
+     "val_acc": 0.7866108786610879,
+     "val_yes_rate": 0.6276150627615062
+    },
+    "VIS_best": {
+     "loc": "VIS",
+     "layer": 32,
+     "fs": "static",
+     "C": 0.0031622776601683794,
+     "cv_auc": 0.9119785197460661,
+     "val_auc": 0.8828266104756173,
+     "val_brier": 0.131307663202909,
+     "val_acc": 0.8326359832635983,
+     "val_yes_rate": 0.5899581589958159
+    },
+    "Q_best": {
+     "loc": "Q",
+     "layer": 36,
+     "fs": "static",
+     "C": 0.01,
+     "cv_auc": 0.8983325639287377,
+     "val_auc": 0.8822998193859121,
+     "val_brier": 0.1384052902852405,
+     "val_acc": 0.8075313807531381,
+     "val_yes_rate": 0.5648535564853556
+    },
+    "model_sha256": {
+     "primary": "4c81eb6b9a2f9abaa15b9c4def6d5eb7ee8c83c7cc0e857b3aec74222a7f570c",
+     "ENC_best": "fae929889e2a11074372bd1973fccf53da68bfb22bb78fab9b2f063b4a08b950",
+     "VIS_best": "4c81eb6b9a2f9abaa15b9c4def6d5eb7ee8c83c7cc0e857b3aec74222a7f570c",
+     "Q_best": "e2f05baa01197a84f8a6e6226d086967ff949ed02ec033ab02170ba8f11f1a6e"
+    },
+    "native_val_auc": 0.8471553281155929,
+    "shuffled_primary_val_auc": 0.8332329921733894
+   },
+   "crosswalk": {
+    "primary": {
+     "loc": "VIS",
+     "layer": 36,
+     "fs": "static",
+     "C": 0.0031622776601683794,
+     "cv_auc": 0.9417088204496016,
+     "val_auc": 0.9401069518716577,
+     "val_brier": 0.11227565462319862,
+     "val_acc": 0.8410041841004184,
+     "val_yes_rate": 0.5355648535564853
+    },
+    "ENC_best": {
+     "loc": "ENC",
+     "layer": null,
+     "fs": "static",
+     "C": 0.0031622776601683794,
+     "cv_auc": 0.9436510617213051,
+     "val_auc": 0.9068754774637127,
+     "val_brier": 0.1479790439965185,
+     "val_acc": 0.7907949790794979,
+     "val_yes_rate": 0.502092050209205
+    },
+    "VIS_best": {
+     "loc": "VIS",
+     "layer": 36,
+     "fs": "static",
+     "C": 0.0031622776601683794,
+     "cv_auc": 0.9417088204496016,
+     "val_auc": 0.9401069518716577,
+     "val_brier": 0.11227565462319862,
+     "val_acc": 0.8410041841004184,
+     "val_yes_rate": 0.5355648535564853
+    },
+    "Q_best": {
+     "loc": "Q",
+     "layer": 32,
+     "fs": "static",
+     "C": 0.01,
+     "cv_auc": 0.9351400573124666,
+     "val_auc": 0.9133689839572192,
+     "val_brier": 0.11257001331643054,
+     "val_acc": 0.8410041841004184,
+     "val_yes_rate": 0.602510460251046
+    },
+    "model_sha256": {
+     "primary": "ab0b60146c6117c00b61f1bf07f4210128d99fc6333e9ca663449cc1632daf6b",
+     "ENC_best": "03aead2a4ce640868a33e3a2a4bb02dd916fd633be4bef406ac934437b1d5359",
+     "VIS_best": "ab0b60146c6117c00b61f1bf07f4210128d99fc6333e9ca663449cc1632daf6b",
+     "Q_best": "70912d85fbc01b77fa6ed2295f980b3496207a0ee5ef3dd4a12d1b4c72d419d4"
+    },
+    "native_val_auc": 0.8005347593582888,
+    "shuffled_primary_val_auc": 0.8777692895339955
+   },
+   "looking": {
+    "primary": {
+     "loc": "Q",
+     "layer": 36,
+     "fs": "static",
+     "C": 0.001,
+     "cv_auc": 0.7677589046300863,
+     "val_auc": 0.7462703962703963,
+     "val_brier": 0.1340891353188151,
+     "val_acc": 0.8200836820083682,
+     "val_yes_rate": 0.11297071129707113
+    },
+    "ENC_best": {
+     "loc": "ENC",
+     "layer": null,
+     "fs": "static",
+     "C": 0.001,
+     "cv_auc": 0.7170896732977547,
+     "val_auc": 0.7272727272727273,
+     "val_brier": 0.14183194192106843,
+     "val_acc": 0.8200836820083682,
+     "val_yes_rate": 0.10460251046025104
+    },
+    "VIS_best": {
+     "loc": "VIS",
+     "layer": 14,
+     "fs": "static",
+     "C": 0.001,
+     "cv_auc": 0.7193907241274393,
+     "val_auc": 0.7407925407925408,
+     "val_brier": 0.13497611014814112,
+     "val_acc": 0.8200836820083682,
+     "val_yes_rate": 0.10460251046025104
+    },
+    "Q_best": {
+     "loc": "Q",
+     "layer": 36,
+     "fs": "static",
+     "C": 0.001,
+     "cv_auc": 0.7677589046300863,
+     "val_auc": 0.7462703962703963,
+     "val_brier": 0.1340891353188151,
+     "val_acc": 0.8200836820083682,
+     "val_yes_rate": 0.11297071129707113
+    },
+    "model_sha256": {
+     "primary": "eb9f7fa336197f23fa20fd4158f9bd7095415de1fcac52bf65876988ef1e1ca2",
+     "ENC_best": "4ba4aa8605ec27ded937f737071bec4390c1d132d0443e735d72c169d355f927",
+     "VIS_best": "a7ebeebae8dfe5c0b60f0f2b55dea828dcbcb240c1cdf79f6191919e9ccb16c0",
+     "Q_best": "eb9f7fa336197f23fa20fd4158f9bd7095415de1fcac52bf65876988ef1e1ca2"
+    },
+    "native_val_auc": 0.7031468531468532,
+    "shuffled_primary_val_auc": 0.5687645687645688
+   },
+   "intersection": {
+    "primary": {
+     "loc": "Q",
+     "layer": 36,
+     "fs": "static",
+     "C": 0.01,
+     "cv_auc": 0.8989026734806125,
+     "val_auc": 0.8641427187600905,
+     "val_brier": 0.14235216952345775,
+     "val_acc": 0.8075313807531381,
+     "val_yes_rate": 0.6485355648535565
+    },
+    "ENC_best": {
+     "loc": "ENC",
+     "layer": null,
+     "fs": "temporal",
+     "C": 0.01,
+     "cv_auc": 0.907623949408228,
+     "val_auc": 0.8426703261220535,
+     "val_brier": 0.17462532053767538,
+     "val_acc": 0.7489539748953975,
+     "val_yes_rate": 0.5815899581589958
+    },
+    "VIS_best": {
+     "loc": "VIS",
+     "layer": 14,
+     "fs": "temporal",
+     "C": 0.0031622776601683794,
+     "cv_auc": 0.9155808361055753,
+     "val_auc": 0.8584113658379077,
+     "val_brier": 0.1583186324571723,
+     "val_acc": 0.7824267782426778,
+     "val_yes_rate": 0.5899581589958159
+    },
+    "Q_best": {
+     "loc": "Q",
+     "layer": 36,
+     "fs": "static",
+     "C": 0.01,
+     "cv_auc": 0.8989026734806125,
+     "val_auc": 0.8641427187600905,
+     "val_brier": 0.14235216952345775,
+     "val_acc": 0.8075313807531381,
+     "val_yes_rate": 0.6485355648535565
+    },
+    "model_sha256": {
+     "primary": "e5ba51c11c09b04fb14aa296529be650445cc4a70d2617c6ce7fa865dd7a4927",
+     "ENC_best": "6fc3887d9a50ad6a155655cc7be77673d2cf5015c0801f84e0e06a51b441f172",
+     "VIS_best": "00dc4f15d0c4b17431f99dd7e9721b90043601f00d8e8a8e61419f8480a736b6",
+     "Q_best": "e5ba51c11c09b04fb14aa296529be650445cc4a70d2617c6ce7fa865dd7a4927"
+    },
+    "native_val_auc": 0.8496932515337423,
+    "shuffled_primary_val_auc": 0.8513884404262189
+   }
+  }
+ }
+}

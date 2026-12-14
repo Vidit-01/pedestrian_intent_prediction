@@ -1,0 +1,147 @@
+{
+ "run": "PM",
+ "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+ "revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+ "layers": [
+  4,
+  9,
+  14,
+  18,
+  23,
+  27,
+  32,
+  36
+ ],
+ "smoke": false,
+ "n_passes": 6048,
+ "expected": 6048,
+ "n_missing": 0,
+ "n_oom_skipped": 0,
+ "n_nan_logits": 0,
+ "n_retry": 32,
+ "n_feat_nonfinite": 0,
+ "secs_by_view": {
+  "full": 5.863,
+  "person": 0.523,
+  "scene": 3.264
+ },
+ "n_tok_by_view": {
+  "full": {
+   "mean": 2752.0,
+   "min": 2749.0,
+   "max": 2758.0
+  },
+  "person": {
+   "mean": 437.2,
+   "min": 150.0,
+   "max": 828.0
+  },
+  "scene": {
+   "mean": 1653.0,
+   "min": 829.0,
+   "max": 4477.0
+  }
+ },
+ "grid_by_view": {
+  "full": [
+   [
+    8,
+    28,
+    48
+   ]
+  ],
+  "person": [
+   [
+    8,
+    24,
+    2
+   ],
+   [
+    8,
+    24,
+    4
+   ],
+   [
+    8,
+    24,
+    6
+   ],
+   [
+    8,
+    24,
+    8
+   ],
+   [
+    8,
+    24,
+    10
+   ]
+  ],
+  "scene": [
+   [
+    8,
+    48,
+    8
+   ],
+   [
+    8,
+    48,
+    10
+   ],
+   [
+    8,
+    48,
+    12
+   ],
+   [
+    8,
+    48,
+    14
+   ],
+   [
+    8,
+    48,
+    16
+   ]
+  ]
+ },
+ "T_by_view": {
+  "full": [
+   8
+  ],
+  "person": [
+   8
+  ],
+  "scene": [
+   8
+  ]
+ },
+ "vis_start": [
+  23
+ ],
+ "feat_mb_per_pass": {
+  "q_only": 0.0328,
+  "vis": 0.3277
+ },
+ "feat_mb_total": 645.05,
+ "max_d_hook": 0.0,
+ "max_d_cached": 0.020078659057617188,
+ "d_cached_by_view": {
+  "full": 0.020078659057617188,
+  "person": 0.015050888061523438,
+  "scene": 0.010900497436523438
+ },
+ "determinism": {
+  "n": 0,
+  "max_ds": null,
+  "Q": null,
+  "ENC": null,
+  "VIS": null
+ },
+ "qindep": {
+  "n": 0,
+  "max_abs_ENC": null,
+  "max_abs_VIS": null
+ },
+ "kernel_hours": 3.808339160415861
+}

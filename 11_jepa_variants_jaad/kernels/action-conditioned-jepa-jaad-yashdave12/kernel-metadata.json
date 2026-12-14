@@ -1,0 +1,18 @@
+{
+ "id": "yashdave12/action-conditioned-jepa-jaad",
+ "title": "action-conditioned-jepa-jaad",
+ "code_file": "action-conditioned-jepa-jaad.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": true,
+ "enable_gpu": true,
+ "enable_internet": true,
+ "dataset_sources": [
+  "yashdave12/jaad-pedestrian-crossing",
+  "yashdave12/jaad-tracks-manifest-act"
+ ],
+ "kernel_sources": [],
+ "competition_sources": [],
+ "model_sources": [],
+ "machine_shape": "NvidiaTeslaT4"
+}

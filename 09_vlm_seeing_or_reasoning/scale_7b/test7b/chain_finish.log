@@ -1,0 +1,9 @@
+2026-12-09 20:53:35 T7_R0 missing keys 710
+2026-12-09 20:53:38 push T7_R0 ('--keys', 'C:\\Users\\Siddhesh\\OneDrive\\Desktop\\Sweden\\VLM\\PID_vlm_audit\\pilot\\scale_7b\\test7b\\outputs\\t7_r0\\missing_keys.json', '--tag', 'T7_R0r') siddheshnadkarni 1.85 0 3c945e33306a5ad9833bfb', 'source_sha256': '5c9e2a6db18de850968620b74d0b15d44becf72ab64a900a9f2b8f7f2f5d8845', 'cap_h': 1.85, 'user': 'siddheshnadkarni'}
+wrote C:\Users\Siddhesh\OneDrive\Desktop\Sweden\VLM\PID_vlm_audit\pilot\scale_7b\test7b\kernels\pid-vlm-7b-t7-r0r-siddheshnadkarni notebook MB 0.05
+2026-12-09 23:03:41 perception 0 2776 R4 jobs -> C:\Users\Siddhesh\OneDrive\Desktop\Sweden\VLM\PID_vlm_audit\pilot\scale_7b\val_rushabh\study7b\jobs\jobs_D5_test.jsonl
+2026-12-09 23:03:44 push T7_D5 () rushabh26 1.2 0 13fb82f44cb64aa1d8696e04ac8480ca6f9448', 'source_sha256': '689424ed02c4a9ebda0d30273263fd0827db03d77c5dc7c785a7bb2232c02642', 'cap_h': 1.2, 'user': 'rushabh26'}
+wrote C:\Users\Siddhesh\OneDrive\Desktop\Sweden\VLM\PID_vlm_audit\pilot\scale_7b\test7b\kernels\pid-vlm-7b-t7-d5-rushabh26 notebook MB 0.09
+2026-12-09 23:18:53 T7_R0r has status "kernelworkerstatus.complete" downloaded ['config.yaml', 'determinism.json', 'missing_keys.json', 'pid-vlm-7b-t7-r0r.log', 'prompt_example.json', 'run_log.txt', 'scores_T7_R0r.jsonl', 'scores_T7_R0r.parquet', 'summary.json']
+2026-12-09 23:29:07 T7_D5 has status "kernelworkerstatus.complete" downloaded ['config.yaml', 'determinism.json', 'missing_keys.json', 'pid-vlm-7b-t7-d5.log', 'prompt_example.json', 'run_log.txt', 'scores_T7_D5.jsonl', 'scores_T7_D5.parquet', 'summary.json']
+2026-12-09 23:29:07 chain finished

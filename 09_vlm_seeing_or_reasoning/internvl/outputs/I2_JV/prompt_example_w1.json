@@ -1,0 +1,12 @@
+{
+ "chat": "<|im_start|>system\nYou are the perception module of a car with a front-facing camera.<|im_end|>\n<|im_start|>user\nA pedestrian is visible from the car's front camera. What is known about the pedestrian and the place:\nThe pedestrian is walking. At some point the pedestrian looks towards the car. The pedestrian is at a road intersection. There is no marked crosswalk, pedestrian-crossing sign, traffic light or stop sign here.\nWill this pedestrian start crossing the road in front of the car within the next 2 seconds?\nOptions: No / Yes. Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+ "n_tok": 120,
+ "token_ids": {
+  "Yes": [
+   9454
+  ],
+  "No": [
+   2753
+  ]
+ }
+}

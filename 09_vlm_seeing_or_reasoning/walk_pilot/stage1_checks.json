@@ -1,0 +1,261 @@
+{
+ "replay_10tracks": {
+  "n_jobs": 20,
+  "max_abs_ds": 0.0054798126220703125,
+  "pass_": false
+ },
+ "replay_all20": {
+  "n_jobs": 40,
+  "max_abs_ds": 0.009687423706054688
+ },
+ "check1_unhooked_equality": {
+  "max_abs_ds": 0.0,
+  "pass_": true,
+  "read_vs_read2_s": 0.0,
+  "read_vs_read2_siteA_max": 0.0
+ },
+ "check2_zero_write": {
+  "max_abs_ds": 0.0,
+  "max_final_state_diff": 0.0,
+  "layers_covered": {
+   "4": 8,
+   "10": 8,
+   "16": 6,
+   "22": 6,
+   "28": 6,
+   "34": 6
+  },
+  "pass_": true
+ },
+ "replay_noise_final_state": {
+  "max": 0.0,
+  "mean": 0.0
+ },
+ "check3_write_accuracy": {
+  "4": {
+   "n": 80,
+   "n_pass": 80,
+   "max_err": 0.0004147329482002693,
+   "max_err_over_tol": 0.04553316603270746,
+   "std": 0.6917552986296578,
+   "pass_": true
+  },
+  "10": {
+   "n": 80,
+   "n_pass": 80,
+   "max_err": 0.00022459144967856837,
+   "max_err_over_tol": 0.022432737365196596,
+   "std": 0.5949373256720907,
+   "pass_": true
+  },
+  "16": {
+   "n": 80,
+   "n_pass": 80,
+   "max_err": 0.00028857538477988776,
+   "max_err_over_tol": 0.03658306955625743,
+   "std": 0.6398929054476461,
+   "pass_": true
+  },
+  "22": {
+   "n": 80,
+   "n_pass": 80,
+   "max_err": 0.0003043071316242152,
+   "max_err_over_tol": 0.017050629468580627,
+   "std": 0.6143948689983845,
+   "pass_": true
+  },
+  "28": {
+   "n": 80,
+   "n_pass": 80,
+   "max_err": 0.00031125507098750393,
+   "max_err_over_tol": 0.028455049760778145,
+   "std": 0.821070552256283,
+   "pass_": true
+  },
+  "34": {
+   "n": 80,
+   "n_pass": 80,
+   "max_err": 0.0007043035493614624,
+   "max_err_over_tol": 0.01122092917391135,
+   "std": 1.007438674734664,
+   "pass_": true
+  }
+ },
+ "check4_propagation": {
+  "4": {
+   "tracks_reaching_rep0": 20,
+   "tracks_reaching_rep1": 20,
+   "of": 20,
+   "dfinal_median": 0.616884708404541,
+   "dfinal_min": 0.47869062423706055,
+   "replay_noise_max": 0.0,
+   "rep0_vs_rep1_max_abs_ds": 0.0,
+   "abs_ds_median": 0.0014057159423828125,
+   "abs_ds_max": 0.0052318572998046875,
+   "delta_norm_median": 0.6917552947998047,
+   "pass_": true
+  },
+  "10": {
+   "tracks_reaching_rep0": 20,
+   "tracks_reaching_rep1": 20,
+   "of": 20,
+   "dfinal_median": 0.6350787580013275,
+   "dfinal_min": 0.4324949383735657,
+   "replay_noise_max": 0.0,
+   "rep0_vs_rep1_max_abs_ds": 0.0,
+   "abs_ds_median": 0.0017576217651367188,
+   "abs_ds_max": 0.0052890777587890625,
+   "delta_norm_median": 0.5949373245239258,
+   "pass_": true
+  },
+  "16": {
+   "tracks_reaching_rep0": 20,
+   "tracks_reaching_rep1": 20,
+   "of": 20,
+   "dfinal_median": 0.6090990602970123,
+   "dfinal_min": 0.41452547907829285,
+   "replay_noise_max": 0.0,
+   "rep0_vs_rep1_max_abs_ds": 0.0,
+   "abs_ds_median": 0.0011444091796875,
+   "abs_ds_max": 0.00547027587890625,
+   "delta_norm_median": 0.6398928761482239,
+   "pass_": true
+  },
+  "22": {
+   "tracks_reaching_rep0": 20,
+   "tracks_reaching_rep1": 20,
+   "of": 20,
+   "dfinal_median": 0.5428370535373688,
+   "dfinal_min": 0.3417230248451233,
+   "replay_noise_max": 0.0,
+   "rep0_vs_rep1_max_abs_ds": 0.0,
+   "abs_ds_median": 0.001438140869140625,
+   "abs_ds_max": 0.00547027587890625,
+   "delta_norm_median": 0.6143948435783386,
+   "pass_": true
+  },
+  "28": {
+   "tracks_reaching_rep0": 20,
+   "tracks_reaching_rep1": 20,
+   "of": 20,
+   "dfinal_median": 0.460289791226387,
+   "dfinal_min": 0.29063084721565247,
+   "replay_noise_max": 0.0,
+   "rep0_vs_rep1_max_abs_ds": 0.0,
+   "abs_ds_median": 0.0011205673217773438,
+   "abs_ds_max": 0.005344390869140625,
+   "delta_norm_median": 0.8210705518722534,
+   "pass_": true
+  },
+  "34": {
+   "tracks_reaching_rep0": 20,
+   "tracks_reaching_rep1": 20,
+   "of": 20,
+   "dfinal_median": 0.10619565844535828,
+   "dfinal_min": 0.06362492591142654,
+   "replay_noise_max": 0.0,
+   "rep0_vs_rep1_max_abs_ds": 0.0,
+   "abs_ds_median": 0.000301361083984375,
+   "abs_ds_max": 0.002323150634765625,
+   "delta_norm_median": 1.0074386596679688,
+   "pass_": true
+  }
+ },
+ "surviving_site_A_layers": [
+  4,
+  10,
+  16,
+  22,
+  28,
+  34
+ ],
+ "extraction": {
+  "n_passes": 1686,
+  "expected": 1686,
+  "missing": 0,
+  "n_nan_final": 0,
+  "n_retry_fp32_vision": 2,
+  "nonfinite_feature_values": 0,
+  "feature_shape": [
+   1686,
+   2048
+  ]
+ },
+ "check6_token_counts": {
+  "tercile0": {
+   "n": 138,
+   "min": 72.0,
+   "p10": 94.4,
+   "median": 104.0,
+   "p90": 113.19999999999999,
+   "max": 128.0
+  },
+  "tercile1": {
+   "n": 224,
+   "min": 64.0,
+   "p10": 104.0,
+   "median": 112.0,
+   "p90": 135.0,
+   "max": 160.0
+  },
+  "tercile2": {
+   "n": 481,
+   "min": 80.0,
+   "p10": 119.0,
+   "median": 163.0,
+   "p90": 234.0,
+   "max": 352.0
+  },
+  "empty_group_any_track": 0,
+  "video_tokens_per_pass": 2688
+ },
+ "check7_determinism": {
+  "max_abs_ds": 0.0103302001953125,
+  "max_abs_dA": 0.12941265106201172,
+  "max_abs_dB": 0.5
+ },
+ "check7_nan": {
+  "extraction_final": 0,
+  "val_checks": 0
+ },
+ "throughput": {
+  "secs_per_read_pass": 5.839339125764469,
+  "secs_per_write_pass": 5.815361759066581,
+  "gpus": 2,
+  "stage3_distinct_passes": 13488,
+  "stage3_projected_session_hours": 10.939028628932105,
+  "note": "forward time only; frame decoding and processor time add on top (see wall clock in run_log)"
+ },
+ "template": {
+  "video_pos": [
+   23,
+   2710
+  ],
+  "n_video_tok": 2688,
+  "question_first_tok": 2722,
+  "n_tok": 2758,
+  "grid": {
+   "T": 8,
+   "H": 28,
+   "W": 48,
+   "Hm": 14,
+   "Wm": 24,
+   "patch": 14,
+   "merge": 2,
+   "temporal_patch": 2,
+   "cell_px": 28,
+   "resized_hw": [
+    392,
+    672
+   ],
+   "canvas_hw": [
+    378,
+    672
+   ],
+   "sy": 1.037037037037037,
+   "sx": 1.0
+  },
+  "video_before_question": true,
+  "text_after_video": "<|vision_end|>The pedestrian of interest is marked with a red box.\nWill this pedestrian start crossing the road in front of the car within the next 2 seconds?\nOptions: Yes / No. Answer with one word.<|im_end|>\n<|im_start|>assistant\n"
+ }
+}

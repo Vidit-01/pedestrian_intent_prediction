@@ -1,0 +1,17 @@
+{
+ "id": "siddheshnadkarni242/walk-pilot-s1-run",
+ "title": "walk-pilot-s1-run",
+ "code_file": "walk-pilot-s1-run.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": true,
+ "enable_gpu": true,
+ "enable_internet": true,
+ "dataset_sources": [
+  "siddheshnadkarni242/walk-pilot-s1"
+ ],
+ "kernel_sources": [],
+ "competition_sources": [],
+ "model_sources": [],
+ "machine_shape": "NvidiaTeslaT4"
+}

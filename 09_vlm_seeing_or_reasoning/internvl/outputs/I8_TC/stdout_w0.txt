@@ -1,0 +1,99 @@
+[w0] I8_TC: 16656/16656 jobs, 694 peds; conds {'R2': 16656}; views {None: 16656}; GPUs ['GPU-3c54cb1f-a4e1-6ede-ff60-e222b16b22e6', 'GPU-c1ada888-f92b-f43e-f77c-f919789315d4']
+[w0] torch 2.11.0+cu130 transformers 4.51.3
+A new version of the following files was downloaded from https://huggingface.co/OpenGVLab/InternVL3-8B:
+- modeling_internvl_chat.py
+- conversation.py
+- modeling_intern_vit.py
+. Make sure to double-check they do not contain any added malicious code. To avoid downloading new versions of the code file, you can pin a revision.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797086800.783674     241 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+FlashAttention2 is not installed.
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:06<00:20,  6.86s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:15<00:15,  7.94s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:28<00:10, 10.19s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:33<00:00,  8.14s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:33<00:00,  8.35s/it]
+[w0] loaded; params by device {'cuda:0': 469, 'cuda:1': 216} template internvl2_5 num_image_token 256
+[w0] 16656 jobs to score, 0 already done
+[w0] 0/16656 0.0 min s=1.017 mass=0.984 top='Yes' 0.17s/pass
+[w0] 200/16656 0.6 min s=-1.413 mass=0.993 top='No' 0.21s/pass
+[w0] 400/16656 1.2 min s=0.015 mass=0.981 top='Yes' 0.21s/pass
+[w0] 600/16656 1.8 min s=-0.477 mass=0.991 top='No' 0.23s/pass
+[w0] 800/16656 2.6 min s=-0.498 mass=0.988 top='No' 0.14s/pass
+[w0] 1000/16656 3.3 min s=0.313 mass=0.983 top='Yes' 0.15s/pass
+[w0] 1200/16656 3.9 min s=0.266 mass=0.979 top='Yes' 0.23s/pass
+[w0] 1400/16656 4.6 min s=-1.413 mass=0.993 top='No' 0.23s/pass
+[w0] 1600/16656 5.3 min s=0.015 mass=0.981 top='Yes' 0.23s/pass
+[w0] 1800/16656 6.0 min s=0.266 mass=0.979 top='Yes' 0.23s/pass
+[w0] 2000/16656 6.6 min s=-1.413 mass=0.993 top='No' 0.23s/pass
+[w0] 2200/16656 7.3 min s=-2.267 mass=0.992 top='No' 0.23s/pass
+[w0] 2400/16656 8.0 min s=-2.365 mass=0.989 top='No' 0.15s/pass
+[w0] 2600/16656 8.7 min s=0.383 mass=0.988 top='Yes' 0.23s/pass
+[w0] 2800/16656 9.3 min s=-1.416 mass=0.989 top='No' 0.15s/pass
+[w0] 3000/16656 10.0 min s=-2.365 mass=0.989 top='No' 0.15s/pass
+[w0] 3200/16656 10.7 min s=-1.413 mass=0.993 top='No' 0.23s/pass
+[w0] 3400/16656 11.3 min s=-0.498 mass=0.988 top='No' 0.15s/pass
+[w0] 3600/16656 12.0 min s=0.266 mass=0.979 top='Yes' 0.23s/pass
+[w0] 3800/16656 12.7 min s=-1.416 mass=0.989 top='No' 0.15s/pass
+[w0] 4000/16656 13.4 min s=0.014 mass=0.983 top='Yes' 0.23s/pass
+[w0] 4200/16656 14.1 min s=-1.443 mass=0.986 top='No' 0.15s/pass
+[w0] 4400/16656 14.8 min s=-1.413 mass=0.993 top='No' 0.22s/pass
+[w0] 4600/16656 15.4 min s=-1.416 mass=0.989 top='No' 0.15s/pass
+[w0] 4800/16656 16.1 min s=-1.202 mass=0.991 top='No' 0.23s/pass
+[w0] 5000/16656 16.9 min s=0.266 mass=0.979 top='Yes' 0.23s/pass
+[w0] 5200/16656 17.6 min s=-1.416 mass=0.989 top='No' 0.15s/pass
+[w0] 5400/16656 18.3 min s=0.266 mass=0.979 top='Yes' 0.23s/pass
+[w0] 5600/16656 19.0 min s=-2.365 mass=0.989 top='No' 0.15s/pass
+[w0] 5800/16656 19.7 min s=-1.416 mass=0.989 top='No' 0.15s/pass
+[w0] 6000/16656 20.4 min s=0.266 mass=0.979 top='Yes' 0.22s/pass
+[w0] 6200/16656 21.1 min s=-2.365 mass=0.989 top='No' 0.15s/pass
+[w0] 6400/16656 21.8 min s=-0.498 mass=0.988 top='No' 0.15s/pass
+[w0] 6600/16656 22.5 min s=0.414 mass=0.977 top='Yes' 0.15s/pass
+[w0] 6800/16656 23.1 min s=-0.726 mass=0.992 top='No' 0.23s/pass
+[w0] 7000/16656 23.8 min s=-1.416 mass=0.989 top='No' 0.15s/pass
+[w0] 7200/16656 24.4 min s=-2.267 mass=0.992 top='No' 0.23s/pass
+[w0] 7400/16656 25.2 min s=0.148 mass=0.991 top='Yes' 0.23s/pass
+[w0] 7600/16656 25.8 min s=-0.498 mass=0.988 top='No' 0.15s/pass
+[w0] 7800/16656 26.5 min s=-2.365 mass=0.989 top='No' 0.15s/pass
+[w0] 8000/16656 27.2 min s=-1.413 mass=0.993 top='No' 0.23s/pass
+[w0] 8200/16656 27.9 min s=-0.041 mass=0.986 top='No' 0.14s/pass
+[w0] 8400/16656 28.5 min s=-1.443 mass=0.986 top='No' 0.15s/pass
+[w0] 8600/16656 29.2 min s=-1.413 mass=0.993 top='No' 0.22s/pass
+[w0] 8800/16656 29.9 min s=-0.498 mass=0.988 top='No' 0.15s/pass
+[w0] 9000/16656 30.6 min s=0.266 mass=0.979 top='Yes' 0.23s/pass
+[w0] 9200/16656 31.3 min s=-1.413 mass=0.993 top='No' 0.23s/pass
+[w0] 9400/16656 32.0 min s=0.313 mass=0.983 top='Yes' 0.15s/pass
+[w0] 9600/16656 32.6 min s=-2.365 mass=0.989 top='No' 0.15s/pass
+[w0] 9800/16656 33.3 min s=-2.365 mass=0.989 top='No' 0.15s/pass
+[w0] 10000/16656 34.0 min s=0.015 mass=0.981 top='Yes' 0.24s/pass
+[w0] 10200/16656 34.7 min s=-2.365 mass=0.989 top='No' 0.15s/pass
+[w0] 10400/16656 35.4 min s=-0.726 mass=0.992 top='No' 0.23s/pass
+[w0] 10600/16656 36.0 min s=-0.041 mass=0.986 top='No' 0.15s/pass
+[w0] 10800/16656 36.7 min s=0.266 mass=0.979 top='Yes' 0.23s/pass
+[w0] 11000/16656 37.3 min s=-0.726 mass=0.992 top='No' 0.24s/pass
+[w0] 11200/16656 38.1 min s=-2.923 mass=0.994 top='No' 0.24s/pass
+[w0] 11400/16656 38.8 min s=-2.365 mass=0.989 top='No' 0.15s/pass
+[w0] 11600/16656 39.4 min s=0.148 mass=0.991 top='Yes' 0.22s/pass
+[w0] 11800/16656 40.1 min s=-0.498 mass=0.988 top='No' 0.15s/pass
+[w0] 12000/16656 40.8 min s=-2.365 mass=0.989 top='No' 0.15s/pass
+[w0] 12200/16656 41.6 min s=-0.726 mass=0.992 top='No' 0.22s/pass
+[w0] 12400/16656 42.3 min s=-0.498 mass=0.988 top='No' 0.15s/pass
+[w0] 12600/16656 42.9 min s=-1.443 mass=0.986 top='No' 0.15s/pass
+[w0] 12800/16656 43.6 min s=-2.365 mass=0.989 top='No' 0.15s/pass
+[w0] 13000/16656 44.3 min s=-0.726 mass=0.992 top='No' 0.23s/pass
+[w0] 13200/16656 45.0 min s=-2.365 mass=0.989 top='No' 0.15s/pass
+[w0] 13400/16656 45.7 min s=-2.923 mass=0.994 top='No' 0.23s/pass
+[w0] 13600/16656 46.4 min s=-0.498 mass=0.988 top='No' 0.15s/pass
+[w0] 13800/16656 47.1 min s=1.037 mass=0.990 top='Yes' 0.22s/pass
+[w0] 14000/16656 47.8 min s=-2.365 mass=0.989 top='No' 0.15s/pass
+[w0] 14200/16656 48.5 min s=-2.267 mass=0.992 top='No' 0.22s/pass
+[w0] 14400/16656 49.3 min s=-1.443 mass=0.986 top='No' 0.15s/pass
+[w0] 14600/16656 49.9 min s=-0.726 mass=0.992 top='No' 0.23s/pass
+[w0] 14800/16656 50.6 min s=-2.923 mass=0.994 top='No' 0.23s/pass
+[w0] 15000/16656 51.3 min s=0.939 mass=0.991 top='Yes' 0.23s/pass
+[w0] 15200/16656 52.0 min s=0.313 mass=0.983 top='Yes' 0.15s/pass
+[w0] 15400/16656 52.7 min s=-0.498 mass=0.988 top='No' 0.15s/pass
+[w0] 15600/16656 53.4 min s=0.266 mass=0.979 top='Yes' 0.23s/pass
+[w0] 15800/16656 54.0 min s=-1.413 mass=0.993 top='No' 0.24s/pass
+[w0] 16000/16656 54.7 min s=0.313 mass=0.983 top='Yes' 0.15s/pass
+[w0] 16200/16656 55.4 min s=-2.365 mass=0.989 top='No' 0.15s/pass
+[w0] 16400/16656 56.1 min s=0.414 mass=0.977 top='Yes' 0.15s/pass
+[w0] 16600/16656 56.7 min s=-1.416 mass=0.989 top='No' 0.15s/pass
+[w0] determinism max |ds| = 0.0
+[w0] DONE

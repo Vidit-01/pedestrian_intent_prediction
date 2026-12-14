@@ -1,0 +1,25 @@
+2026-12-09 22:35:28 T7_R0r  "kernelworkerstatus.complete" downloaded ['config.yaml', 'determinism.json', 'missing_keys.json', 'pid-vlm-7b-t7-r0r.log', 'prompt_example.json', 'run_log.txt', 'scores_T7_R0r.jsonl', 'scores_T7_R0r.parquet', 'summary.json']
+2026-12-09 23:05:54 T7_D3c  "kernelworkerstatus.complete" downloaded ['config.yaml', 'determinism.json', 'missing_keys.json', 'pid-vlm-7b-t7-d3c.log', 'prompt_example.json', 'run_log.txt', 'scores_T7_D3c.jsonl', 'scores_T7_D3c.parquet', 'summary.json']
+2026-12-09 23:05:55 run analysis.py ['perception', '--study'] 0 2776 R4 jobs -> C:\Users\Siddhesh\OneDrive\Desktop\Sweden\VLM\PID_vlm_audit\pilot\scale_7b\val_rushabh\study7b\jobs\jobs_D5_test.jsonl
+2026-12-09 23:05:59 run build_test7b.py ['--run', 'T7_D5'] 0 13fb82f44cb64aa1d8696e04ac8480ca6f9448', 'source_sha256': '689424ed02c4a9ebda0d30273263fd0827db03d77c5dc7c785a7bb2232c02642', 'cap_h': 1.2, 'user': 'rushabh26'}
+wrote C:\Users\Siddhesh\OneDrive\Desktop\Sweden\VLM\PID_vlm_audit\pilot\scale_7b\test7b\kernels\pid-vlm-7b-t7-d5-rushabh26 notebook MB 0.09
+2026-12-09 23:26:27 T7_D5  "kernelworkerstatus.complete" downloaded ['config.yaml', 'determinism.json', 'missing_keys.json', 'pid-vlm-7b-t7-d5.log', 'prompt_example.json', 'run_log.txt', 'scores_T7_D5.jsonl', 'scores_T7_D5.parquet', 'summary.json']
+2026-12-10 08:59:44 J7a  "kernelworkerstatus.complete" downloaded ['config.yaml', 'determinism.json', 'missing_keys.json', 'pid-vlm-7b-jaad-j7a.log', 'prompt_example.json', 'run_log.txt', 'scores_J7a.jsonl', 'scores_J7a.parquet', 'summary.json']
+2026-12-10 09:00:05 run build_jaad7b.py ['--run', 'J7c'] 0 bs/jobs_JPM_test.jsonl'], 'n': 7360, 'n_peds': 307, 'sha256': '81b03ebeab0eb51db6868866fbc3c7ac6342b42ffb4a897f2b8ffb3d598a0871', 'cap_h': 8.0, 'user': 'sumeetnadkarni'}
+wrote C:\Users\Siddhesh\OneDrive\Desktop\Sweden\VLM\PID_vlm_audit\pilot\scale_7b\jaad7b\kernels\pid-vlm-7b-jaad-j7c-sumeetnadkarni
+2026-12-10 09:00:18 J7b  "kernelworkerstatus.complete" downloaded ['config.yaml', 'determinism.json', 'missing_keys.json', 'pid-vlm-7b-jaad-j7b.log', 'prompt_example.json', 'run_log.txt', 'scores_J7b.jsonl', 'scores_J7b.parquet', 'summary.json']
+2026-12-10 13:01:22 J7c  "kernelworkerstatus.complete" downloaded ['config.yaml', 'determinism.json', 'missing_keys.json', 'pid-vlm-7b-jaad-j7c.log', 'prompt_example.json', 'run_log.txt', 'scores_J7c.jsonl', 'scores_J7c.parquet', 'summary.json']
+2026-12-10 13:01:25 run analysis7b.py ['tune', '--scores'] 0    "full": 0.5855263157894737,
+   "scene": 0.6973684210526315
+  }
+ },
+ "note": "JAAD-tuned (secondary, prereg \u00a75): view = highest all-track JAAD-val AUC; t/alpha/beta refit on JAAD val by calib.cmd_fit; cues with < 3 positives or < 3 negatives on val keep the PIE view and parameters (DJ-06)."
+}
+2026-12-10 13:01:25 run jobs7b.py ['r4', '--split'] 0 7B views {'walking': 'person', 'looking': 'person', 'crosswalk': 'full', 'signal': 'full', 'intersection': 'full'}
+9888 jobs -> C:\Users\Siddhesh\OneDrive\Desktop\Sweden\VLM\PID_vlm_audit\pilot\scale_7b\jaad7b\jobs\jobs_J7R4_test.jsonl {('R4', 'text'): 9888}
+2026-12-10 13:01:26 run jobs7b.py ['r4', '--split'] 0 7B views {'walking': 'person', 'looking': 'person', 'crosswalk': 'full', 'signal': 'full', 'intersection': 'full'}
+1296 jobs -> C:\Users\Siddhesh\OneDrive\Desktop\Sweden\VLM\PID_vlm_audit\pilot\scale_7b\jaad7b\jobs\jobs_J7R4_val.jsonl {('R4', 'text'): 1296}
+2026-12-10 13:01:30 run build_jaad7b.py ['--run', 'J7R4'] 0 /jobs_J7R4_val.jsonl'], 'n': 11184, 'n_peds': 233, 'sha256': '103c79cebf60706073c6a81e1cd575b429b42e494c540c626738248168a512c6', 'cap_h': 3.0, 'user': 'sumeetnadkarni'}
+wrote C:\Users\Siddhesh\OneDrive\Desktop\Sweden\VLM\PID_vlm_audit\pilot\scale_7b\jaad7b\kernels\pid-vlm-7b-jaad-j7r4-sumeetnadkarni
+2026-12-10 14:21:57 J7R4  "kernelworkerstatus.complete" downloaded ['config.yaml', 'determinism.json', 'missing_keys.json', 'pid-vlm-7b-jaad-j7r4.log', 'prompt_example.json', 'run_log.txt', 'scores_J7R4.jsonl', 'scores_J7R4.parquet', 'summary.json']
+2026-12-10 14:31:57 all done ['T7_R0r', 'T7_D3c', 'T7_D5', 'J7a', 'J7b', 'J7c', 'J7R4']

@@ -1,0 +1,16 @@
+{
+ "run": "V7_D3 (D3a P rows + D3b)",
+ "expected": 4780,
+ "n_passes": 4780,
+ "n_nan": 0,
+ "n_retry": 0,
+ "determinism_max_abs_ds": 0.0,
+ "secs_mean": 5.436673313354349,
+ "mass_median": 0.9993323683738708,
+ "top_tokens": {
+  "No": 3566,
+  "Yes": 830,
+  "Traffic": 367,
+  "Stop": 17
+ }
+}

@@ -1,0 +1,9 @@
+I2_VR4: 476/956 jobs, 119 peds; conds {'R4': 476}; views {None: 476}; GPUs ['GPU-608f9b9c-b0d7-19e1-6f78-f169be55e108', 'GPU-c8a0485c-0d52-75fe-1b93-093655c47b54']
+torch 2.11.0+cu130 transformers 4.51.3
+loaded; params by device {'cuda:0': 685} template internvl2_5 num_image_token 256
+476 jobs to score, 0 already done
+0/476 0.0 min s=-0.899 mass=0.988 top='No' 0.07s/pass
+200/476 0.2 min s=-0.899 mass=0.988 top='No' 0.06s/pass
+400/476 0.5 min s=-1.662 mass=0.992 top='No' 0.06s/pass
+determinism max |ds| = 0.0
+DONE

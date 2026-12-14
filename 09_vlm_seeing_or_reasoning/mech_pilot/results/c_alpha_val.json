@@ -1,0 +1,90 @@
+{
+ "n_val": 59,
+ "excluded": [
+  "5_1_1746"
+ ],
+ "rule": "smallest alpha with max(md,lr) mean intended walking shift >= 0.5",
+ "rows": [
+  {
+   "alpha": 0.25,
+   "dir": "md",
+   "intended_walking": 0.28276434704913933,
+   "plus_walking": 0.3150880488298707,
+   "minus_walking": -0.2504406452684079,
+   "intended_cross": 0.06287586764763978,
+   "plus_cross": 0.07432984396562738,
+   "minus_cross": -0.05142189132965217
+  },
+  {
+   "alpha": 0.25,
+   "dir": "lr",
+   "intended_walking": 0.03335837186393091,
+   "plus_walking": 0.028415375594365393,
+   "minus_walking": -0.03830136813349643,
+   "intended_cross": 0.006863374578750739,
+   "plus_cross": 0.009625351782572471,
+   "minus_cross": -0.004101397374929008
+  },
+  {
+   "alpha": 0.5,
+   "dir": "md",
+   "intended_walking": 0.6096532233690811,
+   "plus_walking": 0.7740307702856549,
+   "minus_walking": -0.44527567645250743,
+   "intended_cross": 0.12815983037827378,
+   "plus_cross": 0.15539136958324304,
+   "minus_cross": -0.10092829117330454
+  },
+  {
+   "alpha": 0.5,
+   "dir": "lr",
+   "intended_walking": 0.06288466198464572,
+   "plus_walking": 0.04875412734888368,
+   "minus_walking": -0.07701519662040775,
+   "intended_cross": 0.014368509337053461,
+   "plus_cross": 0.014788740772311971,
+   "minus_cross": -0.013948277901794951
+  },
+  {
+   "alpha": 1.0,
+   "dir": "md",
+   "intended_walking": 0.5475772269448992,
+   "plus_walking": 0.5229961930190102,
+   "minus_walking": -0.572158260870788,
+   "intended_cross": 0.05884475399882107,
+   "plus_cross": -0.0052247274730165124,
+   "minus_cross": -0.12291423547065865
+  },
+  {
+   "alpha": 1.0,
+   "dir": "lr",
+   "intended_walking": 0.010736466843192861,
+   "plus_walking": -0.12427589777162519,
+   "minus_walking": -0.1457488314580109,
+   "intended_cross": 0.018233192421622194,
+   "plus_cross": -0.029917137350066233,
+   "minus_cross": -0.06638352219331062
+  },
+  {
+   "alpha": 2.0,
+   "dir": "md",
+   "intended_walking": 0.09352335864204471,
+   "plus_walking": -0.3844547890505548,
+   "minus_walking": -0.5715015063346442,
+   "intended_cross": 0.04250000290951486,
+   "plus_cross": -0.026244857048584244,
+   "minus_cross": -0.11124486286761397
+  },
+  {
+   "alpha": 2.0,
+   "dir": "lr",
+   "intended_walking": 0.0123237911927498,
+   "plus_walking": -0.4341347247867261,
+   "minus_walking": -0.4587823071722257,
+   "intended_cross": 0.03974818375151036,
+   "plus_cross": -0.06706402791758716,
+   "minus_cross": -0.14656039542060786
+  }
+ ],
+ "alpha_star": 0.5
+}

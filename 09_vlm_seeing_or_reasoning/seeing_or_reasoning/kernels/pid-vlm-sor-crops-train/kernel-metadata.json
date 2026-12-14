@@ -1,0 +1,4 @@
+{"id": "siddheshnadkarni/pid-vlm-sor-crops-train", "title": "pid-vlm-sor-crops-train", "code_file": "script.py",
+ "language": "python", "kernel_type": "script", "is_private": true, "enable_gpu": false, "enable_internet": true,
+ "dataset_sources": ["trnhuminhtr/pedestrian-intention-estimation-pie"],
+ "kernel_sources": ["siddheshnadkarni/pid-vlm-pilot-data-train"], "competition_sources": [], "model_sources": []}

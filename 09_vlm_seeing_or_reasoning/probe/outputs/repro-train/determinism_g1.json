@@ -1,0 +1,64 @@
+[
+ {
+  "key": "1_1_10|PR|crosswalk|full|YN",
+  "ds": 0.0,
+  "max_abs_Q": 0.0,
+  "max_abs_ENC": 0.0,
+  "max_abs_VIS": 0.0
+ },
+ {
+  "key": "1_1_10|PR|intersection|full|YN",
+  "ds": 0.0,
+  "max_abs_Q": 0.0
+ },
+ {
+  "key": "1_1_10|PR|looking|person|YN",
+  "ds": 0.0,
+  "max_abs_Q": 0.0
+ },
+ {
+  "key": "1_1_10|PR|walking|person|YN",
+  "ds": 0.0,
+  "max_abs_Q": 0.0,
+  "max_abs_ENC": 0.0,
+  "max_abs_VIS": 0.0
+ },
+ {
+  "key": "1_1_10|PR|signal|scene|YN",
+  "ds": 0.0,
+  "max_abs_Q": 0.0,
+  "max_abs_ENC": 0.0,
+  "max_abs_VIS": 0.0
+ },
+ {
+  "key": "1_1_12|PR|crosswalk|full|YN",
+  "ds": 0.0,
+  "max_abs_Q": 0.0,
+  "max_abs_ENC": 0.0,
+  "max_abs_VIS": 0.0
+ },
+ {
+  "key": "1_1_12|PR|intersection|full|YN",
+  "ds": 0.0,
+  "max_abs_Q": 0.0
+ },
+ {
+  "key": "1_1_12|PR|looking|person|YN",
+  "ds": 0.0,
+  "max_abs_Q": 0.0
+ },
+ {
+  "key": "1_1_12|PR|walking|person|YN",
+  "ds": 0.0,
+  "max_abs_Q": 0.0,
+  "max_abs_ENC": 0.0,
+  "max_abs_VIS": 0.0
+ },
+ {
+  "key": "1_1_12|PR|signal|scene|YN",
+  "ds": 0.0,
+  "max_abs_Q": 0.0,
+  "max_abs_ENC": 0.0,
+  "max_abs_VIS": 0.0
+ }
+]

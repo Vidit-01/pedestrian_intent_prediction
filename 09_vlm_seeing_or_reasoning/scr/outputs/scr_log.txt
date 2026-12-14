@@ -1,0 +1,29 @@
+18:12:50 PIE train 843, PIE test 694 (19 clips), JAAD test 206 (93 clips)
+18:12:50 mismatched passes: test 43 jaad 8
+18:12:50 [SCR] data ok: train 843, val 239 (11 clips), test 694, JAAD 206
+18:12:52 [SCR] features train: walking (843, 2048), signal (843, 2048), crosswalk (843, 2048), looking (843, 2048), intersection (843, 2048) | 0.0 min
+18:12:53 [SCR] features val: walking (239, 2048), signal (239, 2048), crosswalk (239, 2048) | 0.0 min
+18:12:55 [SCR] features test: walking (694, 2048), signal (694, 2048), crosswalk (694, 2048) | 0.0 min
+18:12:56 [SCR] features jaad_all: walking (206, 2048), signal (206, 2048), crosswalk (206, 2048) | 0.0 min
+18:12:56 [SCR] frozen probes reproduce stored PIE test and JAAD primary predictions
+18:13:12 [SCR] cross-fitted train probe probabilities reproduce A3 (stage6 oof_probe_train.csv); looking/intersection added
+18:13:16 [SCR] anchored walking: lambda* 1000 (val AUC 0.8607; native 0.8028, frozen probe 0.8548) | a 0.890 |beta| 0.213 | conv True / folds [True, True, True, True, True] | OOF train AUC 0.837
+18:13:18 [SCR] anchored signal: lambda* 1000 (val AUC 0.8849; native 0.8472, frozen probe 0.8828) | a 1.133 |beta| 0.314 | conv True / folds [True, True, True, True, True] | OOF train AUC 0.911
+18:13:22 [SCR] anchored crosswalk: lambda* 278.256 (val AUC 0.9331; native 0.8005, frozen probe 0.9401) | a 1.649 |beta| 0.537 | conv True / folds [True, True, True, True, True] | OOF train AUC 0.948
+18:13:23 [SCR] reader SCR_probe_3B (train): C 0.01 cv 0.699 | std coef walking +0.26, signal +0.19, crosswalk +0.33, looking -0.08, intersection -0.01 | sign vs truth disagrees: ['intersection']
+18:13:23 [SCR] reader SCR_probe_all_3B (train): C 0.0316228 cv 0.712 | std coef walking +0.41, signal +0.13, crosswalk +0.31, looking -0.16, intersection +0.31 | sign vs truth disagrees: []
+18:13:23 [SCR] reader SCR_native_3B (train): C 0.01 cv 0.640 | std coef walking +0.24, signal +0.12, crosswalk +0.11, looking -0.08, intersection +0.08 | sign vs truth disagrees: []
+18:13:24 [SCR] reader SCR_anchored_3B (train): C 0.0316228 cv 0.692 | std coef walking +0.36, signal +0.24, crosswalk +0.46, looking -0.10, intersection -0.12 | sign vs truth disagrees: ['intersection']
+18:13:24 [SCR] reader SCR_native_7B (val): C 0.001 cv nan | std coef walking +0.01, signal +0.00, crosswalk -0.01, looking -0.01, intersection +0.02 | sign vs truth disagrees: ['crosswalk']
+18:13:27 [SCR] A3 readers rebuilt; PIE test AUCs reproduce §21.6 exactly
+18:13:34 [SCR] Step A done (0.1 min): SCR_probe_3B 0.762 | SCR_probe_all_3B 0.764 | SCR_native_3B 0.677 | SCR_anchored_3B 0.767 | SCR_native_7B 0.712 | SCR_native_7B_cf 0.577 | A3_learned_probe_3B 0.737 | A3_learned_native_3B 0.676 | R0_C2_3B 0.602 | R0_C1_3B 0.757 | R4a_3B 0.577 | R4a_speed_off_3B 0.585 | R3a_3B 0.614 | R1 0.777 | G 0.931 | R0_C2_7B 0.708 | R0_C1_7B 0.777 | R4a_7B 0.742 | R4a_speed_off_7B 0.593 | R3a_7B 0.686
+18:13:46 [SCR] Step B done (0.2 min): SCR_probe_3B 0.804 | SCR_probe_all_3B 0.808 | SCR_native_3B 0.696 | SCR_anchored_3B 0.807 | SCR_native_7B 0.762 | SCR_native_7B_cf 0.626 | A3_learned_probe_3B 0.762 | A3_learned_native_3B 0.683 | R0_C2_3B 0.582 | R0_C1_3B 0.791 | R4a_3B 0.534 | R4a_speed_off_3B 0.564 | R3a_3B 0.636 | R1 0.759 | G 0.964 | R0_C2_7B 0.768 | R0_C1_7B 0.840 | R4a_7B 0.746 | R4a_speed_off_7B 0.589 | R3a_7B 0.714
+18:13:46 [SCR] F1: H1 +0.222 [0.094, 0.308] | H2 -0.006 [-0.076, 0.044] | H3 +0.026 [-0.012, 0.062] | Holm [0.0015, 0.5932, 0.1909]
+18:13:49 [SCR] per-cue jaad walking: anchored 0.899 native 0.863 probe 0.890 | yes {'anchored': 0.7038834951456311, 'probe': 0.7087378640776699, 'native': 0.8737864077669902} prev 0.78
+18:13:49 [SCR] per-cue jaad signal: anchored 0.537 native 0.507 probe 0.528 | yes {'anchored': 0.0970873786407767, 'probe': 0.16019417475728157, 'native': 0.009708737864077669} prev 0.11
+18:13:49 [SCR] per-cue jaad crosswalk: anchored 0.741 native 0.790 probe 0.673 | yes {'anchored': 0.1650485436893204, 'probe': 0.11650485436893204, 'native': 0.6213592233009708} prev 0.63
+18:13:50 [SCR] per-cue pie_test walking: anchored 0.862 native 0.771 probe 0.862 | yes {'anchored': 0.23487031700288186, 'probe': 0.2622478386167147, 'native': 0.6729106628242075} prev 0.31
+18:13:51 [SCR] per-cue pie_test signal: anchored 0.936 native 0.841 probe 0.938 | yes {'anchored': 0.7867435158501441, 'probe': 0.7622478386167147, 'native': 0.5043227665706052} prev 0.75
+18:13:52 [SCR] per-cue pie_test crosswalk: anchored 0.950 native 0.882 probe 0.949 | yes {'anchored': 0.776657060518732, 'probe': 0.7737752161383286, 'native': 0.7939481268011528} prev 0.76
+18:13:52 [SCR] Step D done (0.1 min): H4 -0.056 [-0.119, 0.004] holds=False
+18:14:06 [SCR] done in 1.3 min

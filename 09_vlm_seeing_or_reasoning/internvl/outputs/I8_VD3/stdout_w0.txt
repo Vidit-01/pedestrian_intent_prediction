@@ -1,0 +1,40 @@
+[w0] I8_VD3: 4780/4780 jobs, 239 peds; conds {'P': 4780}; views {'full': 2390, 'person': 956, 'scene': 1434}; GPUs ['GPU-197233df-b474-bce2-4197-6a3c2eed8d89', 'GPU-fd8cb0fc-3af9-af56-cd04-826985f5cade']
+[w0] data: /kaggle/input/notebooks/rushabh26/pid-vlm-pilot-data/pie_val/samples_val_S1.jsonl sha256 c273fd6eecd60b6f rows 239
+[w0] torch 2.11.0+cu130 transformers 4.51.3
+A new version of the following files was downloaded from https://huggingface.co/OpenGVLab/InternVL3-8B:
+- modeling_internvl_chat.py
+- modeling_intern_vit.py
+- conversation.py
+. Make sure to double-check they do not contain any added malicious code. To avoid downloading new versions of the code file, you can pin a revision.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797048833.534611     210 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+FlashAttention2 is not installed.
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:11<00:33, 11.32s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:31<00:32, 16.26s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:50<00:17, 17.63s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:55<00:00, 12.69s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:55<00:00, 13.86s/it]
+[w0] loaded; params by device {'cuda:0': 469, 'cuda:1': 216} template internvl2_5 num_image_token 256
+[w0] 4780 jobs to score, 0 already done
+[w0] 0/4780 0.1 min s=0.714 mass=1.000 top='Yes' 5.18s/pass
+[w0] 200/4780 20.6 min s=-2.611 mass=1.000 top='No' 5.95s/pass
+[w0] 400/4780 41.2 min s=-2.717 mass=1.000 top='No' 5.95s/pass
+[w0] 600/4780 61.9 min s=-2.752 mass=1.000 top='No' 6.05s/pass
+[w0] 800/4780 82.6 min s=-0.558 mass=1.000 top='No' 6.00s/pass
+[w0] 1000/4780 103.2 min s=1.533 mass=1.000 top='Yes' 5.99s/pass
+[w0] 1200/4780 123.8 min s=-2.812 mass=1.000 top='No' 6.01s/pass
+[w0] 1400/4780 145.0 min s=2.248 mass=1.000 top='Yes' 5.98s/pass
+[w0] 1600/4780 165.6 min s=-2.181 mass=1.000 top='No' 5.94s/pass
+[w0] 1800/4780 186.1 min s=0.328 mass=1.000 top='Yes' 6.00s/pass
+[w0] 2000/4780 206.8 min s=1.474 mass=1.000 top='Yes' 6.03s/pass
+[w0] 2200/4780 227.5 min s=3.103 mass=1.000 top='Yes' 6.02s/pass
+[w0] 2400/4780 248.1 min s=-2.481 mass=1.000 top='No' 5.98s/pass
+[w0] 2600/4780 269.1 min s=-0.077 mass=1.000 top='No' 6.25s/pass
+[w0] 2800/4780 290.3 min s=1.884 mass=1.000 top='Yes' 6.16s/pass
+[w0] 3000/4780 311.5 min s=0.126 mass=1.000 top='Yes' 6.25s/pass
+[w0] 3200/4780 332.9 min s=5.063 mass=1.000 top='Yes' 6.25s/pass
+[w0] 3400/4780 354.3 min s=2.290 mass=1.000 top='Yes' 6.19s/pass
+[w0] 3600/4780 375.4 min s=0.059 mass=1.000 top='Yes' 6.20s/pass
+[w0] 3800/4780 396.5 min s=0.965 mass=1.000 top='Yes' 6.24s/pass
+[w0] 4000/4780 417.7 min s=-0.592 mass=1.000 top='No' 6.00s/pass
+[w0] 4200/4780 438.2 min s=2.520 mass=1.000 top='Yes' 5.97s/pass
+[w0] 4400/4780 458.8 min s=3.184 mass=1.000 top='Yes' 5.96s/pass
+[w0] 4600/4780 479.3 min s=2.657 mass=1.000 top='Yes' 6.03s/pass
+[w0] determinism max |ds| = 0.0
+[w0] DONE

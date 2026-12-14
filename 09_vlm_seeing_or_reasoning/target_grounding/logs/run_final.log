@@ -1,0 +1,8 @@
+[Parallel(n_jobs=4)]: Using backend LokyBackend with 4 concurrent workers.
+[Parallel(n_jobs=4)]: Done  12 out of  15 | elapsed:   14.6s remaining:    3.6s
+[Parallel(n_jobs=4)]: Done  15 out of  15 | elapsed:   15.1s finished
+            val_auc       std        pm
+arm                                    
+augmented  0.799209  0.824972  0.639273
+baseline   0.803591  0.821763  0.652122
+oracle     0.816068  0.858436  0.681945

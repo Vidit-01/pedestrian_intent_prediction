@@ -1,0 +1,12 @@
+[w0] I2_VR4: 480/956 jobs, 120 peds; conds {'R4': 480}; views {None: 480}; GPUs ['GPU-608f9b9c-b0d7-19e1-6f78-f169be55e108', 'GPU-c8a0485c-0d52-75fe-1b93-093655c47b54']
+[w0] torch 2.11.0+cu130 transformers 4.51.3
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797139714.335839     124 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+FlashAttention2 is not installed.
+[w0] loaded; params by device {'cuda:0': 685} template internvl2_5 num_image_token 256
+[w0] 480 jobs to score, 0 already done
+[w0] 0/480 0.0 min s=-0.899 mass=0.988 top='No' 0.08s/pass
+[w0] 200/480 0.2 min s=-0.298 mass=0.989 top='No' 0.07s/pass
+[w0] 400/480 0.5 min s=-1.769 mass=0.990 top='No' 0.07s/pass
+[w0] determinism max |ds| = 0.0
+[w0] DONE

@@ -1,0 +1,9 @@
+2026-12-09 20:19:34 DATA GATE {'samples_identical': True, 'frame_keys_identical': True, 'frame_mean_max_abs_diff': 0.0, 'validity_identical': False, 'n_frames': 6999}
+2026-12-09 20:19:34 DATA GATE FAILED: stopping, nothing pushed
+2026-12-09 20:19:58 DATA GATE {'samples_identical': True, 'frame_keys_identical': True, 'frame_mean_max_abs_diff': 0.0, 'validity_identical': True, 'n_frames': 6999}
+2026-12-09 20:20:03 run C:\Users\Siddhesh\OneDrive\Desktop\Sweden\VLM\PID_vlm_audit\pilot\scale_7b\jaad7b\build_jaad7b.py 0 m-7b-jaad-j7a
+J7a {'sources': ['jaad/jobs/jobs_JP_test_a.jsonl', 'scale_7b/jaad7b/jobs/jobs_J7base_train.jsonl[first half]'], 'n': 3170, 'n_peds': 214, 'sha256': '2d1df3e87b6f5393ee32a34e8a0f07d62299b0b13a56469d04f1e44ac2e9f7bd', 'cap_h': 9.0, 'user': 'sumeetnadkarni'}
+wrote C:\Users\Siddhesh\OneDrive\Desktop\Sweden\VLM\PID_vlm_audit\pilot\scale_7b\jaad7b\kernels\pid-vlm-7b-jaad-j7a-sumeetnadkarni
+2026-12-09 20:20:06 run C:\Users\Siddhesh\OneDrive\Desktop\Sweden\VLM\PID_vlm_audit\pilot\scale_7b\jaad7b\build_jaad7b.py 0 -7b-jaad-j7b
+J7b {'sources': ['jaad/jobs/jobs_JP_test_b.jsonl', 'scale_7b/jaad7b/jobs/jobs_J7base_train.jsonl[second half]'], 'n': 3180, 'n_peds': 215, 'sha256': 'f3cba202bb7041aa76029ef7d8e4b403cb63997ad8f5fc722d365b558ffb5a15', 'cap_h': 9.0, 'user': 'sumeetnadkarni'}
+wrote C:\Users\Siddhesh\OneDrive\Desktop\Sweden\VLM\PID_vlm_audit\pilot\scale_7b\jaad7b\kernels\pid-vlm-7b-jaad-j7b-sumeetnadkarni

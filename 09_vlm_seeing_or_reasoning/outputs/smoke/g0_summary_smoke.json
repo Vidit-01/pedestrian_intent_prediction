@@ -1,0 +1,27 @@
+{
+ "mode": "smoke",
+ "width": 672,
+ "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+ "revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+ "n_passes": 800,
+ "expected_passes": 800,
+ "worker_exit_codes": [
+  0,
+  0
+ ],
+ "secs_per_pass_mean": 5.601717109382153,
+ "secs_per_pass_p95": 5.73331470489502,
+ "n_tok_mean": 2776.575,
+ "any_nan": true,
+ "yes_no_mass_median": 0.9950092434883118,
+ "yes_no_mass_min": 0.9928673505783081,
+ "top_tokens": {
+  "No": 781,
+  "Yes": 17,
+  "!": 2
+ },
+ "C1_sd_s_final": 0.18686782418507905,
+ "C1_yes_rate": 0.0,
+ "order_effect_mean_abs": 0.1994830822586117,
+ "determinism_max_abs_ds": 0.0
+}

@@ -1,0 +1,13 @@
+subset,rule,n,agree,kappa,man_pass,rule_pass,FN,FP
+all 30,main,30,0.5333333333333333,0.08695652173913038,14,20,4,10
+all 30,repaired_speed,30,0.7666666666666667,0.5161290322580645,14,7,7,0
+all 30,repaired,30,0.9,0.801762114537445,14,17,0,3
+border_slow,main,10,0.5,0.07407407407407418,7,4,4,1
+border_slow,repaired_speed,10,0.3,,7,0,7,0
+border_slow,repaired,10,0.7,,7,10,0,3
+border_fast,main,7,1.0,,7,7,0,0
+border_fast,repaired_speed,7,1.0,,7,7,0,0
+border_fast,repaired,7,1.0,,7,7,0,0
+nonborder,main,13,0.3076923076923077,,0,9,0,9
+nonborder,repaired_speed,13,1.0,,0,0,0,0
+nonborder,repaired,13,1.0,,0,0,0,0

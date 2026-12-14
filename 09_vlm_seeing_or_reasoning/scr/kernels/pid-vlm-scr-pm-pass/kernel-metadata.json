@@ -1,0 +1,17 @@
+{
+ "id": "siddheshnadkarni/pid-vlm-scr-pm-pass",
+ "title": "pid-vlm-scr-pm-pass",
+ "code_file": "pid-vlm-scr-pm-pass.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": true,
+ "enable_gpu": true,
+ "enable_internet": true,
+ "dataset_sources": [],
+ "kernel_sources": [
+  "siddheshnadkarni/pid-vlm-scr-pm-data"
+ ],
+ "competition_sources": [],
+ "model_sources": [],
+ "machine_shape": "NvidiaTeslaT4"
+}

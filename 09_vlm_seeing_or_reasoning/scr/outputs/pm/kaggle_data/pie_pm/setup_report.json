@@ -1,0 +1,136 @@
+{
+ "extraction": {
+  "set03/video_0001": {
+   "needed": 503,
+   "written": 503,
+   "clip_frames": 18000,
+   "secs": 136
+  },
+  "set03/video_0002": {
+   "needed": 390,
+   "written": 390,
+   "clip_frames": 15300,
+   "secs": 107
+  },
+  "set03/video_0003": {
+   "needed": 128,
+   "written": 128,
+   "clip_frames": 20700,
+   "secs": 142
+  },
+  "set03/video_0004": {
+   "needed": 208,
+   "written": 208,
+   "clip_frames": 16200,
+   "secs": 113
+  },
+  "set03/video_0005": {
+   "needed": 422,
+   "written": 422,
+   "clip_frames": 18300,
+   "secs": 141
+  },
+  "set03/video_0006": {
+   "needed": 437,
+   "written": 437,
+   "clip_frames": 18000,
+   "secs": 142
+  },
+  "set03/video_0007": {
+   "needed": 549,
+   "written": 549,
+   "clip_frames": 18000,
+   "secs": 143
+  },
+  "set03/video_0008": {
+   "needed": 392,
+   "written": 392,
+   "clip_frames": 18000,
+   "secs": 143
+  },
+  "set03/video_0009": {
+   "needed": 648,
+   "written": 648,
+   "clip_frames": 16200,
+   "secs": 133
+  },
+  "set03/video_0010": {
+   "needed": 477,
+   "written": 477,
+   "clip_frames": 18060,
+   "secs": 145
+  },
+  "set03/video_0011": {
+   "needed": 288,
+   "written": 288,
+   "clip_frames": 17940,
+   "secs": 136
+  },
+  "set03/video_0012": {
+   "needed": 818,
+   "written": 818,
+   "clip_frames": 18000,
+   "secs": 157
+  },
+  "set03/video_0013": {
+   "needed": 113,
+   "written": 113,
+   "clip_frames": 20700,
+   "secs": 165
+  },
+  "set03/video_0014": {
+   "needed": 160,
+   "written": 160,
+   "clip_frames": 18000,
+   "secs": 85
+  },
+  "set03/video_0015": {
+   "needed": 529,
+   "written": 529,
+   "clip_frames": 16200,
+   "secs": 131
+  },
+  "set03/video_0016": {
+   "needed": 328,
+   "written": 328,
+   "clip_frames": 18000,
+   "secs": 138
+  },
+  "set03/video_0017": {
+   "needed": 272,
+   "written": 272,
+   "clip_frames": 18000,
+   "secs": 103
+  },
+  "set03/video_0018": {
+   "needed": 232,
+   "written": 232,
+   "clip_frames": 18000,
+   "secs": 143
+  },
+  "set03/video_0019": {
+   "needed": 147,
+   "written": 147,
+   "clip_frames": 11100,
+   "secs": 86
+  }
+ },
+ "all_frames_written": true,
+ "crops_validity": {
+  "n_tracks": 504,
+  "failures": [],
+  "ok": true
+ },
+ "crops_size_summary": {
+  "person": {
+   "w_median": 106.0,
+   "h_median": 336.0,
+   "upscaled": 430
+  },
+  "scene": {
+   "w_median": 218.0,
+   "h_median": 672.0,
+   "upscaled": 351
+  }
+ }
+}

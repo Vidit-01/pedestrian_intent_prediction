@@ -1,0 +1,43 @@
+torch 2.11.0+cu130 GPU 0: Tesla T4 (UUID: GPU-b842e359-9c37-2297-49c3-79b04cf288f6)
+GPU 1: Tesla T4 (UUID: GPU-49979c95-2f76-9d82-27fb-84fc61dfe59c)
+
+transformers 4.51.3 | jobs val 478
+[gpu0] V 1/240 0.1 min s=-0.261 5.21s/pass
+[gpu1] V 1/238 0.1 min s=-0.154 5.29s/pass
+alive [True, True] 16:05:27
+[gpu1] NaN at 5_1_1746|R0|C2|full|NY -> retry s=-0.25681304931640625 nan=False
+[gpu1] NaN at 5_1_1746|R0|C2|full|YN -> retry s=-0.5039939880371094 nan=False
+alive [True, True] 16:07:27
+alive [True, True] 16:09:27
+[gpu0] V 51/240 6.7 min s=-0.237 6.21s/pass
+alive [True, True] 16:11:27
+[gpu1] V 51/238 7.3 min s=-0.283 6.19s/pass
+alive [True, True] 16:13:27
+alive [True, True] 16:15:27
+alive [True, True] 16:17:27
+[gpu0] V 101/240 13.5 min s=-0.229 6.03s/pass
+[gpu1] V 101/238 14.0 min s=-0.101 6.29s/pass
+alive [True, True] 16:19:27
+alive [True, True] 16:21:27
+alive [True, True] 16:23:27
+[gpu0] V 151/240 20.1 min s=-0.393 6.08s/pass
+[gpu1] V 151/238 20.5 min s=-0.353 6.21s/pass
+alive [True, True] 16:25:27
+alive [True, True] 16:27:27
+alive [True, True] 16:29:27
+[gpu0] NaN at 6_9_1947|R0|C2|full|NY -> retry s=-0.30095863342285156 nan=False
+alive [True, True] 16:31:27
+[gpu1] NaN at 6_9_1948|R0|C2|full|NY -> retry s=-0.3707695007324219 nan=False
+[gpu0] NaN at 6_9_1947|R0|C2|full|YN -> retry s=-0.6075935363769531 nan=False
+[gpu0] V 201/240 27.1 min s=-0.272 6.18s/pass
+[gpu1] NaN at 6_9_1948|R0|C2|full|YN -> retry s=-0.6216888427734375 nan=False
+[gpu1] V 201/238 27.5 min s=-0.153 6.23s/pass
+alive [True, True] 16:33:27
+alive [True, True] 16:35:27
+[gpu0] V 240/240 32.2 min s=-0.615 6.10s/pass
+[gpu0] done
+[gpu1] V 238/238 32.2 min s=-0.552 6.18s/pass
+[gpu1] done
+alive [False, False] 16:37:27
+exit codes [0, 0]
+DONE

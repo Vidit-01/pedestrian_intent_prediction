@@ -1,0 +1,99 @@
+[heads] L C=0.01  M choice={'hidden': 256, 'alpha': 0.1, 'val_auroc': 0.8457142857142856}
+[setup] token_norm=4.1478 m_edit=2.0739 med_log_area=8.3679 med_y=0.7103
+[dirs] pairs=66 smd={'log_box_area': -0.051122872196258384, 'vertical_center': -0.07530768280293675}; cos with R4 bank: v 1.000000 v_s 1.000000 v_w 1.000000
+[grads] val per-sample ROI-summed gradients for ['L', 'M', 'probe_action', 'probe_context', 'probe_area', 'probe_vertical'] in 7.2s
+[S0.1] L: e(mu_c)=0.5071 margin_val=2.1167 rho=0.2396 CI=[0.18168917067400706, 0.36773753409530746] (train-margin rho 0.1192; val-field rho 0.1677)
+[S0.1] M: e(mu_c)=0.7196 margin_val=3.1875 rho=0.2257 CI=[0.17323013703825701, 0.3336660651412355] (train-margin rho 0.0887; val-field rho 0.1465)
+[S0.3] {"probe_area": {"e_mu_box": 3.0487203297045733, "margin_val_box": 9.091788537591388, "rho_box": 0.3353267970431971}, "L": {"e_mu_box": -0.15007819429278982, "margin_val_box": -0.7680736625101574, "rho_box": 0.1953955741722951}, "M": {"e_mu_box": -0.15378292048373707, "margin_val_box": -1.2015002794920684, "rho_box": 0.12799241340896605}, "probe_vertical_on_vertical": {"e": 0.9044058989611156, "margin_val": -0.6970580458635642, "rho": -1.2974613869361113}, "probe_action_on_action": {"e": 1.455878920942724, "margin_val": 5.504684813370549, "rho": 0.26447997847333266}, "probe_context_on_context": {"e": 0.7183660757500594, "margin_val": 4.033672351828828, "rho": 0.17809232210552725}}
+[S0.2] L: R3 val 0.4217  first-order capped 0.4375 (+3.7%)  uncapped 2.1165  theory-only 0.9252 (+119.4%)
+[S0.2] M: R3 val 0.5436  first-order capped 0.5452 (+0.3%)  uncapped 2.6362  theory-only 2.0208 (+271.7%)
+[S0.4 binary] L: raw 0.5071 = adj 0.4142 + action -0.0014 + box +0.0140 + vertical +0.0008 + context +0.0796  | share +0.183 CI [0.1612473438181813, 0.20247112729352484]  adj CI [0.38136574890755076, 0.44866134386271034]  largest=context  resid -1.08e-15
+[S0.4 binary] M: raw 0.7196 = adj 0.6326 + action -0.0034 + box +0.0093 + vertical +0.0056 + context +0.0756  | share +0.121 CI [0.10093319788687596, 0.13815772037345708]  adj CI [0.5913545098492666, 0.6774199315509154]  largest=context  resid -1.18e-15
+[S0.4 continuous] L: raw 0.5071 = adj 0.4184 + action -0.0012 + log_area +0.0079 + y_center +0.0024 + context +0.0795  | share +0.175 CI [0.15501560952451923, 0.19226714248432236]  adj CI [0.3861043452797115, 0.45228523573357315]  largest=context  resid -1.44e-15
+[S0.4 continuous] M: raw 0.7196 = adj 0.6405 + action -0.0031 + log_area +0.0016 + y_center +0.0045 + context +0.0761  | share +0.110 CI [0.0918775492428603, 0.12522405691066738]  adj CI [0.5988296277728514, 0.6856283431691736]  largest=context  resid -2.12e-15
+[S0.4 strat] {"L": {"e": 0.40942506934503686, "over_raw": 0.8073269599917258}, "M": {"e": 0.622430454032131, "over_raw": 0.8650245977929748}}
+[interaction] action: |I|/|mu_c|=1.210 (flag True) null q50 0.955 q95 2.138 p=0.373 cells {'z0_c0': 72, 'z0_c1': 257, 'z1_c0': 77, 'z1_c1': 241}
+[interaction] box: |I|/|mu_c|=1.398 (flag True) null q50 1.085 q95 2.369 p=0.313 cells {'z0_c0': 46, 'z0_c1': 277, 'z1_c0': 103, 'z1_c1': 221}
+[interaction] vertical: |I|/|mu_c|=0.746 (flag True) null q50 0.982 q95 2.100 p=0.806 cells {'z0_c0': 104, 'z0_c1': 220, 'z1_c0': 45, 'z1_c1': 278}
+[interaction] context: |I|/|mu_c|=1.282 (flag True) null q50 1.735 q95 3.755 p=0.821 cells {'z0_c0': 138, 'z0_c1': 209, 'z1_c0': 11, 'z1_c1': 289}
+[r2 dirs] {
+"v": {
+"built_on": "all",
+"e_unit_L": 1.0205230605403282,
+"e_unit_M": 1.271108689751867,
+"cos_gbar_L": 0.13096151985841664,
+"cos_gbar_M": 0.11941470883151704,
+"e_capped_m_edit_L": 0.43752915422408856,
+"e_capped_m_edit_M": 0.5451746075096902,
+"cos_action": -0.42286855734633494,
+"cos_box": 0.3054869534031704,
+"cos_vertical": -0.10982515100456877,
+"cos_context": 0.21502616648689418,
+"cos_mu_c": 0.6823593098654429,
+"cos_beta_c": 0.8261991720495564
+},
+"v_s": {
+"built_on": "all",
+"e_unit_L": 0.9850911762954833,
+"e_unit_M": 1.198866223806488,
+"cos_gbar_L": 0.12641462269207965,
+"cos_gbar_M": 0.11262786746563647,
+"e_capped_m_edit_L": 0.4193459711178879,
+"e_capped_m_edit_M": 0.5095033871217326,
+"cos_action": -0.29108281426668214,
+"cos_box": 0.5730609227310295,
+"cos_vertical": -0.3721122860760498,
+"cos_context": 0.033054467307643595,
+"cos_mu_c": 0.5258760049301455,
+"cos_beta_c": 0.8095202328038594
+},
+"v_w": {
+"built_on": "all",
+"e_unit_L": -0.14826057329291278,
+"e_unit_M": -0.46895611840066914,
+"cos_gbar_L": -0.019025959649047963,
+"cos_gbar_M": -0.04405623224348939,
+"e_capped_m_edit_L": -0.06745255339613764,
+"e_capped_m_edit_M": -0.19757883462182368,
+"cos_action": 0.14539141045580237,
+"cos_box": -0.6132087735819982,
+"cos_vertical": 0.44035989655564395,
+"cos_context": 0.2380612722419305,
+"cos_mu_c": -0.18278435759486605,
+"cos_beta_c": -0.5243238370250393
+},
+"d_action_r2": {
+"built_on": "all",
+"e_unit_L": 0.07420918295065465,
+"e_unit_M": 0.3682494411657718,
+"cos_gbar_L": 0.009523104143794096,
+"cos_gbar_M": 0.034595310494465854,
+"e_capped_m_edit_L": 0.02183206690642876,
+"e_capped_m_edit_M": 0.16048235885492046,
+"cos_action": 0.9670230251238056,
+"cos_box": 0.19723557624403412,
+"cos_vertical": -0.09570887375953296,
+"cos_context": -0.32471263383596033,
+"cos_mu_c": -0.41541624043078035,
+"cos_beta_c": -0.3520486192819104
+},
+"d_context_r2": {
+"built_on": "all",
+"e_unit_L": 0.8203575299127938,
+"e_unit_M": 1.15876032099839,
+"cos_gbar_L": 0.10527470730462996,
+"cos_gbar_M": 0.10886010264955089,
+"e_capped_m_edit_L": 0.3498939931894605,
+"e_capped_m_edit_M": 0.49121496702791057,
+"cos_action": 0.0696741134262531,
+"cos_box": 0.2199435150648082,
+"cos_vertical": 0.06484033394186693,
+"cos_context": 0.49313811744170855,
+"cos_mu_c": 0.4207061974162666,
+"cos_beta_c": 0.362646069829235
+}
+}
+[actual] cap OFF edits at s=0.6901 (|s mu_c| = 0.05 token_norm) in 11.3s
+[actual] L: e(mu_c) measured 0.34186 vs sum-of-parts 0.34226 (rel err +0.12%); central rel err -0.00%; actual/first-order 0.9768
+[actual] M: e(mu_c) measured 0.48788 vs sum-of-parts 0.48647 (rel err -0.29%); central rel err +0.03%; actual/first-order 0.9825
+[done] 40s

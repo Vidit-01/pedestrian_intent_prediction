@@ -1,0 +1,367 @@
+{
+ "test": {
+  "primary": {
+   "crossers_in_S1": 197,
+   "encounters": 12,
+   "unique_B": 4,
+   "pairs": 12,
+   "clips": 4,
+   "encounters_per_clip": {
+    "min": 1,
+    "median": 2.5,
+    "max": 6
+   },
+   "largest_clip_share": 0.5,
+   "largest_clip": "set03/video_0011",
+   "Bs_per_encounter": {
+    "min": 1,
+    "median": 1.0,
+    "max": 1
+   },
+   "cue_disagree_weighted": {
+    "walking": 0.8333333333333334,
+    "looking": 0.3333333333333333,
+    "crosswalk": 0.0,
+    "signal": 0.0,
+    "intersection": 0.0,
+    "control2": 0.0,
+    "control3": 0.0
+   },
+   "walking_differs_encounter_weight": 10.0,
+   "f_oracle_3L": 0.16666666666666666,
+   "f_oracle_2L": 0.16666666666666666,
+   "ceiling_R1_R2_3L": 0.9166666666666666,
+   "ceiling_R1_R2_2L": 0.9166666666666666,
+   "h_ratio_B_over_A": {
+    "median": 0.6395392350716447,
+    "q25": 0.37975889167959626,
+    "q75": 0.830082506605514
+   },
+   "centre_dist_px": {
+    "median": 146.72384643243294,
+    "q25": 62.78060686909176,
+    "q75": 271.1170096897325
+   },
+   "hB_px": {
+    "median": 56.11499999999995,
+    "q25": 28.519999999999982,
+    "q75": 145.41000000000003
+   },
+   "hA_px": {
+    "median": 76.97999999999996,
+    "q25": 74.21000000000004,
+    "q75": 108.82749999999996
+   },
+   "occlusion_B_t15": {
+    "none": 9,
+    "full": 3
+   }
+  },
+  "sensitivity": {
+   "crossers_in_S1": 197,
+   "encounters": 12,
+   "unique_B": 4,
+   "pairs": 12,
+   "clips": 4,
+   "encounters_per_clip": {
+    "min": 1,
+    "median": 2.5,
+    "max": 6
+   },
+   "largest_clip_share": 0.5,
+   "largest_clip": "set03/video_0011",
+   "Bs_per_encounter": {
+    "min": 1,
+    "median": 1.0,
+    "max": 1
+   },
+   "cue_disagree_weighted": {
+    "walking": 0.8333333333333334,
+    "looking": 0.3333333333333333,
+    "crosswalk": 0.0,
+    "signal": 0.0,
+    "intersection": 0.0,
+    "control2": 0.0,
+    "control3": 0.0
+   },
+   "walking_differs_encounter_weight": 10.0,
+   "f_oracle_3L": 0.16666666666666666,
+   "f_oracle_2L": 0.16666666666666666,
+   "ceiling_R1_R2_3L": 0.9166666666666666,
+   "ceiling_R1_R2_2L": 0.9166666666666666,
+   "h_ratio_B_over_A": {
+    "median": 0.6395392350716447,
+    "q25": 0.37975889167959626,
+    "q75": 0.830082506605514
+   },
+   "centre_dist_px": {
+    "median": 146.72384643243294,
+    "q25": 62.78060686909176,
+    "q75": 271.1170096897325
+   },
+   "hB_px": {
+    "median": 56.11499999999995,
+    "q25": 28.519999999999982,
+    "q75": 145.41000000000003
+   },
+   "hA_px": {
+    "median": 76.97999999999996,
+    "q25": 74.21000000000004,
+    "q75": 108.82749999999996
+   },
+   "occlusion_B_t15": {
+    "none": 9,
+    "full": 3
+   }
+  },
+  "irrelevant_pool": {
+   "pairs": 19,
+   "encounters": 17
+  },
+  "gate": "STOP",
+  "walking_contrast_primary": false,
+  "f_oracle_flag": false,
+  "sha256_primary": "00bc8172c5fec932e4e30b47332333f46632cba8e6e52d06cd40216996a5e892",
+  "sha256_sensitivity": "00bc8172c5fec932e4e30b47332333f46632cba8e6e52d06cd40216996a5e892"
+ },
+ "train": {
+  "primary": {
+   "crossers_in_S1": 227,
+   "encounters": 45,
+   "unique_B": 27,
+   "pairs": 69,
+   "clips": 11,
+   "encounters_per_clip": {
+    "min": 1,
+    "median": 3.0,
+    "max": 10
+   },
+   "largest_clip_share": 0.2222222222222222,
+   "largest_clip": "set01/video_0002",
+   "Bs_per_encounter": {
+    "min": 1,
+    "median": 1.0,
+    "max": 4
+   },
+   "cue_disagree_weighted": {
+    "walking": 0.4666666666666667,
+    "looking": 0.28888888888888886,
+    "crosswalk": 0.24444444444444444,
+    "signal": 0.24444444444444444,
+    "intersection": 0.13333333333333333,
+    "control2": 0.24444444444444444,
+    "control3": 0.24444444444444444
+   },
+   "walking_differs_encounter_weight": 21.0,
+   "f_oracle_3L": 0.2222222222222222,
+   "f_oracle_2L": 0.2222222222222222,
+   "ceiling_R1_R2_3L": 0.8888888888888888,
+   "ceiling_R1_R2_2L": 0.8888888888888888,
+   "h_ratio_B_over_A": {
+    "median": 0.8652297489341544,
+    "q25": 0.5804929208180389,
+    "q75": 1.2666565487934445
+   },
+   "centre_dist_px": {
+    "median": 232.05970853424768,
+    "q25": 130.67339333238428,
+    "q75": 407.5878661405415
+   },
+   "hB_px": {
+    "median": 105.78999999999996,
+    "q25": 73.05999999999995,
+    "q75": 164.44000000000005
+   },
+   "hA_px": {
+    "median": 162.68999999999994,
+    "q25": 95.35000000000002,
+    "q75": 246.14999999999998
+   },
+   "occlusion_B_t15": {
+    "none": 40,
+    "part": 17,
+    "full": 12
+   }
+  },
+  "sensitivity": {
+   "crossers_in_S1": 227,
+   "encounters": 46,
+   "unique_B": 30,
+   "pairs": 74,
+   "clips": 12,
+   "encounters_per_clip": {
+    "min": 1,
+    "median": 3.0,
+    "max": 10
+   },
+   "largest_clip_share": 0.21739130434782608,
+   "largest_clip": "set01/video_0002",
+   "Bs_per_encounter": {
+    "min": 1,
+    "median": 1.0,
+    "max": 4
+   },
+   "cue_disagree_weighted": {
+    "walking": 0.45652173913043476,
+    "looking": 0.3115942028985507,
+    "crosswalk": 0.2608695652173913,
+    "signal": 0.2391304347826087,
+    "intersection": 0.13043478260869565,
+    "control2": 0.2608695652173913,
+    "control3": 0.2608695652173913
+   },
+   "walking_differs_encounter_weight": 21.0,
+   "f_oracle_3L": 0.22101449275362317,
+   "f_oracle_2L": 0.22101449275362317,
+   "ceiling_R1_R2_3L": 0.8894927536231885,
+   "ceiling_R1_R2_2L": 0.8894927536231885,
+   "h_ratio_B_over_A": {
+    "median": 0.9613877972041575,
+    "q25": 0.5974681815602377,
+    "q75": 1.4687368532443439
+   },
+   "centre_dist_px": {
+    "median": 236.85423664109695,
+    "q25": 132.328873866782,
+    "q75": 462.6399093282692
+   },
+   "hB_px": {
+    "median": 141.78500000000003,
+    "q25": 74.14999999999998,
+    "q75": 166.30000000000007
+   },
+   "hA_px": {
+    "median": 141.86,
+    "q25": 84.96999999999997,
+    "q75": 242.61499999999998
+   },
+   "occlusion_B_t15": {
+    "none": 43,
+    "part": 18,
+    "full": 13
+   }
+  },
+  "irrelevant_pool": {
+   "pairs": 59,
+   "encounters": 35
+  }
+ },
+ "val": {
+  "primary": {
+   "crossers_in_S1": 53,
+   "encounters": 2,
+   "unique_B": 1,
+   "pairs": 2,
+   "clips": 1,
+   "encounters_per_clip": {
+    "min": 2,
+    "median": 2.0,
+    "max": 2
+   },
+   "largest_clip_share": 1.0,
+   "largest_clip": "set06/video_0002",
+   "Bs_per_encounter": {
+    "min": 1,
+    "median": 1.0,
+    "max": 1
+   },
+   "cue_disagree_weighted": {
+    "walking": 0.0,
+    "looking": 0.0,
+    "crosswalk": 0.0,
+    "signal": 0.0,
+    "intersection": 0.0,
+    "control2": 0.0,
+    "control3": 0.0
+   },
+   "walking_differs_encounter_weight": 0.0,
+   "f_oracle_3L": 1.0,
+   "f_oracle_2L": 1.0,
+   "ceiling_R1_R2_3L": 0.5,
+   "ceiling_R1_R2_2L": 0.5,
+   "h_ratio_B_over_A": {
+    "median": 0.6151359243485184,
+    "q25": 0.5922192478382254,
+    "q75": 0.6380526008588112
+   },
+   "centre_dist_px": {
+    "median": 143.1762750477718,
+    "q25": 122.33786954288274,
+    "q75": 164.01468055266088
+   },
+   "hB_px": {
+    "median": 62.875,
+    "q25": 61.98750000000001,
+    "q75": 63.76249999999999
+   },
+   "hA_px": {
+    "median": 103.0,
+    "q25": 97.72000000000003,
+    "q75": 108.27999999999997
+   },
+   "occlusion_B_t15": {
+    "none": 2
+   }
+  },
+  "sensitivity": {
+   "crossers_in_S1": 53,
+   "encounters": 2,
+   "unique_B": 1,
+   "pairs": 2,
+   "clips": 1,
+   "encounters_per_clip": {
+    "min": 2,
+    "median": 2.0,
+    "max": 2
+   },
+   "largest_clip_share": 1.0,
+   "largest_clip": "set06/video_0002",
+   "Bs_per_encounter": {
+    "min": 1,
+    "median": 1.0,
+    "max": 1
+   },
+   "cue_disagree_weighted": {
+    "walking": 0.0,
+    "looking": 0.0,
+    "crosswalk": 0.0,
+    "signal": 0.0,
+    "intersection": 0.0,
+    "control2": 0.0,
+    "control3": 0.0
+   },
+   "walking_differs_encounter_weight": 0.0,
+   "f_oracle_3L": 1.0,
+   "f_oracle_2L": 1.0,
+   "ceiling_R1_R2_3L": 0.5,
+   "ceiling_R1_R2_2L": 0.5,
+   "h_ratio_B_over_A": {
+    "median": 0.6151359243485184,
+    "q25": 0.5922192478382254,
+    "q75": 0.6380526008588112
+   },
+   "centre_dist_px": {
+    "median": 143.1762750477718,
+    "q25": 122.33786954288274,
+    "q75": 164.01468055266088
+   },
+   "hB_px": {
+    "median": 62.875,
+    "q25": 61.98750000000001,
+    "q75": 63.76249999999999
+   },
+   "hA_px": {
+    "median": 103.0,
+    "q25": 97.72000000000003,
+    "q75": 108.27999999999997
+   },
+   "occlusion_B_t15": {
+    "none": 2
+   }
+  },
+  "irrelevant_pool": {
+   "pairs": 6,
+   "encounters": 3
+  }
+ }
+}

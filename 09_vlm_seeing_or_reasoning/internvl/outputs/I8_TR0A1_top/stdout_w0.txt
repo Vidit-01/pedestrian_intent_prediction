@@ -1,0 +1,17 @@
+[w0] I8_TR0A1_top: 118/118 jobs, 15 peds; conds {'R0': 60, 'PT': 58}; views {'full': 118}; GPUs ['GPU-0c77d4df-890b-f169-2425-b01306c5c07b', 'GPU-13daa7d0-a775-071e-4c81-4ad2212612da']
+[w0] data: /kaggle/input/notebooks/rushabh26/pid-vlm-pilot-data-test/pie_test/samples_test_S1.jsonl sha256 cb02d817eb8c5fd4 rows 694
+[w0] torch 2.11.0+cu130 transformers 4.51.3
+A new version of the following files was downloaded from https://huggingface.co/OpenGVLab/InternVL3-8B:
+- modeling_internvl_chat.py
+- conversation.py
+- modeling_intern_vit.py
+. Make sure to double-check they do not contain any added malicious code. To avoid downloading new versions of the code file, you can pin a revision.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797091279.468022     222 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+FlashAttention2 is not installed.
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:11<00:33, 11.23s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:22<00:22, 11.40s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:38<00:13, 13.18s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:43<00:00, 10.02s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:43<00:00, 10.81s/it]
+[w0] loaded; params by device {'cuda:0': 469, 'cuda:1': 216} template internvl2_5 num_image_token 256
+[w0] 118 jobs to score, 0 already done
+[w0] 0/118 0.1 min s=0.748 mass=1.000 top='Yes' 5.34s/pass
+[w0] determinism max |ds| = 0.0
+[w0] DONE

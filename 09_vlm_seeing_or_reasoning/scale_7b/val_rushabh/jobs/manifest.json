@@ -1,0 +1,26 @@
+{
+ "V7_D3a": {
+  "n": 8136,
+  "n_peds": 239,
+  "sha256": "635a977666c1a9c9eb3d2aa72f62fa462278cf89206ff3536d8a8125a30c4c42",
+  "cap_h": 4.6
+ },
+ "V7_D3b": {
+  "n": 2380,
+  "n_peds": 119,
+  "sha256": "350923163de8a96a0e277fd0eecc473d8e14c9260273aac9d444ff01bf18eb11",
+  "cap_h": 4.3
+ },
+ "V7_R0V": {
+  "n": 956,
+  "n_peds": 239,
+  "sha256": "3d7b1a74940072587b74a8d9c2a8dbc00b02228e7db160f7e0acf7d67948217f",
+  "cap_h": 2.8
+ },
+ "V7_D5": {
+  "n": 956,
+  "n_peds": 239,
+  "sha256": "478b1e3733eb0ac4dd5d66931a9bc6192dadc95b7eda118ecdafd007ab953d21",
+  "cap_h": 0.5
+ }
+}

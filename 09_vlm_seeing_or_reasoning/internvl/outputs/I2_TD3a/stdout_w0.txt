@@ -1,0 +1,22 @@
+[w0] I2_TD3a: 2320/4620 jobs, 116 peds; conds {'P': 2320}; views {'full': 1160, 'person': 464, 'scene': 696}; GPUs ['GPU-8c8d98dd-dfac-8e34-8795-773f4db99290', 'GPU-7ea0da03-23cb-5264-6deb-8e31c218deb5']
+[w0] data: /kaggle/input/notebooks/siddheshnadkarni/pid-vlm-pilot-data-test/pie_test/samples_test_S1.jsonl sha256 cb02d817eb8c5fd4 rows 694
+[w0] torch 2.11.0+cu130 transformers 4.51.3
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797067145.690490     129 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+FlashAttention2 is not installed.
+[w0] loaded; params by device {'cuda:0': 685} template internvl2_5 num_image_token 256
+[w0] 2320 jobs to score, 0 already done
+[w0] 0/2320 0.0 min s=-2.689 mass=1.000 top='No' 2.55s/pass
+[w0] 200/2320 11.3 min s=0.739 mass=1.000 top='Yes' 3.14s/pass
+[w0] 400/2320 22.5 min s=1.455 mass=1.000 top='Yes' 3.17s/pass
+[w0] 600/2320 33.7 min s=1.223 mass=1.000 top='Yes' 3.15s/pass
+[w0] 800/2320 44.9 min s=0.077 mass=1.000 top='Yes' 3.15s/pass
+[w0] 1000/2320 56.2 min s=-0.867 mass=1.000 top='No' 3.18s/pass
+[w0] 1200/2320 67.4 min s=0.276 mass=1.000 top='Yes' 3.14s/pass
+[w0] 1400/2320 78.6 min s=-0.338 mass=1.000 top='No' 3.14s/pass
+[w0] 1600/2320 89.9 min s=-1.878 mass=1.000 top='No' 3.10s/pass
+[w0] 1800/2320 101.1 min s=-5.454 mass=1.000 top='No' 3.14s/pass
+[w0] 2000/2320 112.4 min s=-2.592 mass=1.000 top='No' 3.14s/pass
+[w0] 2200/2320 123.6 min s=-0.394 mass=1.000 top='No' 3.13s/pass
+[w0] determinism max |ds| = 0.0
+[w0] DONE

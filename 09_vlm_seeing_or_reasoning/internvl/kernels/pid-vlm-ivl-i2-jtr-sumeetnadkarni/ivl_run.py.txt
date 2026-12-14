@@ -1,0 +1,695 @@
+RUN_TAG = "I2_JTR"
+MODEL_ID = "OpenGVLab/InternVL3-2B"
+MODEL_REV = "899155015275a9b7338c7f4677e19c784e0e5a21"
+FAMILY = "internvl"
+WIDTH = 672
+IVL_SIZE = 448
+SAMPLES_FILE = "samples_jaad_all_S1.jsonl"
+EXPECT_SAMPLES_SHA = "15227cd704bd0eaa56c586c510e8ca9dc67ed43e3b5d57cbf5e597345da9ef9a"
+N_GPU_MODEL = 1
+GPU0_LAYERS = 0
+EXPECT_IDS = [9454, 2753]
+DETERMINISM_N = 10
+MAX_SCORING_H = 2.0
+JOBS_B64 = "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"
+
+
+# ==== pidvlm.py : shared code for the PID-VLM pilot (samples, renderer, prompt) ====
+# Tested locally; inlined verbatim into the Kaggle kernels by build_kernels.py.
+import json, os, random, zlib
+import xml.etree.ElementTree as ET
+from collections import Counter, defaultdict
+
+import numpy as np
+import cv2
+
+SPLITS = {"train": ["set01", "set02", "set04"], "val": ["set05", "set06"], "test": ["set03"]}
+OBS, TTE_MIN, TTE_MAX, PRE = 16, 30, 60, 30
+OVERLAP = 0.6                                   # Kotseruba configs_default.yaml: 0.6 for PIE
+TTE_STEP = max(1, int((1 - OVERLAP) * OBS))     # = 6 -> TTE in {30,36,...,60}, as action_predict.get_data_sequence
+IMG_W, IMG_H = 1920, 1080
+SEED = 0
+
+# ------------------------------------------------------------------ prompt (pilot.md §3)
+SYSTEM = "You are the perception module of a car with a front-facing camera."
+SPEED_TMPL = "Over the last 0.5 seconds, the car's speed changed from {v0:.0f} km/h to {v1:.0f} km/h."
+QUESTION = "Will this pedestrian start crossing the road in front of the car within the next 2 seconds?"
+
+
+def user_text(speed, order, v0=None, v1=None):
+    """order 'YN' -> 'Options: Yes / No', 'NY' -> 'Options: No / Yes'."""
+    lines = ["The pedestrian of interest is marked with a red box."]
+    if speed:
+        lines.append(SPEED_TMPL.format(v0=v0, v1=v1))
+    lines.append(QUESTION)
+    a, b = ("Yes", "No") if order == "YN" else ("No", "Yes")
+    lines.append(f"Options: {a} / {b}. Answer with one word.")
+    return "\n".join(lines)
+
+
+# ------------------------------------------------------------------ local annotation parser
+# Mirrors PIE.generate_database fields used here. Used only for local testing; on Kaggle the
+# official pie_data.PIE.generate_database() is used and compared with this parser.
+_CROSS = {"not-crossing": 0, "crossing": 1, "crossing-irrelevant": -1}
+_CROSSING = {"not-crossing": 0, "crossing": 1, "irrelevant": -1}
+
+
+def load_db_local(root, sets):
+    db = {}
+    for s in sets:
+        db[s] = {}
+        adir = os.path.join(root, "annotations", s)
+        for fn in sorted(os.listdir(adir)):
+            if not fn.endswith("_annt.xml"):
+                continue
+            v = fn.replace("_annt.xml", "")
+            tree = ET.parse(os.path.join(adir, fn))
+            peds = {}
+            for t in tree.findall("./track"):
+                if t.get("label") != "pedestrian":
+                    continue
+                boxes = t.findall("./box")
+                pid = boxes[0].find('./attribute[@name="id"]').text
+                d = {"frames": [], "bbox": [], "behavior": {"cross": []}}
+                for b in boxes:
+                    if int(b.get("outside")) == 1:
+                        continue
+                    d["bbox"].append([float(b.get(k)) for k in ("xtl", "ytl", "xbr", "ybr")])
+                    d["frames"].append(int(b.get("frame")))
+                    d["behavior"]["cross"].append(_CROSS[b.find('./attribute[@name="cross"]').text])
+                peds[pid] = d
+            at = ET.parse(os.path.join(root, "annotations_attributes", s, v + "_attributes.xml"))
+            for p in at.findall("./pedestrian"):
+                a = {}
+                for k, val in p.items():
+                    if "id" in k:
+                        continue
+                    try:
+                        a[k] = float(val) if k == "intention_prob" else int(val)
+                    except ValueError:
+                        a[k] = _CROSSING[val] if k == "crossing" else val
+                if p.get("id") in peds:
+                    peds[p.get("id")]["attributes"] = a
+            veh = {}
+            for f in ET.parse(os.path.join(root, "annotations_vehicle", s, v + "_obd.xml")).findall("./frame"):
+                veh[int(f.get("id"))] = {k: float(x) for k, x in f.attrib.items() if k != "id"}
+            db[s][v] = {"ped_annotations": peds, "vehicle_annotations": veh}
+    return db
+
+
+# ------------------------------------------------------------------ samples
+def _speed_fields(speed, f0, f1):
+    traj = [speed.get(f) for f in range(f0 - PRE, f1 + 1)]       # 30 pre-frames + 16 window = 46 values
+    win = [speed.get(f) for f in range(f0, f1 + 1)]
+    ok = [x for x in traj if x is not None]
+    okw = [x for x in win if x is not None]
+    return dict(speed_traj=traj, v0=speed.get(f0), v1=speed.get(f1),
+                v_mean=(sum(okw) / len(okw)) if okw else None,
+                v_range_win_pre=(max(ok) - min(ok)) if ok else None,
+                speed_missing=sum(x is None for x in traj))
+
+
+def _row(s, v, pid, p, i, by_frame, speed, **extra):
+    frames, boxes, a = p["frames"], p["bbox"], p["attributes"]
+    win = frames[i:i + OBS]
+    r = dict(set=s, video=v, ped=pid, label=int(a["crossing"] > 0), crossing_attr=a["crossing"],
+             irrelevant=int(a["crossing"] == -1), f0=win[0], f1=win[-1], frames=win,
+             contiguous=int(win[-1] - win[0] == OBS - 1),
+             boxes=[list(map(float, b)) for b in boxes[i:i + OBS]],
+             others={str(f): [list(map(float, b)) for q, b in by_frame[f] if q != pid] for f in win},
+             intention=a.get("intention_prob"), crossing_point=a.get("crossing_point"),
+             track_start=frames[0], track_end=frames[-1], track_len=len(frames))
+    r.update(_speed_fields(speed, win[0], win[-1]))
+    r.update(extra)
+    return r
+
+
+def _video_index(vid):
+    speed = {int(f): d["OBD_speed"] for f, d in vid["vehicle_annotations"].items()}
+    by_frame = defaultdict(list)
+    for pid, p in vid["ped_annotations"].items():
+        for f, b in zip(p["frames"], p["bbox"]):
+            by_frame[f].append((pid, b))
+    return speed, by_frame
+
+
+def build_s1(db, sets, seed=SEED):
+    """Event-anchored windows exactly as Kotseruba's action_predict.get_data_sequence on top of
+    pie_data._get_crossing (seq_type='crossing'): track truncated at crossing_point (inclusive), length L;
+    window start i in range(L-16-60, L-16-30+1, 6); tte = L-(i+16). Irrelevant pedestrians (crossing=-1)
+    are kept with label 0, as in the generator (activities = crossing > 0). Windows with i<0 (which the
+    benchmark would slice with negative indices) are dropped and logged. One window per track, seed 0."""
+    rng, log, rows = random.Random(seed), Counter(), []
+    for s in sets:
+        for v, vid in sorted(db[s].items()):
+            speed, by_frame = _video_index(vid)
+            for pid, p in sorted(vid["ped_annotations"].items()):
+                a, frames = p["attributes"], p["frames"]
+                cp = a.get("crossing_point")
+                if cp not in frames:
+                    log["cp_not_in_track"] += 1
+                    continue
+                if a["crossing"] != 1:     # PIE README: non-crosser crossing_point = last frame - 3 (check)
+                    log[f"noncross_cp_minus_last={cp - frames[-1]}"] += 1
+                L = frames.index(cp) + 1
+                cands = []
+                for i in range(L - OBS - TTE_MAX, L - OBS - TTE_MIN + 1, TTE_STEP):
+                    if i < 0:
+                        log["neg_start_window_dropped"] += 1
+                        continue
+                    cands.append(i)
+                if not cands:
+                    log["no_valid_window"] += 1
+                    continue
+                i = rng.choice(cands)
+                row = _row(s, v, pid, p, i, by_frame, speed, tte=L - (i + OBS), event=cp,
+                           n_cands=len(cands))
+                log["noncontiguous_window"] += 1 - row["contiguous"]
+                rows.append(row)
+    return rows, log
+
+
+def build_s2(db, sets, seed=SEED, nbins=10):
+    """Phase-matched windows (pilot.md §1, our approximation of Shekh et al.).
+    Candidate windows: 16 consecutive annotated frames ending at or before crossing_point and containing
+    no frame with behaviour cross == 1. Positives: the latest candidate. r = (end frame - track start) /
+    track length (frames). Non-crossers: draw a bin from the positives' r histogram (10 equal bins, seed 0),
+    choose uniformly among the track's candidates in that bin; if the drawn bin is empty for this track,
+    redraw among the bins where the track has candidates (weights = positives' histogram); drop the track
+    if none of its candidate bins has positive mass."""
+    log, pos_rows, neg_tracks = Counter(), [], []
+    for s in sets:
+        for v, vid in sorted(db[s].items()):
+            speed, by_frame = _video_index(vid)
+            for pid, p in sorted(vid["ped_annotations"].items()):
+                a, frames, cross = p["attributes"], p["frames"], p["behavior"]["cross"]
+                cp = a.get("crossing_point")
+                if cp not in frames:
+                    log["cp_not_in_track"] += 1
+                    continue
+                L = frames.index(cp) + 1
+                T = frames[-1] - frames[0] + 1
+                cands = []
+                for i in range(0, L - OBS + 1):
+                    if any(c == 1 for c in cross[i:i + OBS]):
+                        continue
+                    end = frames[i + OBS - 1]
+                    cands.append((i, (end - frames[0]) / T))
+                if not cands:
+                    log["s2_no_valid_window"] += 1
+                    continue
+                if a["crossing"] == 1:
+                    i, r = cands[-1]
+                    pos_rows.append(_row(s, v, pid, p, i, by_frame, speed, r=r, event=cp,
+                                         tte=cp - frames[i + OBS - 1], n_cands=len(cands)))
+                else:
+                    neg_tracks.append((s, v, pid, p, cands, by_frame, speed))
+    hist = np.histogram([r["r"] for r in pos_rows], bins=nbins, range=(0, 1))[0].astype(float)
+    rng = random.Random(seed)
+    rows = list(pos_rows)
+    for s, v, pid, p, cands, by_frame, speed in neg_tracks:
+        binof = lambda r: min(int(r * nbins), nbins - 1)
+        b = rng.choices(range(nbins), weights=hist)[0]
+        inb = [c for c in cands if binof(c[1]) == b]
+        if not inb:
+            avail = sorted({binof(c[1]) for c in cands})
+            w = [hist[k] for k in avail]
+            if sum(w) == 0:
+                log["s2_neg_dropped_no_bin_mass"] += 1
+                continue
+            b = rng.choices(avail, weights=w)[0]
+            inb = [c for c in cands if binof(c[1]) == b]
+            log["s2_neg_bin_redrawn"] += 1
+        i, r = rng.choice(inb)
+        cp = p["attributes"]["crossing_point"]
+        rows.append(_row(s, v, pid, p, i, by_frame, speed, r=r, event=cp,
+                         tte=cp - p["frames"][i + OBS - 1], n_cands=len(cands)))
+    rows.sort(key=lambda r: (r["set"], r["video"], r["ped"]))
+    log["s2_pos_r_hist"] = hist.astype(int).tolist()
+    return rows, log
+
+
+def smoke_subset(rows, n=40, frac_pos=0.3, seed=SEED):
+    """First n S1 tracks after a seeded shuffle, stratified to ~30% positives."""
+    order = list(range(len(rows)))
+    random.Random(seed).shuffle(order)
+    npos = round(n * frac_pos)
+    pos = [k for k in order if rows[k]["label"] == 1][:npos]
+    neg = [k for k in order if rows[k]["label"] == 0][:n - len(pos)]
+    return sorted(rows[k]["ped"] for k in pos + neg)
+
+
+# ------------------------------------------------------------------ geometry / renderer
+RED = (0, 0, 255)          # BGR
+GRAY = 128
+
+
+def canvas_hw(width):
+    return round(IMG_H * width / IMG_W), width     # 672 -> 378, 896 -> 504
+
+
+def _scale_box(b, sc):
+    return [b[0] * sc, b[1] * sc, b[2] * sc, b[3] * sc]
+
+
+def expand_box(b, f=1.10):
+    cx, cy, w, h = (b[0] + b[2]) / 2, (b[1] + b[3]) / 2, b[2] - b[0], b[3] - b[1]
+    return [cx - f * w / 2, cy - f * h / 2, cx + f * w / 2, cy + f * h / 2]
+
+
+def _ibox(b, H, W):
+    x1, y1 = max(0, int(np.floor(b[0]))), max(0, int(np.floor(b[1])))
+    x2, y2 = min(W, int(np.ceil(b[2]))), min(H, int(np.ceil(b[3])))
+    return x1, y1, x2, y2
+
+
+def fill_ring_mean(img, b, ring):
+    """Fill box b (float, canvas px) with the per-channel mean of a `ring`-px band around it."""
+    H, W = img.shape[:2]
+    x1, y1, x2, y2 = _ibox(b, H, W)
+    if x2 <= x1 or y2 <= y1:
+        return img
+    X1, Y1, X2, Y2 = max(0, x1 - ring), max(0, y1 - ring), min(W, x2 + ring), min(H, y2 + ring)
+    m = np.ones((Y2 - Y1, X2 - X1), bool)
+    m[y1 - Y1:y2 - Y1, x1 - X1:x2 - X1] = False
+    region = img[Y1:Y2, X1:X2]
+    mean = region[m].reshape(-1, 3).mean(0) if m.any() else np.full(3, GRAY)
+    img[y1:y2, x1:x2] = np.round(mean).astype(np.uint8)
+    return img
+
+
+def draw_box(img, b, color=RED, th=2):
+    cv2.rectangle(img, (int(round(b[0])), int(round(b[1]))), (int(round(b[2])), int(round(b[3]))), color, th)
+    return img
+
+
+def _overlap(a, b):
+    return a[0] < b[2] and b[0] < a[2] and a[1] < b[3] and b[1] < a[3]
+
+
+def area_offsets(row, width, k=3, seed=SEED, margin=3, tries=5000):
+    """K seeded per-track offsets (dx, dy) in canvas px. The shifted expanded target box must stay inside the
+    frame and must not overlap the (expanded + margin) target box or any other annotated pedestrian box,
+    in all 16 frames. Returns (offsets, n_tries_used)."""
+    H, W = canvas_hw(width)
+    sc = width / IMG_W
+    tb = [expand_box(_scale_box(b, sc)) for b in row["boxes"]]
+    keep_out = [[[t[0] - margin, t[1] - margin, t[2] + margin, t[3] + margin]] +
+                [_scale_box(o, sc) for o in row["others"][str(f)]] for t, f in zip(tb, row["frames"])]
+    dx_lo, dx_hi = -min(t[0] for t in tb), W - max(t[2] for t in tb)
+    dy_lo, dy_hi = -min(t[1] for t in tb), H - max(t[3] for t in tb)
+    if dx_lo > dx_hi or dy_lo > dy_hi:
+        return [], 0
+    rng = random.Random(zlib.crc32(f"{seed}|{row['ped']}|{width}".encode()))
+    out = []
+    for n in range(1, tries + 1):
+        dx, dy = rng.uniform(dx_lo, dx_hi), rng.uniform(dy_lo, dy_hi)
+        ok = True
+        for t, ko in zip(tb, keep_out):
+            p = [t[0] + dx, t[1] + dy, t[2] + dx, t[3] + dy]
+            if any(_overlap(p, q) for q in ko):
+                ok = False
+                break
+        if ok:
+            out.append((dx, dy))
+            if len(out) == k:
+                return out, n
+    return out, tries
+
+
+def render(frames_bgr, row, kind, width, offset=None):
+    """frames_bgr: list of 16 canvas-size BGR uint8 images (already resized to `width`).
+    kind in {'full','gray','pedmask','areamask'}. Returns list of 16 BGR images."""
+    H, W = canvas_hw(width)
+    sc = width / IMG_W
+    ring = max(1, round(10 * width / 672))
+    out = []
+    for k, img in enumerate(frames_bgr):
+        assert img.shape[:2] == (H, W), (img.shape, H, W)
+        tb = _scale_box(row["boxes"][k], sc)
+        if kind == "gray":
+            out.append(np.full((H, W, 3), GRAY, np.uint8))
+            continue
+        im = img.copy()
+        if kind == "pedmask":
+            fill_ring_mean(im, expand_box(tb), ring)
+        elif kind == "areamask":
+            e = expand_box(tb)
+            fill_ring_mean(im, [e[0] + offset[0], e[1] + offset[1], e[2] + offset[0], e[3] + offset[1]], ring)
+        elif kind != "full":
+            raise ValueError(kind)
+        out.append(draw_box(im, tb))
+    return out
+
+
+def load_frames(frame_dir, row, width):
+    d = os.path.join(frame_dir, f"w{width}", row["set"], row["video"])
+    imgs = [cv2.imread(os.path.join(d, f"{f:05d}.jpg")) for f in row["frames"]]
+    missing = [f for f, im in zip(row["frames"], imgs) if im is None]
+    if missing:
+        raise FileNotFoundError(f"{row['ped']}: missing frames {missing[:5]} in {d}")
+    return imgs
+
+
+def contact_sheet(imgs, cols=4, label=None, scale=0.5):
+    th = [cv2.resize(i, None, fx=scale, fy=scale, interpolation=cv2.INTER_AREA) for i in imgs]
+    while len(th) % cols:
+        th.append(np.zeros_like(th[0]))
+    sheet = cv2.vconcat([cv2.hconcat(th[r:r + cols]) for r in range(0, len(th), cols)])
+    if label:
+        cv2.putText(sheet, label, (5, 18), cv2.FONT_HERSHEY_SIMPLEX, 0.5, (0, 255, 0), 1)
+    return sheet
+
+
+# ------------------------------------------------------------------ scoring jobs
+# condition -> (sample set, rendering, speed sentence on?)
+CONDITIONS = {
+    "C1": ("S1", "full", True), "C2": ("S1", "full", False),
+    "C3": ("S1", "gray", True), "C4": ("S1", "gray", False),
+    "C5": ("S1", "pedmask", True), "C6": ("S1", "areamask", True),
+    "C7": ("S2", "full", True), "C8": ("S2", "full", False),
+}
+
+
+def make_jobs(s1_rows, s2_rows, width, peds=None, k_area=3):
+    """One job = (track, condition, area-offset index, order). Grouped per (sample, rendering)."""
+    jobs, notes = [], Counter()
+    by = {"S1": {r["ped"]: r for r in s1_rows}, "S2": {r["ped"]: r for r in s2_rows}}
+    for samp in ("S1", "S2"):
+        for ped, row in sorted(by[samp].items()):
+            if peds is not None and ped not in peds:
+                continue
+            offs = None
+            for cond, (cs, kind, spd) in CONDITIONS.items():
+                if cs != samp:
+                    continue
+                if spd and (row["v0"] is None or row["v1"] is None):
+                    notes[f"{cond}_no_speed"] += 1
+                    continue
+                if kind == "areamask":
+                    if offs is None:
+                        offs, _ = area_offsets(row, width, k=k_area)
+                    if len(offs) < k_area:
+                        notes["C6_short_offsets"] += 1
+                    reps = [(j, o) for j, o in enumerate(offs)]
+                else:
+                    reps = [(-1, None)]
+                for j, o in reps:
+                    for order in ("YN", "NY"):
+                        jobs.append(dict(sample=samp, ped=ped, cond=cond, kind=kind, speed=spd,
+                                         area_idx=j, offset=o, order=order))
+    return jobs, notes
+
+
+import torch, time, os, json
+def tok_of(proc):
+    return proc.tokenizer if FAMILY == "qwen" else proc
+
+
+def vision_modules(model):
+    return {"qwen": lambda: [model.visual], "internvl": lambda: [model.vision_model, model.mlp1],
+            "qwen_text": lambda: []}[FAMILY]()
+
+
+def frames_for(j):
+    import cv2
+    row = ROWS[j["ped"]]
+    if j["view"] == "full":
+        return render(load_frames(FR, row, WIDTH), row, "full", WIDTH)
+    d = os.path.join(CROPS, j["view"], j["ped"])
+    imgs = [cv2.imread(os.path.join(d, f"{k:02d}.jpg")) for k in range(16)]
+    assert all(im is not None for im in imgs), f"missing crop frames {d}"
+    return imgs
+
+
+def build_inputs(proc, frames_bgr, text, dev):
+    import numpy as np
+    if FAMILY in ("qwen", "qwen_text"):
+        if frames_bgr is None:
+            msgs = [{"role": "system", "content": SYSTEM}, {"role": "user", "content": text}] \
+                if FAMILY == "qwen_text" else \
+                [{"role": "system", "content": [{"type": "text", "text": SYSTEM}]},
+                 {"role": "user", "content": [{"type": "text", "text": text}]}]
+            chat = proc.apply_chat_template(msgs, tokenize=False, add_generation_prompt=True)
+            tk = proc if FAMILY == "qwen_text" else proc.tokenizer
+            enc = tk(chat, return_tensors="pt")
+            return chat, {"input_ids": enc["input_ids"].to(dev), "attention_mask": enc["attention_mask"].to(dev)}
+        vid = np.stack([f[:, :, ::-1] for f in frames_bgr])
+        msgs = [{"role": "system", "content": [{"type": "text", "text": SYSTEM}]},
+                {"role": "user", "content": [{"type": "video"}, {"type": "text", "text": text}]}]
+        chat = proc.apply_chat_template(msgs, tokenize=False, add_generation_prompt=True)
+        return chat, proc(text=[chat], videos=[vid], fps=30.0, return_tensors="pt").to(dev)
+    import copy
+    tpl = copy.deepcopy(MODEL_HOLDER["model"].conv_template)
+    tpl.system_message = SYSTEM
+    if frames_bgr is None:
+        tpl.append_message(tpl.roles[0], text); tpl.append_message(tpl.roles[1], None)
+        chat = tpl.get_prompt()
+        enc = proc(chat, return_tensors="pt")
+        return chat, {"input_ids": enc["input_ids"].to(dev), "attention_mask": enc["attention_mask"].to(dev)}
+    import torchvision.transforms as T
+    from PIL import Image
+    from torchvision.transforms.functional import InterpolationMode
+    tf = T.Compose([T.Resize((IVL_SIZE, IVL_SIZE), interpolation=InterpolationMode.BICUBIC), T.ToTensor(),
+                    T.Normalize(mean=(0.485, 0.456, 0.406), std=(0.229, 0.224, 0.225))])
+    pv = torch.stack([tf(Image.fromarray(np.ascontiguousarray(f[:, :, ::-1]))) for f in frames_bgr])
+    q = "".join(f"Frame{i + 1}: <image>\n" for i in range(len(frames_bgr))) + text
+    tpl.append_message(tpl.roles[0], q); tpl.append_message(tpl.roles[1], None)
+    chat = tpl.get_prompt()
+    query = chat
+    for _ in range(len(frames_bgr)):
+        query = query.replace("<image>", "<img>" + "<IMG_CONTEXT>" * MODEL_HOLDER["model"].num_image_token + "</img>", 1)
+    enc = proc(query, return_tensors="pt")
+    return chat, {"input_ids": enc["input_ids"].to(dev), "attention_mask": enc["attention_mask"].to(dev),
+                  "pixel_values": pv.to(dev)}
+
+
+def forward_logits(model, inp):
+    if FAMILY in ("qwen", "qwen_text") or "pixel_values" not in inp:
+        if FAMILY == "internvl":
+            return model.language_model(input_ids=inp["input_ids"], attention_mask=inp["attention_mask"]).logits[0, -1]
+        return model(**inp).logits[0, -1]
+    vdt = next(model.vision_model.parameters()).dtype
+    vit = model.extract_feature(inp["pixel_values"].to(vdt))
+    ids = inp["input_ids"]
+    emb = model.language_model.get_input_embeddings()(ids)
+    B, N, C = emb.shape
+    emb = emb.reshape(B * N, C)
+    sel = ids.reshape(-1) == model.img_context_token_id
+    assert int(sel.sum()) == vit.shape[0] * vit.shape[1]
+    emb[sel] = vit.reshape(-1, C).to(emb.dtype)
+    return model.language_model(inputs_embeds=emb.reshape(B, N, C), attention_mask=inp["attention_mask"]).logits[0, -1]
+
+
+def score(model, proc, frames, text, dev, yes_id, no_id):
+    chat, inp = build_inputs(proc, frames, text, dev)
+    torch.cuda.synchronize(dev)
+    t0 = time.time()
+    with torch.inference_mode():
+        logits = forward_logits(model, inp)
+    torch.cuda.synchronize(dev)
+    head_dtype = str(logits.dtype)
+    logits = logits.float()
+    lp = logits.log_softmax(-1)
+    top = int(lp.argmax())
+    return dict(s=float(lp[yes_id] - lp[no_id]), lp_yes=float(lp[yes_id]), lp_no=float(lp[no_id]),
+                mass=float(lp[yes_id].exp() + lp[no_id].exp()), top_tok=tok_of(proc).decode([top]),
+                nan=bool(torch.isnan(logits).any()), secs=time.time() - t0, n_tok=int(inp["input_ids"].shape[1]),
+                logits_dtype=head_dtype), chat
+
+
+def set_determinism(on):
+    """D24 fix: fixed cuDNN algorithm choice (no autotuning), deterministic kernels where torch has them."""
+    torch.backends.cudnn.benchmark = not on and torch.backends.cudnn.benchmark
+    torch.backends.cudnn.deterministic = bool(on)
+    torch.backends.cuda.matmul.allow_tf32 = False
+    torch.backends.cudnn.allow_tf32 = False
+    if on:
+        torch.use_deterministic_algorithms(True, warn_only=True)
+
+
+def diag_settings(k):
+    """DIAG_DET run: gpu0 = old settings (no flags, no warm-up), gpu1 = new (flags + warm-up)."""
+    return (k == 1) if globals().get("DIAG_DET") else bool(globals().get("DETERMINISTIC", True))
+
+
+
+
+# ==== ivl_run_kernel.py : InternVL3 production scorer (Kaggle T4 x2) ====
+# Assembled by internvl/build_runs.py into one script after: config constants, pilot src/pidvlm.py, and the frozen
+# scoring functions of seeing_or_reasoning/src/sor_score.py (tok_of .. diag_settings, VERBATIM; FAMILY = "internvl",
+# D13 input protocol, D14 fp32 final norm + lm_head). Loader = the Stage 0 smoke loader (IV-02).
+# One process per model copy: 8B = one copy over both GPUs (WORKER 0 of 1); 2B = one copy per GPU, two processes,
+# jobs sharded by pedestrian (WORKER k of 2, CUDA_VISIBLE_DEVICES=k). Run loop = the 7B scorer (sorted by ped/view/key,
+# 2 discarded warm-up passes, D12 fp32-vision NaN retry, incremental jsonl with resume, time guard, determinism check).
+import base64, gzip, glob, hashlib, json, os, subprocess, sys, time
+from collections import Counter
+
+OUT = "/kaggle/working"
+WORKER, NWORK = int(os.environ.get("IVL_WORKER", "0")), int(os.environ.get("IVL_NWORK", "1"))
+T_KERNEL = float(os.environ.get("IVL_T0", time.time()))
+
+
+def say(*a):
+    print(f"[w{WORKER}]", *a, flush=True)
+    with open(os.path.join(OUT, f"run_log_w{WORKER}.txt"), "a") as f:
+        print(*a, file=f)
+
+
+def find(name):
+    hits = sorted(glob.glob(f"/kaggle/input/**/{name}", recursive=True), key=len)
+    return hits[0] if hits else None
+
+
+ALL = [json.loads(l) for l in gzip.decompress(base64.b64decode(JOBS_B64)).decode().splitlines()]
+assert len({j["key"] for j in ALL}) == len(ALL), "duplicate job keys"
+PEDS = sorted({j["ped"] for j in ALL})
+MYPEDS = set(PEDS[WORKER::NWORK])
+JOBS = [j for j in ALL if j["ped"] in MYPEDS]
+q = subprocess.run(["nvidia-smi", "--query-gpu=index,uuid,name", "--format=csv,noheader"], capture_output=True, text=True).stdout
+GPU_UUID = [l.split(",")[1].strip() for l in q.strip().splitlines()]     # visible GPUs of this process, in order
+say(f"{RUN_TAG}: {len(JOBS)}/{len(ALL)} jobs, {len(MYPEDS)} peds; conds {dict(Counter(j['cond'] for j in JOBS))}; "
+    f"views {dict(Counter(j.get('view') for j in JOBS))}; GPUs {GPU_UUID}")
+
+ROWS, FR, CROPS, SAMPLES_SHA = {}, None, None, None
+if any(j["kind"] == "video" for j in JOBS):
+    s1 = find(SAMPLES_FILE)
+    assert s1, f"{SAMPLES_FILE} missing"
+    SAMPLES_SHA = hashlib.sha256(open(s1, "rb").read()).hexdigest()
+    if EXPECT_SAMPLES_SHA:
+        assert SAMPLES_SHA == EXPECT_SAMPLES_SHA, f"samples sha256 mismatch {SAMPLES_SHA}"
+    ROWS = {json.loads(l)["ped"]: json.loads(l) for l in open(s1)}
+    if any(j.get("view") == "full" for j in JOBS):
+        FR = f"/tmp/frames_root_w{WORKER}"
+        if not os.path.isdir(os.path.join(FR, "frames")):
+            os.makedirs(FR, exist_ok=True)
+            subprocess.run(["tar", "-xf", os.path.join(os.path.dirname(s1), "frames.tar"), "-C", FR], check=True)
+        FR = os.path.join(FR, "frames")
+    if any(j.get("view") in ("person", "scene") for j in JOBS):
+        CROPS = f"/tmp/crops_root_w{WORKER}"
+        if not os.path.isdir(os.path.join(CROPS, "crops")):
+            os.makedirs(CROPS, exist_ok=True)
+            ct = find("crops.tar")
+            assert ct, "crops.tar missing"
+            subprocess.run(["tar", "-xf", ct, "-C", CROPS], check=True)
+        CROPS = os.path.join(CROPS, "crops")
+    say(f"data: {s1} sha256 {SAMPLES_SHA[:16]} rows {len(ROWS)}")
+MODEL_HOLDER = {}
+
+import transformers  # noqa: E402
+from transformers import AutoConfig, AutoModel, AutoTokenizer  # noqa: E402
+say("torch", torch.__version__, "transformers", transformers.__version__)
+set_determinism(True)
+if N_GPU_MODEL == 1:
+    DMAP = {"": 0}
+else:
+    from accelerate import init_empty_weights
+    cfgm = AutoConfig.from_pretrained(MODEL_ID, revision=MODEL_REV, trust_remote_code=True)
+    with init_empty_weights():
+        meta = AutoModel.from_config(cfgm, trust_remote_code=True, torch_dtype=torch.float16)
+    nL = len(meta.language_model.model.layers)
+    DMAP = {}
+    for n, _ in meta.named_children():
+        if n != "language_model":
+            DMAP[n] = 0
+    for n, _ in meta.language_model.named_children():
+        if n != "model":
+            DMAP[f"language_model.{n}"] = 0
+    for n, _ in meta.language_model.model.named_children():
+        if n != "layers":
+            DMAP[f"language_model.model.{n}"] = 0
+    for i in range(nL):
+        DMAP[f"language_model.model.layers.{i}"] = 0 if i < GPU0_LAYERS else 1
+    del meta
+model = AutoModel.from_pretrained(MODEL_ID, revision=MODEL_REV, torch_dtype=torch.float16, low_cpu_mem_usage=True,
+                                  use_flash_attn=False, trust_remote_code=True, device_map=DMAP).eval()
+proc = AutoTokenizer.from_pretrained(MODEL_ID, revision=MODEL_REV, trust_remote_code=True, use_fast=False)
+model.img_context_token_id = proc.convert_tokens_to_ids("<IMG_CONTEXT>")
+model.language_model.config._attn_implementation = "sdpa"
+lm, head = model.language_model.model, model.language_model.lm_head
+lm.norm.float()                                                     # D14
+lm.norm.register_forward_pre_hook(lambda m, args: (args[0].float(), *args[1:]))
+head.weight = torch.nn.Parameter(head.weight.detach().clone().float(), requires_grad=False)
+if head.bias is not None:
+    head.bias = torch.nn.Parameter(head.bias.detach().clone().float(), requires_grad=False)
+emb = model.get_input_embeddings()
+assert emb.weight.dtype == torch.float16 and head.weight.data_ptr() != emb.weight.data_ptr()
+MODEL_HOLDER["model"] = model
+DEV = emb.weight.device
+assert next(model.vision_model.parameters()).device == DEV and next(model.mlp1.parameters()).device == DEV
+NG = torch.cuda.device_count()
+dev_of = Counter(str(p.device) for p in model.parameters())
+say("loaded; params by device", dict(dev_of), "template", model.template, "num_image_token", model.num_image_token)
+tk = tok_of(proc)
+IDS = {w: tk.encode(w, add_special_tokens=False) for w in ("Yes", "No")}
+assert len(IDS["Yes"]) == 1 and len(IDS["No"]) == 1, IDS
+YES, NO = IDS["Yes"][0], IDS["No"][0]
+assert [YES, NO] == EXPECT_IDS, (YES, NO)
+
+path = os.path.join(OUT, f"scores_{RUN_TAG}_w{WORKER}.jsonl")
+done = {json.loads(l)["key"] for l in open(path)} if os.path.exists(path) else set()
+mine = sorted([j for j in JOBS if j["key"] not in done], key=lambda j: (j["ped"], str(j.get("view")), j["key"]))
+say(f"{len(mine)} jobs to score, {len(done)} already done")
+for j in mine[:2]:                                                  # D24 warm-up, discarded
+    score(model, proc, frames_for(j) if j["kind"] == "video" else None, j["text"], DEV, YES, NO)
+
+
+def score_job(j, fr):
+    res, chat = score(model, proc, fr, j["text"], DEV, YES, NO)
+    res["retry_fp32_vision"] = False
+    if res["nan"] and j["kind"] == "video":                         # D12
+        try:
+            for m in vision_modules(model):
+                m.float()
+            res, chat = score(model, proc, fr, j["text"], DEV, YES, NO)
+            res["retry_fp32_vision"] = True
+        finally:
+            for m in vision_modules(model):
+                m.half()
+        say(f"NaN at {j['key']} -> retry s={res['s']} nan={res['nan']}")
+    return res, chat
+
+
+GPUS = ",".join(GPU_UUID[:N_GPU_MODEL])
+fh = open(path, "a")
+cache_key, cache, t0, stopped = None, None, time.time(), False
+for n, j in enumerate(mine):
+    if (time.time() - T_KERNEL) / 3600 > MAX_SCORING_H:
+        stopped = True
+        say(f"time guard: stopping after {n} jobs ({MAX_SCORING_H} h)")
+        break
+    fr = None
+    if j["kind"] == "video":
+        ck = (j["ped"], j["view"])
+        if ck != cache_key:
+            cache_key, cache = ck, frames_for(j)
+        fr = cache
+    res, chat = score_job(j, fr)
+    if n == 0:
+        json.dump(dict(chat=chat, n_tok=res["n_tok"], token_ids=IDS), open(os.path.join(OUT, f"prompt_example_w{WORKER}.json"), "w"), indent=1)
+    rec = {k: v for k, v in j.items() if k != "text"}
+    rec.update(res)
+    rec["gpus"] = GPUS
+    fh.write(json.dumps(rec) + "\n"); fh.flush()
+    if n % 200 == 0:
+        say(f"{n}/{len(mine)} {(time.time() - t0) / 60:.1f} min s={res['s']:.3f} mass={res['mass']:.3f} "
+            f"top={res['top_tok']!r} {res['secs']:.2f}s/pass")
+fh.close()
+
+recs = [json.loads(l) for l in open(path)]
+byk = {j["key"]: j for j in JOBS}
+if not stopped and recs:
+    out = []
+    for r in recs[:DETERMINISM_N]:
+        j = byk[r["key"]]
+        s2 = score(model, proc, frames_for(j) if j["kind"] == "video" else None, j["text"], DEV, YES, NO)[0]["s"]
+        out.append(dict(key=r["key"], s1=r["s"], s2=s2, abs_diff=abs(r["s"] - s2)))
+    det = dict(rescore=out, max_abs_diff=max(o["abs_diff"] for o in out))
+    json.dump(det, open(os.path.join(OUT, f"determinism_w{WORKER}.json"), "w"), indent=1)
+    say("determinism max |ds| =", det["max_abs_diff"])
+mem = {f"cuda:{d}": round(torch.cuda.max_memory_allocated(d) / 2**30, 2) for d in range(NG)}
+json.dump(dict(worker=WORKER, stopped_by_time_guard=stopped, peak_alloc_gb=mem, params_by_device=dict(dev_of),
+               samples_sha256=SAMPLES_SHA, answer_ids=IDS, gpu_uuid=GPU_UUID,
+               num_image_token=int(model.num_image_token), template=model.template),
+          open(os.path.join(OUT, f"worker_w{WORKER}.json"), "w"), indent=1)
+say("DONE")

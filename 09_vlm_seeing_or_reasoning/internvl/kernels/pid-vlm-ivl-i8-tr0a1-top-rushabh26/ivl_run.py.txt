@@ -1,0 +1,695 @@
+RUN_TAG = "I8_TR0A1_top"
+MODEL_ID = "OpenGVLab/InternVL3-8B"
+MODEL_REV = "853e3a797a661694b1b8ece0cb72dc2b23e3dac9"
+FAMILY = "internvl"
+WIDTH = 672
+IVL_SIZE = 448
+SAMPLES_FILE = "samples_test_S1.jsonl"
+EXPECT_SAMPLES_SHA = "cb02d817eb8c5fd42a3b831ed8732ca8418551eb258c505ca604c8b0eb9e3619"
+N_GPU_MODEL = 2
+GPU0_LAYERS = 10
+EXPECT_IDS = [9454, 2753]
+DETERMINISM_N = 10
+MAX_SCORING_H = 3.0
+JOBS_B64 = "H4sIACRvHWsC/+3c32+bSBAH8Pf7K1Z+uZcqNYPNj76cqr6nVRXpFOmkiotJg+xABDTuqb7//Rbitkmv7MDaU9bk+xQbB7yZmf0Iocx8ma3Tf2av1Mz/EH8IvOXu/Xz3xttdf9psdpfnsxdqdpeuHn3eHLkq8vbQ+3nz7j4psySvmwNvvOZAdZe2p9Tlp7T5PEu3zYfNJZuPi3KVls2Bh8uvs4eL3WertGgO1Onn9mIXN6nS351WdXN9VVyrLK/TUr9XWaVuk3KdrtQ2q29Uokr98u/i89lf+dv7tFS1PnWT6F+cny1VlTbrrV60R6+S8vdKtStUVzdJ/lH/vC6LW+UFan378kbVxdeX+mJ/ZpuNPk1/3aOFVHVS1uqqLKoqyz+2Vy2LZKVX11wpr5uV7r+qXZ4+3rzN9Z+l6Otq/tArvauzIq9eqcu0Ui/VeXGmXufVNn04SxV5qrY6Vmezf3/7YkjS+aVokh4ujySdFzpHOlMDk0S2O4keJ+k62VS/fis5Xf1kW/3DAitS/o5WbMDYH0zVflp8Y2X/0t3qDxj7g6naP2KSLHcS2e4k2N8rsMOrH/Z3BTZk7A+fg/3kuP0hY3/4HOwnx+0PGftD2H9I9ZNt9cP+rsBGjP3RVO3/rorrd/0RI380VflHS5HlLiLbXQT3ewV2eO3D/a7Axoz7MZ71j1/9MSN/jGf9ruwkst1JsL9XYIdXP+zvCCzNzfbTfPr3/I7L/zRF/6/9o6bI0Xt+x93fp4hsdxHc7xXY4bUP97sC6zHue1N1PzgZ9z3GfW+q7gcn477HuO/B/UNqn2xrH+53BZYY9wnP+MeufWLcJzzjd2MXke0ugvu9Aju89uF+V2B9xn1/qu7Pv6Eyd9x9n3Hfn6r7o6XIcheR7S6C+70CO7z24X5XYBeM+4vpu+/4f3M+TdFPan8xffcd/1/OfYrIdhfB/V6BHV77cL8rsEz/Lk22fzc6mef7TPcuTbZ7NzqZ5/tM7y6hd/eg2ifb2of7XYFlendpsr273venx97ScfmZ3l2abO/uiEmy3Elku5Ngf6/ADq9+2N8VWKZ3l8LnYL/rd/1M7y6Fz8F+1+/7md5dQu/uQdVPttUP+7sCy/TuUgT7x69+pnuXItjvyk4i250E+3sFdnj1w/6uwDL9uzTZ/t39DJhTmNlDTP8uTbZ/d8QkWe4kst1JsL9XYIdXP+zvHoL67mK3TTbrfvNl3138ENrm1PGr9oez9G8269IhdXn67JPAc/NnDw+8SFWPH3iLmZpcxQeoeJmZmzrwehn5yjLy7bkuhr5dWBPVqtahdzwDRnMCmCNmzqPSHxz54aX/i0I/UulbTNPk1A+hvsy0TVb9EOqLZ8Cofgj1xcwxqx9CfdlZmpz6EdSXmbXJqh9BffEMGNWPoL6YOWb1I6gvO0WTUz+G+jJTNln1Y6gvngGj+jHUFzPHrH4M9WVnaDLqPx32CPWPN2OTU5+JPNQ/RgZM6h+79KH+z0t/cOSh/sETNDn1PagvM2GTVd+D+uIZMKrvQX0xc8zqe1Bfdn4mpz5BfZn5mqz6BPXFM2BUn6C+mDlm9Qnqy07P5NT3ob7MdE1WfR/qi2fAqL4P9cXMMavvQ33Z2Zmc+guoLzNbk1V/AfXFM2BUfwH1xcwxq7+A+rKTMzn10ZcoNFmTVX8J9cUzYFQfnaFy5pjVX0J92ZmZnProzRWaqcmqj95c+QwY1Udvrpw5ZvXRmys8LZNTH725QtM0WfXRmyufAaP66M2VM8esPnpzhedkcuqjN1dojiarPnpz5TNgVB+9uXLmmNVHb67whExOffTmCk3QZNVHb658BozqozdXzhyz+ujNPW4G/gM79eQLDrAAAA=="
+
+
+# ==== pidvlm.py : shared code for the PID-VLM pilot (samples, renderer, prompt) ====
+# Tested locally; inlined verbatim into the Kaggle kernels by build_kernels.py.
+import json, os, random, zlib
+import xml.etree.ElementTree as ET
+from collections import Counter, defaultdict
+
+import numpy as np
+import cv2
+
+SPLITS = {"train": ["set01", "set02", "set04"], "val": ["set05", "set06"], "test": ["set03"]}
+OBS, TTE_MIN, TTE_MAX, PRE = 16, 30, 60, 30
+OVERLAP = 0.6                                   # Kotseruba configs_default.yaml: 0.6 for PIE
+TTE_STEP = max(1, int((1 - OVERLAP) * OBS))     # = 6 -> TTE in {30,36,...,60}, as action_predict.get_data_sequence
+IMG_W, IMG_H = 1920, 1080
+SEED = 0
+
+# ------------------------------------------------------------------ prompt (pilot.md §3)
+SYSTEM = "You are the perception module of a car with a front-facing camera."
+SPEED_TMPL = "Over the last 0.5 seconds, the car's speed changed from {v0:.0f} km/h to {v1:.0f} km/h."
+QUESTION = "Will this pedestrian start crossing the road in front of the car within the next 2 seconds?"
+
+
+def user_text(speed, order, v0=None, v1=None):
+    """order 'YN' -> 'Options: Yes / No', 'NY' -> 'Options: No / Yes'."""
+    lines = ["The pedestrian of interest is marked with a red box."]
+    if speed:
+        lines.append(SPEED_TMPL.format(v0=v0, v1=v1))
+    lines.append(QUESTION)
+    a, b = ("Yes", "No") if order == "YN" else ("No", "Yes")
+    lines.append(f"Options: {a} / {b}. Answer with one word.")
+    return "\n".join(lines)
+
+
+# ------------------------------------------------------------------ local annotation parser
+# Mirrors PIE.generate_database fields used here. Used only for local testing; on Kaggle the
+# official pie_data.PIE.generate_database() is used and compared with this parser.
+_CROSS = {"not-crossing": 0, "crossing": 1, "crossing-irrelevant": -1}
+_CROSSING = {"not-crossing": 0, "crossing": 1, "irrelevant": -1}
+
+
+def load_db_local(root, sets):
+    db = {}
+    for s in sets:
+        db[s] = {}
+        adir = os.path.join(root, "annotations", s)
+        for fn in sorted(os.listdir(adir)):
+            if not fn.endswith("_annt.xml"):
+                continue
+            v = fn.replace("_annt.xml", "")
+            tree = ET.parse(os.path.join(adir, fn))
+            peds = {}
+            for t in tree.findall("./track"):
+                if t.get("label") != "pedestrian":
+                    continue
+                boxes = t.findall("./box")
+                pid = boxes[0].find('./attribute[@name="id"]').text
+                d = {"frames": [], "bbox": [], "behavior": {"cross": []}}
+                for b in boxes:
+                    if int(b.get("outside")) == 1:
+                        continue
+                    d["bbox"].append([float(b.get(k)) for k in ("xtl", "ytl", "xbr", "ybr")])
+                    d["frames"].append(int(b.get("frame")))
+                    d["behavior"]["cross"].append(_CROSS[b.find('./attribute[@name="cross"]').text])
+                peds[pid] = d
+            at = ET.parse(os.path.join(root, "annotations_attributes", s, v + "_attributes.xml"))
+            for p in at.findall("./pedestrian"):
+                a = {}
+                for k, val in p.items():
+                    if "id" in k:
+                        continue
+                    try:
+                        a[k] = float(val) if k == "intention_prob" else int(val)
+                    except ValueError:
+                        a[k] = _CROSSING[val] if k == "crossing" else val
+                if p.get("id") in peds:
+                    peds[p.get("id")]["attributes"] = a
+            veh = {}
+            for f in ET.parse(os.path.join(root, "annotations_vehicle", s, v + "_obd.xml")).findall("./frame"):
+                veh[int(f.get("id"))] = {k: float(x) for k, x in f.attrib.items() if k != "id"}
+            db[s][v] = {"ped_annotations": peds, "vehicle_annotations": veh}
+    return db
+
+
+# ------------------------------------------------------------------ samples
+def _speed_fields(speed, f0, f1):
+    traj = [speed.get(f) for f in range(f0 - PRE, f1 + 1)]       # 30 pre-frames + 16 window = 46 values
+    win = [speed.get(f) for f in range(f0, f1 + 1)]
+    ok = [x for x in traj if x is not None]
+    okw = [x for x in win if x is not None]
+    return dict(speed_traj=traj, v0=speed.get(f0), v1=speed.get(f1),
+                v_mean=(sum(okw) / len(okw)) if okw else None,
+                v_range_win_pre=(max(ok) - min(ok)) if ok else None,
+                speed_missing=sum(x is None for x in traj))
+
+
+def _row(s, v, pid, p, i, by_frame, speed, **extra):
+    frames, boxes, a = p["frames"], p["bbox"], p["attributes"]
+    win = frames[i:i + OBS]
+    r = dict(set=s, video=v, ped=pid, label=int(a["crossing"] > 0), crossing_attr=a["crossing"],
+             irrelevant=int(a["crossing"] == -1), f0=win[0], f1=win[-1], frames=win,
+             contiguous=int(win[-1] - win[0] == OBS - 1),
+             boxes=[list(map(float, b)) for b in boxes[i:i + OBS]],
+             others={str(f): [list(map(float, b)) for q, b in by_frame[f] if q != pid] for f in win},
+             intention=a.get("intention_prob"), crossing_point=a.get("crossing_point"),
+             track_start=frames[0], track_end=frames[-1], track_len=len(frames))
+    r.update(_speed_fields(speed, win[0], win[-1]))
+    r.update(extra)
+    return r
+
+
+def _video_index(vid):
+    speed = {int(f): d["OBD_speed"] for f, d in vid["vehicle_annotations"].items()}
+    by_frame = defaultdict(list)
+    for pid, p in vid["ped_annotations"].items():
+        for f, b in zip(p["frames"], p["bbox"]):
+            by_frame[f].append((pid, b))
+    return speed, by_frame
+
+
+def build_s1(db, sets, seed=SEED):
+    """Event-anchored windows exactly as Kotseruba's action_predict.get_data_sequence on top of
+    pie_data._get_crossing (seq_type='crossing'): track truncated at crossing_point (inclusive), length L;
+    window start i in range(L-16-60, L-16-30+1, 6); tte = L-(i+16). Irrelevant pedestrians (crossing=-1)
+    are kept with label 0, as in the generator (activities = crossing > 0). Windows with i<0 (which the
+    benchmark would slice with negative indices) are dropped and logged. One window per track, seed 0."""
+    rng, log, rows = random.Random(seed), Counter(), []
+    for s in sets:
+        for v, vid in sorted(db[s].items()):
+            speed, by_frame = _video_index(vid)
+            for pid, p in sorted(vid["ped_annotations"].items()):
+                a, frames = p["attributes"], p["frames"]
+                cp = a.get("crossing_point")
+                if cp not in frames:
+                    log["cp_not_in_track"] += 1
+                    continue
+                if a["crossing"] != 1:     # PIE README: non-crosser crossing_point = last frame - 3 (check)
+                    log[f"noncross_cp_minus_last={cp - frames[-1]}"] += 1
+                L = frames.index(cp) + 1
+                cands = []
+                for i in range(L - OBS - TTE_MAX, L - OBS - TTE_MIN + 1, TTE_STEP):
+                    if i < 0:
+                        log["neg_start_window_dropped"] += 1
+                        continue
+                    cands.append(i)
+                if not cands:
+                    log["no_valid_window"] += 1
+                    continue
+                i = rng.choice(cands)
+                row = _row(s, v, pid, p, i, by_frame, speed, tte=L - (i + OBS), event=cp,
+                           n_cands=len(cands))
+                log["noncontiguous_window"] += 1 - row["contiguous"]
+                rows.append(row)
+    return rows, log
+
+
+def build_s2(db, sets, seed=SEED, nbins=10):
+    """Phase-matched windows (pilot.md §1, our approximation of Shekh et al.).
+    Candidate windows: 16 consecutive annotated frames ending at or before crossing_point and containing
+    no frame with behaviour cross == 1. Positives: the latest candidate. r = (end frame - track start) /
+    track length (frames). Non-crossers: draw a bin from the positives' r histogram (10 equal bins, seed 0),
+    choose uniformly among the track's candidates in that bin; if the drawn bin is empty for this track,
+    redraw among the bins where the track has candidates (weights = positives' histogram); drop the track
+    if none of its candidate bins has positive mass."""
+    log, pos_rows, neg_tracks = Counter(), [], []
+    for s in sets:
+        for v, vid in sorted(db[s].items()):
+            speed, by_frame = _video_index(vid)
+            for pid, p in sorted(vid["ped_annotations"].items()):
+                a, frames, cross = p["attributes"], p["frames"], p["behavior"]["cross"]
+                cp = a.get("crossing_point")
+                if cp not in frames:
+                    log["cp_not_in_track"] += 1
+                    continue
+                L = frames.index(cp) + 1
+                T = frames[-1] - frames[0] + 1
+                cands = []
+                for i in range(0, L - OBS + 1):
+                    if any(c == 1 for c in cross[i:i + OBS]):
+                        continue
+                    end = frames[i + OBS - 1]
+                    cands.append((i, (end - frames[0]) / T))
+                if not cands:
+                    log["s2_no_valid_window"] += 1
+                    continue
+                if a["crossing"] == 1:
+                    i, r = cands[-1]
+                    pos_rows.append(_row(s, v, pid, p, i, by_frame, speed, r=r, event=cp,
+                                         tte=cp - frames[i + OBS - 1], n_cands=len(cands)))
+                else:
+                    neg_tracks.append((s, v, pid, p, cands, by_frame, speed))
+    hist = np.histogram([r["r"] for r in pos_rows], bins=nbins, range=(0, 1))[0].astype(float)
+    rng = random.Random(seed)
+    rows = list(pos_rows)
+    for s, v, pid, p, cands, by_frame, speed in neg_tracks:
+        binof = lambda r: min(int(r * nbins), nbins - 1)
+        b = rng.choices(range(nbins), weights=hist)[0]
+        inb = [c for c in cands if binof(c[1]) == b]
+        if not inb:
+            avail = sorted({binof(c[1]) for c in cands})
+            w = [hist[k] for k in avail]
+            if sum(w) == 0:
+                log["s2_neg_dropped_no_bin_mass"] += 1
+                continue
+            b = rng.choices(avail, weights=w)[0]
+            inb = [c for c in cands if binof(c[1]) == b]
+            log["s2_neg_bin_redrawn"] += 1
+        i, r = rng.choice(inb)
+        cp = p["attributes"]["crossing_point"]
+        rows.append(_row(s, v, pid, p, i, by_frame, speed, r=r, event=cp,
+                         tte=cp - p["frames"][i + OBS - 1], n_cands=len(cands)))
+    rows.sort(key=lambda r: (r["set"], r["video"], r["ped"]))
+    log["s2_pos_r_hist"] = hist.astype(int).tolist()
+    return rows, log
+
+
+def smoke_subset(rows, n=40, frac_pos=0.3, seed=SEED):
+    """First n S1 tracks after a seeded shuffle, stratified to ~30% positives."""
+    order = list(range(len(rows)))
+    random.Random(seed).shuffle(order)
+    npos = round(n * frac_pos)
+    pos = [k for k in order if rows[k]["label"] == 1][:npos]
+    neg = [k for k in order if rows[k]["label"] == 0][:n - len(pos)]
+    return sorted(rows[k]["ped"] for k in pos + neg)
+
+
+# ------------------------------------------------------------------ geometry / renderer
+RED = (0, 0, 255)          # BGR
+GRAY = 128
+
+
+def canvas_hw(width):
+    return round(IMG_H * width / IMG_W), width     # 672 -> 378, 896 -> 504
+
+
+def _scale_box(b, sc):
+    return [b[0] * sc, b[1] * sc, b[2] * sc, b[3] * sc]
+
+
+def expand_box(b, f=1.10):
+    cx, cy, w, h = (b[0] + b[2]) / 2, (b[1] + b[3]) / 2, b[2] - b[0], b[3] - b[1]
+    return [cx - f * w / 2, cy - f * h / 2, cx + f * w / 2, cy + f * h / 2]
+
+
+def _ibox(b, H, W):
+    x1, y1 = max(0, int(np.floor(b[0]))), max(0, int(np.floor(b[1])))
+    x2, y2 = min(W, int(np.ceil(b[2]))), min(H, int(np.ceil(b[3])))
+    return x1, y1, x2, y2
+
+
+def fill_ring_mean(img, b, ring):
+    """Fill box b (float, canvas px) with the per-channel mean of a `ring`-px band around it."""
+    H, W = img.shape[:2]
+    x1, y1, x2, y2 = _ibox(b, H, W)
+    if x2 <= x1 or y2 <= y1:
+        return img
+    X1, Y1, X2, Y2 = max(0, x1 - ring), max(0, y1 - ring), min(W, x2 + ring), min(H, y2 + ring)
+    m = np.ones((Y2 - Y1, X2 - X1), bool)
+    m[y1 - Y1:y2 - Y1, x1 - X1:x2 - X1] = False
+    region = img[Y1:Y2, X1:X2]
+    mean = region[m].reshape(-1, 3).mean(0) if m.any() else np.full(3, GRAY)
+    img[y1:y2, x1:x2] = np.round(mean).astype(np.uint8)
+    return img
+
+
+def draw_box(img, b, color=RED, th=2):
+    cv2.rectangle(img, (int(round(b[0])), int(round(b[1]))), (int(round(b[2])), int(round(b[3]))), color, th)
+    return img
+
+
+def _overlap(a, b):
+    return a[0] < b[2] and b[0] < a[2] and a[1] < b[3] and b[1] < a[3]
+
+
+def area_offsets(row, width, k=3, seed=SEED, margin=3, tries=5000):
+    """K seeded per-track offsets (dx, dy) in canvas px. The shifted expanded target box must stay inside the
+    frame and must not overlap the (expanded + margin) target box or any other annotated pedestrian box,
+    in all 16 frames. Returns (offsets, n_tries_used)."""
+    H, W = canvas_hw(width)
+    sc = width / IMG_W
+    tb = [expand_box(_scale_box(b, sc)) for b in row["boxes"]]
+    keep_out = [[[t[0] - margin, t[1] - margin, t[2] + margin, t[3] + margin]] +
+                [_scale_box(o, sc) for o in row["others"][str(f)]] for t, f in zip(tb, row["frames"])]
+    dx_lo, dx_hi = -min(t[0] for t in tb), W - max(t[2] for t in tb)
+    dy_lo, dy_hi = -min(t[1] for t in tb), H - max(t[3] for t in tb)
+    if dx_lo > dx_hi or dy_lo > dy_hi:
+        return [], 0
+    rng = random.Random(zlib.crc32(f"{seed}|{row['ped']}|{width}".encode()))
+    out = []
+    for n in range(1, tries + 1):
+        dx, dy = rng.uniform(dx_lo, dx_hi), rng.uniform(dy_lo, dy_hi)
+        ok = True
+        for t, ko in zip(tb, keep_out):
+            p = [t[0] + dx, t[1] + dy, t[2] + dx, t[3] + dy]
+            if any(_overlap(p, q) for q in ko):
+                ok = False
+                break
+        if ok:
+            out.append((dx, dy))
+            if len(out) == k:
+                return out, n
+    return out, tries
+
+
+def render(frames_bgr, row, kind, width, offset=None):
+    """frames_bgr: list of 16 canvas-size BGR uint8 images (already resized to `width`).
+    kind in {'full','gray','pedmask','areamask'}. Returns list of 16 BGR images."""
+    H, W = canvas_hw(width)
+    sc = width / IMG_W
+    ring = max(1, round(10 * width / 672))
+    out = []
+    for k, img in enumerate(frames_bgr):
+        assert img.shape[:2] == (H, W), (img.shape, H, W)
+        tb = _scale_box(row["boxes"][k], sc)
+        if kind == "gray":
+            out.append(np.full((H, W, 3), GRAY, np.uint8))
+            continue
+        im = img.copy()
+        if kind == "pedmask":
+            fill_ring_mean(im, expand_box(tb), ring)
+        elif kind == "areamask":
+            e = expand_box(tb)
+            fill_ring_mean(im, [e[0] + offset[0], e[1] + offset[1], e[2] + offset[0], e[3] + offset[1]], ring)
+        elif kind != "full":
+            raise ValueError(kind)
+        out.append(draw_box(im, tb))
+    return out
+
+
+def load_frames(frame_dir, row, width):
+    d = os.path.join(frame_dir, f"w{width}", row["set"], row["video"])
+    imgs = [cv2.imread(os.path.join(d, f"{f:05d}.jpg")) for f in row["frames"]]
+    missing = [f for f, im in zip(row["frames"], imgs) if im is None]
+    if missing:
+        raise FileNotFoundError(f"{row['ped']}: missing frames {missing[:5]} in {d}")
+    return imgs
+
+
+def contact_sheet(imgs, cols=4, label=None, scale=0.5):
+    th = [cv2.resize(i, None, fx=scale, fy=scale, interpolation=cv2.INTER_AREA) for i in imgs]
+    while len(th) % cols:
+        th.append(np.zeros_like(th[0]))
+    sheet = cv2.vconcat([cv2.hconcat(th[r:r + cols]) for r in range(0, len(th), cols)])
+    if label:
+        cv2.putText(sheet, label, (5, 18), cv2.FONT_HERSHEY_SIMPLEX, 0.5, (0, 255, 0), 1)
+    return sheet
+
+
+# ------------------------------------------------------------------ scoring jobs
+# condition -> (sample set, rendering, speed sentence on?)
+CONDITIONS = {
+    "C1": ("S1", "full", True), "C2": ("S1", "full", False),
+    "C3": ("S1", "gray", True), "C4": ("S1", "gray", False),
+    "C5": ("S1", "pedmask", True), "C6": ("S1", "areamask", True),
+    "C7": ("S2", "full", True), "C8": ("S2", "full", False),
+}
+
+
+def make_jobs(s1_rows, s2_rows, width, peds=None, k_area=3):
+    """One job = (track, condition, area-offset index, order). Grouped per (sample, rendering)."""
+    jobs, notes = [], Counter()
+    by = {"S1": {r["ped"]: r for r in s1_rows}, "S2": {r["ped"]: r for r in s2_rows}}
+    for samp in ("S1", "S2"):
+        for ped, row in sorted(by[samp].items()):
+            if peds is not None and ped not in peds:
+                continue
+            offs = None
+            for cond, (cs, kind, spd) in CONDITIONS.items():
+                if cs != samp:
+                    continue
+                if spd and (row["v0"] is None or row["v1"] is None):
+                    notes[f"{cond}_no_speed"] += 1
+                    continue
+                if kind == "areamask":
+                    if offs is None:
+                        offs, _ = area_offsets(row, width, k=k_area)
+                    if len(offs) < k_area:
+                        notes["C6_short_offsets"] += 1
+                    reps = [(j, o) for j, o in enumerate(offs)]
+                else:
+                    reps = [(-1, None)]
+                for j, o in reps:
+                    for order in ("YN", "NY"):
+                        jobs.append(dict(sample=samp, ped=ped, cond=cond, kind=kind, speed=spd,
+                                         area_idx=j, offset=o, order=order))
+    return jobs, notes
+
+
+import torch, time, os, json
+def tok_of(proc):
+    return proc.tokenizer if FAMILY == "qwen" else proc
+
+
+def vision_modules(model):
+    return {"qwen": lambda: [model.visual], "internvl": lambda: [model.vision_model, model.mlp1],
+            "qwen_text": lambda: []}[FAMILY]()
+
+
+def frames_for(j):
+    import cv2
+    row = ROWS[j["ped"]]
+    if j["view"] == "full":
+        return render(load_frames(FR, row, WIDTH), row, "full", WIDTH)
+    d = os.path.join(CROPS, j["view"], j["ped"])
+    imgs = [cv2.imread(os.path.join(d, f"{k:02d}.jpg")) for k in range(16)]
+    assert all(im is not None for im in imgs), f"missing crop frames {d}"
+    return imgs
+
+
+def build_inputs(proc, frames_bgr, text, dev):
+    import numpy as np
+    if FAMILY in ("qwen", "qwen_text"):
+        if frames_bgr is None:
+            msgs = [{"role": "system", "content": SYSTEM}, {"role": "user", "content": text}] \
+                if FAMILY == "qwen_text" else \
+                [{"role": "system", "content": [{"type": "text", "text": SYSTEM}]},
+                 {"role": "user", "content": [{"type": "text", "text": text}]}]
+            chat = proc.apply_chat_template(msgs, tokenize=False, add_generation_prompt=True)
+            tk = proc if FAMILY == "qwen_text" else proc.tokenizer
+            enc = tk(chat, return_tensors="pt")
+            return chat, {"input_ids": enc["input_ids"].to(dev), "attention_mask": enc["attention_mask"].to(dev)}
+        vid = np.stack([f[:, :, ::-1] for f in frames_bgr])
+        msgs = [{"role": "system", "content": [{"type": "text", "text": SYSTEM}]},
+                {"role": "user", "content": [{"type": "video"}, {"type": "text", "text": text}]}]
+        chat = proc.apply_chat_template(msgs, tokenize=False, add_generation_prompt=True)
+        return chat, proc(text=[chat], videos=[vid], fps=30.0, return_tensors="pt").to(dev)
+    import copy
+    tpl = copy.deepcopy(MODEL_HOLDER["model"].conv_template)
+    tpl.system_message = SYSTEM
+    if frames_bgr is None:
+        tpl.append_message(tpl.roles[0], text); tpl.append_message(tpl.roles[1], None)
+        chat = tpl.get_prompt()
+        enc = proc(chat, return_tensors="pt")
+        return chat, {"input_ids": enc["input_ids"].to(dev), "attention_mask": enc["attention_mask"].to(dev)}
+    import torchvision.transforms as T
+    from PIL import Image
+    from torchvision.transforms.functional import InterpolationMode
+    tf = T.Compose([T.Resize((IVL_SIZE, IVL_SIZE), interpolation=InterpolationMode.BICUBIC), T.ToTensor(),
+                    T.Normalize(mean=(0.485, 0.456, 0.406), std=(0.229, 0.224, 0.225))])
+    pv = torch.stack([tf(Image.fromarray(np.ascontiguousarray(f[:, :, ::-1]))) for f in frames_bgr])
+    q = "".join(f"Frame{i + 1}: <image>\n" for i in range(len(frames_bgr))) + text
+    tpl.append_message(tpl.roles[0], q); tpl.append_message(tpl.roles[1], None)
+    chat = tpl.get_prompt()
+    query = chat
+    for _ in range(len(frames_bgr)):
+        query = query.replace("<image>", "<img>" + "<IMG_CONTEXT>" * MODEL_HOLDER["model"].num_image_token + "</img>", 1)
+    enc = proc(query, return_tensors="pt")
+    return chat, {"input_ids": enc["input_ids"].to(dev), "attention_mask": enc["attention_mask"].to(dev),
+                  "pixel_values": pv.to(dev)}
+
+
+def forward_logits(model, inp):
+    if FAMILY in ("qwen", "qwen_text") or "pixel_values" not in inp:
+        if FAMILY == "internvl":
+            return model.language_model(input_ids=inp["input_ids"], attention_mask=inp["attention_mask"]).logits[0, -1]
+        return model(**inp).logits[0, -1]
+    vdt = next(model.vision_model.parameters()).dtype
+    vit = model.extract_feature(inp["pixel_values"].to(vdt))
+    ids = inp["input_ids"]
+    emb = model.language_model.get_input_embeddings()(ids)
+    B, N, C = emb.shape
+    emb = emb.reshape(B * N, C)
+    sel = ids.reshape(-1) == model.img_context_token_id
+    assert int(sel.sum()) == vit.shape[0] * vit.shape[1]
+    emb[sel] = vit.reshape(-1, C).to(emb.dtype)
+    return model.language_model(inputs_embeds=emb.reshape(B, N, C), attention_mask=inp["attention_mask"]).logits[0, -1]
+
+
+def score(model, proc, frames, text, dev, yes_id, no_id):
+    chat, inp = build_inputs(proc, frames, text, dev)
+    torch.cuda.synchronize(dev)
+    t0 = time.time()
+    with torch.inference_mode():
+        logits = forward_logits(model, inp)
+    torch.cuda.synchronize(dev)
+    head_dtype = str(logits.dtype)
+    logits = logits.float()
+    lp = logits.log_softmax(-1)
+    top = int(lp.argmax())
+    return dict(s=float(lp[yes_id] - lp[no_id]), lp_yes=float(lp[yes_id]), lp_no=float(lp[no_id]),
+                mass=float(lp[yes_id].exp() + lp[no_id].exp()), top_tok=tok_of(proc).decode([top]),
+                nan=bool(torch.isnan(logits).any()), secs=time.time() - t0, n_tok=int(inp["input_ids"].shape[1]),
+                logits_dtype=head_dtype), chat
+
+
+def set_determinism(on):
+    """D24 fix: fixed cuDNN algorithm choice (no autotuning), deterministic kernels where torch has them."""
+    torch.backends.cudnn.benchmark = not on and torch.backends.cudnn.benchmark
+    torch.backends.cudnn.deterministic = bool(on)
+    torch.backends.cuda.matmul.allow_tf32 = False
+    torch.backends.cudnn.allow_tf32 = False
+    if on:
+        torch.use_deterministic_algorithms(True, warn_only=True)
+
+
+def diag_settings(k):
+    """DIAG_DET run: gpu0 = old settings (no flags, no warm-up), gpu1 = new (flags + warm-up)."""
+    return (k == 1) if globals().get("DIAG_DET") else bool(globals().get("DETERMINISTIC", True))
+
+
+
+
+# ==== ivl_run_kernel.py : InternVL3 production scorer (Kaggle T4 x2) ====
+# Assembled by internvl/build_runs.py into one script after: config constants, pilot src/pidvlm.py, and the frozen
+# scoring functions of seeing_or_reasoning/src/sor_score.py (tok_of .. diag_settings, VERBATIM; FAMILY = "internvl",
+# D13 input protocol, D14 fp32 final norm + lm_head). Loader = the Stage 0 smoke loader (IV-02).
+# One process per model copy: 8B = one copy over both GPUs (WORKER 0 of 1); 2B = one copy per GPU, two processes,
+# jobs sharded by pedestrian (WORKER k of 2, CUDA_VISIBLE_DEVICES=k). Run loop = the 7B scorer (sorted by ped/view/key,
+# 2 discarded warm-up passes, D12 fp32-vision NaN retry, incremental jsonl with resume, time guard, determinism check).
+import base64, gzip, glob, hashlib, json, os, subprocess, sys, time
+from collections import Counter
+
+OUT = "/kaggle/working"
+WORKER, NWORK = int(os.environ.get("IVL_WORKER", "0")), int(os.environ.get("IVL_NWORK", "1"))
+T_KERNEL = float(os.environ.get("IVL_T0", time.time()))
+
+
+def say(*a):
+    print(f"[w{WORKER}]", *a, flush=True)
+    with open(os.path.join(OUT, f"run_log_w{WORKER}.txt"), "a") as f:
+        print(*a, file=f)
+
+
+def find(name):
+    hits = sorted(glob.glob(f"/kaggle/input/**/{name}", recursive=True), key=len)
+    return hits[0] if hits else None
+
+
+ALL = [json.loads(l) for l in gzip.decompress(base64.b64decode(JOBS_B64)).decode().splitlines()]
+assert len({j["key"] for j in ALL}) == len(ALL), "duplicate job keys"
+PEDS = sorted({j["ped"] for j in ALL})
+MYPEDS = set(PEDS[WORKER::NWORK])
+JOBS = [j for j in ALL if j["ped"] in MYPEDS]
+q = subprocess.run(["nvidia-smi", "--query-gpu=index,uuid,name", "--format=csv,noheader"], capture_output=True, text=True).stdout
+GPU_UUID = [l.split(",")[1].strip() for l in q.strip().splitlines()]     # visible GPUs of this process, in order
+say(f"{RUN_TAG}: {len(JOBS)}/{len(ALL)} jobs, {len(MYPEDS)} peds; conds {dict(Counter(j['cond'] for j in JOBS))}; "
+    f"views {dict(Counter(j.get('view') for j in JOBS))}; GPUs {GPU_UUID}")
+
+ROWS, FR, CROPS, SAMPLES_SHA = {}, None, None, None
+if any(j["kind"] == "video" for j in JOBS):
+    s1 = find(SAMPLES_FILE)
+    assert s1, f"{SAMPLES_FILE} missing"
+    SAMPLES_SHA = hashlib.sha256(open(s1, "rb").read()).hexdigest()
+    if EXPECT_SAMPLES_SHA:
+        assert SAMPLES_SHA == EXPECT_SAMPLES_SHA, f"samples sha256 mismatch {SAMPLES_SHA}"
+    ROWS = {json.loads(l)["ped"]: json.loads(l) for l in open(s1)}
+    if any(j.get("view") == "full" for j in JOBS):
+        FR = f"/tmp/frames_root_w{WORKER}"
+        if not os.path.isdir(os.path.join(FR, "frames")):
+            os.makedirs(FR, exist_ok=True)
+            subprocess.run(["tar", "-xf", os.path.join(os.path.dirname(s1), "frames.tar"), "-C", FR], check=True)
+        FR = os.path.join(FR, "frames")
+    if any(j.get("view") in ("person", "scene") for j in JOBS):
+        CROPS = f"/tmp/crops_root_w{WORKER}"
+        if not os.path.isdir(os.path.join(CROPS, "crops")):
+            os.makedirs(CROPS, exist_ok=True)
+            ct = find("crops.tar")
+            assert ct, "crops.tar missing"
+            subprocess.run(["tar", "-xf", ct, "-C", CROPS], check=True)
+        CROPS = os.path.join(CROPS, "crops")
+    say(f"data: {s1} sha256 {SAMPLES_SHA[:16]} rows {len(ROWS)}")
+MODEL_HOLDER = {}
+
+import transformers  # noqa: E402
+from transformers import AutoConfig, AutoModel, AutoTokenizer  # noqa: E402
+say("torch", torch.__version__, "transformers", transformers.__version__)
+set_determinism(True)
+if N_GPU_MODEL == 1:
+    DMAP = {"": 0}
+else:
+    from accelerate import init_empty_weights
+    cfgm = AutoConfig.from_pretrained(MODEL_ID, revision=MODEL_REV, trust_remote_code=True)
+    with init_empty_weights():
+        meta = AutoModel.from_config(cfgm, trust_remote_code=True, torch_dtype=torch.float16)
+    nL = len(meta.language_model.model.layers)
+    DMAP = {}
+    for n, _ in meta.named_children():
+        if n != "language_model":
+            DMAP[n] = 0
+    for n, _ in meta.language_model.named_children():
+        if n != "model":
+            DMAP[f"language_model.{n}"] = 0
+    for n, _ in meta.language_model.model.named_children():
+        if n != "layers":
+            DMAP[f"language_model.model.{n}"] = 0
+    for i in range(nL):
+        DMAP[f"language_model.model.layers.{i}"] = 0 if i < GPU0_LAYERS else 1
+    del meta
+model = AutoModel.from_pretrained(MODEL_ID, revision=MODEL_REV, torch_dtype=torch.float16, low_cpu_mem_usage=True,
+                                  use_flash_attn=False, trust_remote_code=True, device_map=DMAP).eval()
+proc = AutoTokenizer.from_pretrained(MODEL_ID, revision=MODEL_REV, trust_remote_code=True, use_fast=False)
+model.img_context_token_id = proc.convert_tokens_to_ids("<IMG_CONTEXT>")
+model.language_model.config._attn_implementation = "sdpa"
+lm, head = model.language_model.model, model.language_model.lm_head
+lm.norm.float()                                                     # D14
+lm.norm.register_forward_pre_hook(lambda m, args: (args[0].float(), *args[1:]))
+head.weight = torch.nn.Parameter(head.weight.detach().clone().float(), requires_grad=False)
+if head.bias is not None:
+    head.bias = torch.nn.Parameter(head.bias.detach().clone().float(), requires_grad=False)
+emb = model.get_input_embeddings()
+assert emb.weight.dtype == torch.float16 and head.weight.data_ptr() != emb.weight.data_ptr()
+MODEL_HOLDER["model"] = model
+DEV = emb.weight.device
+assert next(model.vision_model.parameters()).device == DEV and next(model.mlp1.parameters()).device == DEV
+NG = torch.cuda.device_count()
+dev_of = Counter(str(p.device) for p in model.parameters())
+say("loaded; params by device", dict(dev_of), "template", model.template, "num_image_token", model.num_image_token)
+tk = tok_of(proc)
+IDS = {w: tk.encode(w, add_special_tokens=False) for w in ("Yes", "No")}
+assert len(IDS["Yes"]) == 1 and len(IDS["No"]) == 1, IDS
+YES, NO = IDS["Yes"][0], IDS["No"][0]
+assert [YES, NO] == EXPECT_IDS, (YES, NO)
+
+path = os.path.join(OUT, f"scores_{RUN_TAG}_w{WORKER}.jsonl")
+done = {json.loads(l)["key"] for l in open(path)} if os.path.exists(path) else set()
+mine = sorted([j for j in JOBS if j["key"] not in done], key=lambda j: (j["ped"], str(j.get("view")), j["key"]))
+say(f"{len(mine)} jobs to score, {len(done)} already done")
+for j in mine[:2]:                                                  # D24 warm-up, discarded
+    score(model, proc, frames_for(j) if j["kind"] == "video" else None, j["text"], DEV, YES, NO)
+
+
+def score_job(j, fr):
+    res, chat = score(model, proc, fr, j["text"], DEV, YES, NO)
+    res["retry_fp32_vision"] = False
+    if res["nan"] and j["kind"] == "video":                         # D12
+        try:
+            for m in vision_modules(model):
+                m.float()
+            res, chat = score(model, proc, fr, j["text"], DEV, YES, NO)
+            res["retry_fp32_vision"] = True
+        finally:
+            for m in vision_modules(model):
+                m.half()
+        say(f"NaN at {j['key']} -> retry s={res['s']} nan={res['nan']}")
+    return res, chat
+
+
+GPUS = ",".join(GPU_UUID[:N_GPU_MODEL])
+fh = open(path, "a")
+cache_key, cache, t0, stopped = None, None, time.time(), False
+for n, j in enumerate(mine):
+    if (time.time() - T_KERNEL) / 3600 > MAX_SCORING_H:
+        stopped = True
+        say(f"time guard: stopping after {n} jobs ({MAX_SCORING_H} h)")
+        break
+    fr = None
+    if j["kind"] == "video":
+        ck = (j["ped"], j["view"])
+        if ck != cache_key:
+            cache_key, cache = ck, frames_for(j)
+        fr = cache
+    res, chat = score_job(j, fr)
+    if n == 0:
+        json.dump(dict(chat=chat, n_tok=res["n_tok"], token_ids=IDS), open(os.path.join(OUT, f"prompt_example_w{WORKER}.json"), "w"), indent=1)
+    rec = {k: v for k, v in j.items() if k != "text"}
+    rec.update(res)
+    rec["gpus"] = GPUS
+    fh.write(json.dumps(rec) + "\n"); fh.flush()
+    if n % 200 == 0:
+        say(f"{n}/{len(mine)} {(time.time() - t0) / 60:.1f} min s={res['s']:.3f} mass={res['mass']:.3f} "
+            f"top={res['top_tok']!r} {res['secs']:.2f}s/pass")
+fh.close()
+
+recs = [json.loads(l) for l in open(path)]
+byk = {j["key"]: j for j in JOBS}
+if not stopped and recs:
+    out = []
+    for r in recs[:DETERMINISM_N]:
+        j = byk[r["key"]]
+        s2 = score(model, proc, frames_for(j) if j["kind"] == "video" else None, j["text"], DEV, YES, NO)[0]["s"]
+        out.append(dict(key=r["key"], s1=r["s"], s2=s2, abs_diff=abs(r["s"] - s2)))
+    det = dict(rescore=out, max_abs_diff=max(o["abs_diff"] for o in out))
+    json.dump(det, open(os.path.join(OUT, f"determinism_w{WORKER}.json"), "w"), indent=1)
+    say("determinism max |ds| =", det["max_abs_diff"])
+mem = {f"cuda:{d}": round(torch.cuda.max_memory_allocated(d) / 2**30, 2) for d in range(NG)}
+json.dump(dict(worker=WORKER, stopped_by_time_guard=stopped, peak_alloc_gb=mem, params_by_device=dict(dev_of),
+               samples_sha256=SAMPLES_SHA, answer_ids=IDS, gpu_uuid=GPU_UUID,
+               num_image_token=int(model.num_image_token), template=model.template),
+          open(os.path.join(OUT, f"worker_w{WORKER}.json"), "w"), indent=1)
+say("DONE")

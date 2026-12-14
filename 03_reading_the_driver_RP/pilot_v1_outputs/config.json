@@ -1,0 +1,225 @@
+{
+  "data": {
+    "event": "crossing_point",
+    "label": "attributes.crossing > 0 (crossing-irrelevant -> 0), as pie_data._get_crossing",
+    "min_track_size": 16,
+    "speed_source": "OBD_speed (km/h -> m/s)",
+    "splits": {
+      "test": [
+        "set03"
+      ],
+      "train": [
+        "set01",
+        "set02",
+        "set04"
+      ],
+      "val": [
+        "set05",
+        "set06"
+      ]
+    }
+  },
+  "exclusions": {
+    "lead_vehicle_cx_band": [
+      0.35,
+      0.65
+    ],
+    "lead_vehicle_min_h_frac": 0.1,
+    "lead_vehicle_types": [
+      0,
+      1,
+      2
+    ],
+    "signal_light_types": [
+      0
+    ],
+    "signal_states": [
+      1,
+      2
+    ],
+    "window_s": 0.5
+  },
+  "features": {
+    "dtype": "float16",
+    "encoder": "dinov3_vitl16",
+    "fallback_encoder": "dinov2_vitl14",
+    "fp16_check_n": 50,
+    "fp16_cos_min": 0.999,
+    "input_res": 224,
+    "max_output_gb": 15.0,
+    "pool_grid_hw": [
+      2,
+      4
+    ],
+    "reduced_pool_grid_hw": [
+      2,
+      2
+    ],
+    "throughput_target_per_s": 150,
+    "tokens_per_frame": "cls+8pooled"
+  },
+  "fps": 30,
+  "gates": {
+    "G0_rho_min": 0.1,
+    "G1_coverage_min": 0.3,
+    "G1_icc_min": 0.7,
+    "G1_kappa_min": 0.6,
+    "G1_timing_err_max_s": 0.3,
+    "G2_gee_p_max": 0.01,
+    "G3_alpha": 0.05,
+    "G3_power": 0.8,
+    "G4_delta_bins_s": [
+      -2.0,
+      3.0,
+      0.5
+    ],
+    "G4_min_models": 2,
+    "min_per_class_auc": 5,
+    "probe_chance_range": [
+      0.45,
+      0.55
+    ]
+  },
+  "matching": {
+    "box_height_bins_px": [
+      0,
+      40,
+      60,
+      90,
+      140,
+      10000
+    ],
+    "max_reuse_per_negative": 2,
+    "tte_bin_s": 0.25,
+    "ttte_n_quantiles": 4
+  },
+  "n2": {
+    "decision": {
+      "min_placebo_windows": 20,
+      "narrow_placebo_ratio": 0.5
+    },
+    "eval": {
+      "delta_bins_s": [
+        -2.0,
+        3.0,
+        0.5
+      ],
+      "onset_variants": [
+        "default",
+        "lo",
+        "hi"
+      ],
+      "sets": [
+        "standard",
+        "pre",
+        "straddle",
+        "post",
+        "placebo"
+      ],
+      "subsets": [
+        "ped_hi",
+        "ped_any"
+      ]
+    },
+    "grid": {
+      "baselines": [
+        "late",
+        "pairwise"
+      ],
+      "bottleneck_B": [
+        2,
+        16
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "speed_arms": [
+        "full",
+        "trunc"
+      ]
+    },
+    "model": {
+      "d": 256,
+      "dropout": 0.1,
+      "fusion_layer": 2,
+      "heads": 4,
+      "layers": 4,
+      "mlp_ratio": 4,
+      "modality_dropout": 0.3
+    },
+    "primary": {
+      "B": [
+        2,
+        16
+      ],
+      "construction": "matched_tte_across_tracks",
+      "modalities": [
+        "speed",
+        "box"
+      ],
+      "onset": "default",
+      "quantity": "delta_phi = phi_straddle - phi_pre",
+      "speed_arm": "full",
+      "subset": "ped_hi"
+    },
+    "train": {
+      "amp": "fp16",
+      "batch_size": 256,
+      "class_weights": "inverse_frequency",
+      "early_stopping_metric": "val_auc_standard",
+      "epochs": 30,
+      "grad_clip": 1.0,
+      "lr": 0.0003,
+      "optimizer": "adamw",
+      "patience": 5,
+      "schedule": "cosine",
+      "train_windows": "standard_unmatched",
+      "warmup_frac": 0.05,
+      "weight_decay": 0.05
+    }
+  },
+  "obs_len": 16,
+  "onset": {
+    "T_min_default_s": 0.3,
+    "T_min_sweep_s": [
+      0.2,
+      0.3,
+      0.5
+    ],
+    "a_th_default": 0.7,
+    "a_th_sweep": [
+      0.3,
+      0.5,
+      0.7,
+      1.0
+    ],
+    "delta_s": 0.2,
+    "min_speed_at_onset_ms": 1.0,
+    "online_filter": "causal_savgol",
+    "savgol_order": 2,
+    "savgol_window_s": 0.5,
+    "smoother": "savgol",
+    "stationary_speed_ms": 0.5
+  },
+  "overlap_pie": 0.6,
+  "seed": 42,
+  "stats": {
+    "boot_seed": 20261101,
+    "ci": 0.95,
+    "n_boot": 2000
+  },
+  "tte_range_frames": [
+    30,
+    60
+  ],
+  "validation": {
+    "lag_shift_min_frames": 3,
+    "n_attribution_train": 150,
+    "n_nonreacting": 20,
+    "n_reacting": 100,
+    "view_post_s": 1.0,
+    "view_pre_s": 2.0
+  }
+}

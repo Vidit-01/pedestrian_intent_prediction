@@ -1,0 +1,166 @@
+VAL: 1195 jobs, 239 tracks; views {'person': 478, 'scene': 239, 'full': 478}
+data gate passed: samples sha256 c273fd6eecd6…, 239 rows
+torch 2.11.0+cu130 GPU 0: Tesla T4 (UUID: GPU-8462a672-bd9d-68b8-ee02-3dd6ceb3989f)
+GPU 1: Tesla T4 (UUID: GPU-1226e522-bd66-8bbc-be3b-3273094516cb)
+
+transformers 4.51.3
+[gpu0] 600 passes, 120 tracks; LM layers 36; hooked layers [4, 9, 14, 18, 23, 27, 32, 36]
+[gpu1] 595 passes, 119 tracks; LM layers 36; hooked layers [4, 9, 14, 18, 23, 27, 32, 36]
+[gpu1] track 1/119 0.3 min s=0.144 2.53s/pass
+[gpu0] track 1/120 0.3 min s=-0.575 5.48s/pass
+[gpu1] track 26/119 8.8 min s=-0.627 2.93s/pass
+[gpu0] track 26/120 9.0 min s=-1.025 3.24s/pass
+[gpu0] track 51/120 17.2 min s=0.262 2.76s/pass
+[gpu1] track 51/119 17.3 min s=0.492 2.92s/pass
+[gpu0] track 76/120 24.8 min s=0.385 2.27s/pass
+[gpu1] track 76/119 25.5 min s=-0.894 2.92s/pass
+[gpu0] track 101/120 32.9 min s=-0.977 6.58s/pass
+[gpu1] track 101/119 34.2 min s=0.647 3.33s/pass
+worker exit codes [0, 0]
+{
+ "run": "VAL",
+ "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+ "revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+ "layers": [
+  4,
+  9,
+  14,
+  18,
+  23,
+  27,
+  32,
+  36
+ ],
+ "smoke": false,
+ "n_passes": 1195,
+ "expected": 1195,
+ "n_missing": 0,
+ "n_nan_logits": 0,
+ "n_retry": 10,
+ "n_feat_nonfinite": 0,
+ "secs_by_view": {
+  "full": 6.314,
+  "person": 0.585,
+  "scene": 3.407
+ },
+ "n_tok_by_view": {
+  "full": {
+   "mean": 2749.0,
+   "min": 2749.0,
+   "max": 2749.0
+  },
+  "person": {
+   "mean": 452.6,
+   "min": 342.0,
+   "max": 828.0
+  },
+  "scene": {
+   "mean": 1764.1,
+   "min": 1213.0,
+   "max": 4477.0
+  }
+ },
+ "grid_by_view": {
+  "full": [
+   [
+    8,
+    28,
+    48
+   ]
+  ],
+  "person": [
+   [
+    8,
+    24,
+    6
+   ],
+   [
+    8,
+    24,
+    8
+   ],
+   [
+    8,
+    24,
+    10
+   ],
+   [
+    8,
+    24,
+    12
+   ],
+   [
+    8,
+    24,
+    14
+   ]
+  ],
+  "scene": [
+   [
+    8,
+    46,
+    48
+   ],
+   [
+    8,
+    48,
+    12
+   ],
+   [
+    8,
+    48,
+    14
+   ],
+   [
+    8,
+    48,
+    16
+   ],
+   [
+    8,
+    48,
+    18
+   ]
+  ]
+ },
+ "T_by_view": {
+  "full": [
+   8
+  ],
+  "person": [
+   8
+  ],
+  "scene": [
+   8
+  ]
+ },
+ "vis_start": [
+  23
+ ],
+ "feat_mb_per_pass": {
+  "q_only": 0.0328,
+  "vis": 0.3277
+ },
+ "feat_mb_total": 250.85,
+ "max_d_hook": 0.0,
+ "max_d_cached": 0.0014858245849609375,
+ "d_cached_by_view": {
+  "full": 0.0014858245849609375,
+  "person": 0.0,
+  "scene": 0.0002002716064453125
+ },
+ "determinism": {
+  "n": 50,
+  "max_ds": 0.026248931884765625,
+  "Q": 1.25,
+  "ENC": 0.109375,
+  "VIS": 2.375
+ },
+ "qindep": {
+  "n": 0,
+  "max_abs_ENC": null,
+  "max_abs_VIS": null
+ },
+ "kernel_hours": 0.7520592429240545
+}
+DONE

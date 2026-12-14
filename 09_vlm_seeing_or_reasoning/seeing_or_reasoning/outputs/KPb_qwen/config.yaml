@@ -1,0 +1,17 @@
+run: KPb_qwen
+family: qwen
+model_id: Qwen/Qwen2.5-VL-3B-Instruct
+model_revision: 66285546d2b821cf421d4f5eb2576359d3770cd3
+dtype: float16 backbone; final norm + lm_head fp32 (D14)
+attn: sdpa
+width: 672
+ivl_size: 448
+fps: 30.0
+n_frames: 16
+system: You are the perception module of a car with a front-facing camera.
+jobs_file: jobs_P_train_b.jsonl
+transformers: 4.51.3
+deterministic: true
+seeds:
+  samples: 0
+  bootstrap: 0

@@ -1,0 +1,17 @@
+{
+ "id": "sumeetnadkarni/pid-vlm-7b-jaad-j7a",
+ "title": "pid-vlm-7b-jaad-j7a",
+ "code_file": "pid-vlm-7b-jaad-j7a.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": true,
+ "enable_gpu": true,
+ "enable_internet": true,
+ "dataset_sources": [],
+ "kernel_sources": [
+  "sumeetnadkarni/pid-vlm-jaad-data"
+ ],
+ "competition_sources": [],
+ "model_sources": [],
+ "machine_shape": "NvidiaTeslaT4"
+}

@@ -1,0 +1,46 @@
+{
+  "phase": "responsiveness-stochasticity diagnostic, confirmatory protocol",
+  "env": "ReactGrid-RS (diagnostic/src/rs_env.py), look-alike rendering",
+  "episode_len": 200,
+  "splits": "80/10/10 by episode",
+  "main": {"name": "main", "episodes": 1000, "sigma": 0.3, "seed": 300},
+  "exploration": [
+    {"name": "cov_s0", "episodes": 500, "sigma": 0.0, "seed": 310},
+    {"name": "cov_s03", "episodes": 500, "sigma": 0.3, "seed": 311},
+    {"name": "cov_s1", "episodes": 500, "sigma": 1.0, "seed": 312}
+  ],
+  "models_main": ["rf", "cfa", "cf", "lewm", "rf_shared"],
+  "models_exploration": ["rf", "cfa"],
+  "seeds": [0, 1, 2],
+  "H": 8,
+  "cf_states": 300,
+  "plans": 9,
+  "noise_draws": 16,
+  "M_samples": 16,
+  "train": {"steps": 2400, "steps_global": 2400, "batch": 64, "lr": 0.0003, "wd": 0.001, "probe_batches": 40},
+  "eval": {"M": 16, "batch": 32},
+  "n_boot": 2000,
+  "gt_mlp_steps": 6000,
+  "validation": {
+    "R_low_max": 0.05, "R_low_cats": ["E0", "E1"],
+    "R_followers_min": 5.0, "R_followers": ["F0", "F1"],
+    "R_yielders_min": 1.0, "R_yielders": ["Y0", "Y1"],
+    "U_low_max": 0.05, "U_low_cats": ["E0", "F0", "Y0"],
+    "U_high_min": 1.5, "U_high_cats": ["E1", "F1", "Y1"]
+  },
+  "thresholds": {
+    "T1_I_U_min": 0.25,
+    "T2_I_R_min": 0.25,
+    "T3_RR_ratio_max": 0.75,
+    "T4_auc_drop_min": 0.10,
+    "T5_eR_improvement_min": 0.10,
+    "T5_P_change_max": 0.05,
+    "alpha": 0.05
+  },
+  "verdict": {
+    "SUPPORTED": "T2, T3 or T4 is significant in the conflation direction in at least 3 of the 5 model families, same sign in all 3 seeds, in models whose factual error is not worse than a stay-put baseline, and the GT-state control does not show the effect.",
+    "PARTIALLY_SUPPORTED": "at least one model family shows a significant effect, with the same sign in all 3 seeds, but the SUPPORTED conditions are not all met.",
+    "NOT_SUPPORTED": "no confirmatory test is significant in any model family, and the 95% CI of each statistic excludes its threshold.",
+    "INCONCLUSIVE": "any other pattern, including CIs too wide to exclude the thresholds."
+  }
+}

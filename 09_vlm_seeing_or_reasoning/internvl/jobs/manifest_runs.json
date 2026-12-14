@@ -1,0 +1,369 @@
+{
+ "I8_VD3": {
+  "model": "OpenGVLab/InternVL3-8B",
+  "revision": "853e3a797a661694b1b8ece0cb72dc2b23e3dac9",
+  "source": "VD3",
+  "part": "1/1",
+  "data": "val",
+  "n": 4780,
+  "n_video": 4780,
+  "n_peds": 239,
+  "sha256": "c1b4fd61c04ec04b21cf32b7ca9ead1fac9e6888ee6769d3faf4d14e5f23d063",
+  "cap_h": 10.5,
+  "user": "rushabh26"
+ },
+ "I8_VCR0": {
+  "model": "OpenGVLab/InternVL3-8B",
+  "revision": "853e3a797a661694b1b8ece0cb72dc2b23e3dac9",
+  "source": "VCR0",
+  "part": "1/1",
+  "data": "val",
+  "n": 6692,
+  "n_video": 956,
+  "n_peds": 239,
+  "sha256": "cebea61ba735c5a67939b15be1c369164c6a802b260aebb50602003ac413b315",
+  "cap_h": 10.5,
+  "user": "rushabh26"
+ },
+ "I8_TD3a": {
+  "model": "OpenGVLab/InternVL3-8B",
+  "revision": "853e3a797a661694b1b8ece0cb72dc2b23e3dac9",
+  "source": "TD3a",
+  "part": "1/1",
+  "data": "test",
+  "n": 4620,
+  "n_video": 4620,
+  "n_peds": 231,
+  "sha256": "5ee2f11f47bfdbf5600eef8cb9839a1a132f4e4b0a6d06683f0dcdea15f4605f",
+  "cap_h": 10.5,
+  "user": "rushabh26"
+ },
+ "I8_TD3b": {
+  "model": "OpenGVLab/InternVL3-8B",
+  "revision": "853e3a797a661694b1b8ece0cb72dc2b23e3dac9",
+  "source": "TD3b",
+  "part": "1/1",
+  "data": "test",
+  "n": 4620,
+  "n_video": 4620,
+  "n_peds": 231,
+  "sha256": "5cf59eba3f011ce3c19430518da5d2e15a5e016fc78ebbb2af645e68b1c54fcd",
+  "cap_h": 10.5,
+  "user": "rushabh26"
+ },
+ "I8_TD3c": {
+  "model": "OpenGVLab/InternVL3-8B",
+  "revision": "853e3a797a661694b1b8ece0cb72dc2b23e3dac9",
+  "source": "TD3c",
+  "part": "1/1",
+  "data": "test",
+  "n": 4640,
+  "n_video": 4640,
+  "n_peds": 232,
+  "sha256": "6a5567de99b5566527713d8303202f11fb8b5db8f069706b3d2ae0fed8eafc59",
+  "cap_h": 10.5,
+  "user": "sumeetnadkarni"
+ },
+ "I8_TC": {
+  "model": "OpenGVLab/InternVL3-8B",
+  "revision": "853e3a797a661694b1b8ece0cb72dc2b23e3dac9",
+  "source": "TC",
+  "part": "1/1",
+  "data": "test",
+  "n": 16656,
+  "n_video": 0,
+  "n_peds": 694,
+  "sha256": "12980c114fd6e862b3eaa98016d76699a41894f654d7001b1d6045b5f5acebca",
+  "cap_h": 10.5,
+  "user": "sumeetnadkarni"
+ },
+ "I8_TR0A1": {
+  "model": "OpenGVLab/InternVL3-8B",
+  "revision": "853e3a797a661694b1b8ece0cb72dc2b23e3dac9",
+  "source": "TR0A1",
+  "part": "1/1",
+  "data": "test",
+  "n": 5552,
+  "n_video": 5552,
+  "n_peds": 694,
+  "sha256": "d95826cb8f16a61c5b12df056c77f46e7280a760943218eb9ebe7ebd52cfc29d",
+  "cap_h": 10.5,
+  "user": "sumeetnadkarni"
+ },
+ "I8_JP": {
+  "model": "OpenGVLab/InternVL3-8B",
+  "revision": "853e3a797a661694b1b8ece0cb72dc2b23e3dac9",
+  "source": "JP",
+  "part": "1/1",
+  "data": "jaad",
+  "n": 4120,
+  "n_video": 4120,
+  "n_peds": 206,
+  "sha256": "2adbd329113e4fe789be51047d5b4320ef2b0d9153527c853852fc16319f5655",
+  "cap_h": 10.5,
+  "user": "sumeetnadkarni"
+ },
+ "I8_JV": {
+  "model": "OpenGVLab/InternVL3-8B",
+  "revision": "853e3a797a661694b1b8ece0cb72dc2b23e3dac9",
+  "source": "JV",
+  "part": "1/1",
+  "data": "jaad",
+  "n": 7360,
+  "n_video": 1768,
+  "n_peds": 307,
+  "sha256": "81b03ebeab0eb51db6868866fbc3c7ac6342b42ffb4a897f2b8ffb3d598a0871",
+  "cap_h": 10.5,
+  "user": "siddheshnadkarni"
+ },
+ "I2_VD3": {
+  "model": "OpenGVLab/InternVL3-2B",
+  "revision": "899155015275a9b7338c7f4677e19c784e0e5a21",
+  "source": "VD3",
+  "part": "1/1",
+  "data": "val",
+  "n": 4780,
+  "n_video": 4780,
+  "n_peds": 239,
+  "sha256": "c1b4fd61c04ec04b21cf32b7ca9ead1fac9e6888ee6769d3faf4d14e5f23d063",
+  "cap_h": 10.5,
+  "user": "siddheshnadkarni"
+ },
+ "I2_VCR0": {
+  "model": "OpenGVLab/InternVL3-2B",
+  "revision": "899155015275a9b7338c7f4677e19c784e0e5a21",
+  "source": "VCR0",
+  "part": "1/1",
+  "data": "val",
+  "n": 6692,
+  "n_video": 956,
+  "n_peds": 239,
+  "sha256": "cebea61ba735c5a67939b15be1c369164c6a802b260aebb50602003ac413b315",
+  "cap_h": 10.5,
+  "user": "siddheshnadkarni"
+ },
+ "I2_TD3a": {
+  "model": "OpenGVLab/InternVL3-2B",
+  "revision": "899155015275a9b7338c7f4677e19c784e0e5a21",
+  "source": "TD3a",
+  "part": "1/1",
+  "data": "test",
+  "n": 4620,
+  "n_video": 4620,
+  "n_peds": 231,
+  "sha256": "5ee2f11f47bfdbf5600eef8cb9839a1a132f4e4b0a6d06683f0dcdea15f4605f",
+  "cap_h": 10.5,
+  "user": "siddheshnadkarni"
+ },
+ "I2_TD3b": {
+  "model": "OpenGVLab/InternVL3-2B",
+  "revision": "899155015275a9b7338c7f4677e19c784e0e5a21",
+  "source": "TD3b",
+  "part": "1/1",
+  "data": "test",
+  "n": 4620,
+  "n_video": 4620,
+  "n_peds": 231,
+  "sha256": "5cf59eba3f011ce3c19430518da5d2e15a5e016fc78ebbb2af645e68b1c54fcd",
+  "cap_h": 10.5,
+  "user": "siddheshnadkarni"
+ },
+ "I2_TD3c": {
+  "model": "OpenGVLab/InternVL3-2B",
+  "revision": "899155015275a9b7338c7f4677e19c784e0e5a21",
+  "source": "TD3c",
+  "part": "1/1",
+  "data": "test",
+  "n": 4640,
+  "n_video": 4640,
+  "n_peds": 232,
+  "sha256": "6a5567de99b5566527713d8303202f11fb8b5db8f069706b3d2ae0fed8eafc59",
+  "cap_h": 10.5,
+  "user": "siddheshnadkarni"
+ },
+ "I2_TR0A1": {
+  "model": "OpenGVLab/InternVL3-2B",
+  "revision": "899155015275a9b7338c7f4677e19c784e0e5a21",
+  "source": "TR0A1",
+  "part": "1/1",
+  "data": "test",
+  "n": 5552,
+  "n_video": 5552,
+  "n_peds": 694,
+  "sha256": "d95826cb8f16a61c5b12df056c77f46e7280a760943218eb9ebe7ebd52cfc29d",
+  "cap_h": 10.5,
+  "user": "siddheshnadkarni"
+ },
+ "I2_TC": {
+  "model": "OpenGVLab/InternVL3-2B",
+  "revision": "899155015275a9b7338c7f4677e19c784e0e5a21",
+  "source": "TC",
+  "part": "1/1",
+  "data": "test",
+  "n": 16656,
+  "n_video": 0,
+  "n_peds": 694,
+  "sha256": "12980c114fd6e862b3eaa98016d76699a41894f654d7001b1d6045b5f5acebca",
+  "cap_h": 10.5,
+  "user": "siddheshnadkarni"
+ },
+ "I2_JP": {
+  "model": "OpenGVLab/InternVL3-2B",
+  "revision": "899155015275a9b7338c7f4677e19c784e0e5a21",
+  "source": "JP",
+  "part": "1/1",
+  "data": "jaad",
+  "n": 4120,
+  "n_video": 4120,
+  "n_peds": 206,
+  "sha256": "2adbd329113e4fe789be51047d5b4320ef2b0d9153527c853852fc16319f5655",
+  "cap_h": 10.5,
+  "user": "siddheshnadkarni"
+ },
+ "I2_JV": {
+  "model": "OpenGVLab/InternVL3-2B",
+  "revision": "899155015275a9b7338c7f4677e19c784e0e5a21",
+  "source": "JV",
+  "part": "1/1",
+  "data": "jaad",
+  "n": 7360,
+  "n_video": 1768,
+  "n_peds": 307,
+  "sha256": "81b03ebeab0eb51db6868866fbc3c7ac6342b42ffb4a897f2b8ffb3d598a0871",
+  "cap_h": 10.5,
+  "user": "siddheshnadkarni"
+ },
+ "I8_TR0A1_top": {
+  "model": "OpenGVLab/InternVL3-8B",
+  "revision": "853e3a797a661694b1b8ece0cb72dc2b23e3dac9",
+  "source": "TR0A1",
+  "part": "1/1",
+  "data": "test",
+  "n": 118,
+  "n_video": 118,
+  "n_peds": 15,
+  "sha256": "bbf0091f79c882cd366d4fff19616b12b5e3e823a64374eb3c013ad3400cab5e",
+  "cap_h": 3.0,
+  "user": "rushabh26"
+ },
+ "I8_VR4": {
+  "model": "OpenGVLab/InternVL3-8B",
+  "revision": "853e3a797a661694b1b8ece0cb72dc2b23e3dac9",
+  "source": [
+   "internvl/study_8b/jobs/jobs_D5.jsonl"
+  ],
+  "part": "1/1",
+  "data": "val",
+  "n": 956,
+  "n_video": 0,
+  "n_peds": 239,
+  "sha256": "b86953bee3ec1a9fd2f687fff1d63663e680083cb3fb68eb5741c20d8e29120e",
+  "cap_h": 1.0,
+  "user": "rushabh26"
+ },
+ "I2_VR4": {
+  "model": "OpenGVLab/InternVL3-2B",
+  "revision": "899155015275a9b7338c7f4677e19c784e0e5a21",
+  "source": [
+   "internvl/study_2b/jobs/jobs_D5.jsonl"
+  ],
+  "part": "1/1",
+  "data": "val",
+  "n": 956,
+  "n_video": 0,
+  "n_peds": 239,
+  "sha256": "cb4ec8438bf3114c21d80f45732f1d389754f575ac3a8c9a145f03680e0487ff",
+  "cap_h": 1.0,
+  "user": "siddheshnadkarni"
+ },
+ "I8_TR4": {
+  "model": "OpenGVLab/InternVL3-8B",
+  "revision": "853e3a797a661694b1b8ece0cb72dc2b23e3dac9",
+  "source": [
+   "internvl/study_8b/jobs/jobs_D5_test.jsonl"
+  ],
+  "part": "1/1",
+  "data": "test",
+  "n": 2776,
+  "n_video": 0,
+  "n_peds": 694,
+  "sha256": "5424c276d3e9c9bbc7528500ae155bd4625a6b743c68dd392bccc9fd9bed88ee",
+  "cap_h": 1.2,
+  "user": "rushabh26"
+ },
+ "I2_TR4": {
+  "model": "OpenGVLab/InternVL3-2B",
+  "revision": "899155015275a9b7338c7f4677e19c784e0e5a21",
+  "source": [
+   "internvl/study_2b/jobs/jobs_D5_test.jsonl"
+  ],
+  "part": "1/1",
+  "data": "test",
+  "n": 2776,
+  "n_video": 0,
+  "n_peds": 694,
+  "sha256": "ba8197c06f59928858180a21edbd0e532669a5ca29283cb80bbc6d337aefc1b1",
+  "cap_h": 1.0,
+  "user": "siddheshnadkarni"
+ },
+ "I8_JTR": {
+  "model": "OpenGVLab/InternVL3-8B",
+  "revision": "853e3a797a661694b1b8ece0cb72dc2b23e3dac9",
+  "source": [
+   "internvl/jaad_ivl/8b/jobs/jobs_I8Jbase_train.jsonl"
+  ],
+  "part": "1/1",
+  "data": "jaad",
+  "n": 2230,
+  "n_video": 2230,
+  "n_peds": 223,
+  "sha256": "3ce7f7fc9675ec97bf42a4b9a4407cdf6f92356dc5099bfeac4bb9e3fa4cfca4",
+  "cap_h": 5.5,
+  "user": "siddheshnadkarni"
+ },
+ "I2_JTR": {
+  "model": "OpenGVLab/InternVL3-2B",
+  "revision": "899155015275a9b7338c7f4677e19c784e0e5a21",
+  "source": [
+   "internvl/jaad_ivl/2b/jobs/jobs_I2Jbase_train.jsonl"
+  ],
+  "part": "1/1",
+  "data": "jaad",
+  "n": 2230,
+  "n_video": 2230,
+  "n_peds": 223,
+  "sha256": "3ce7f7fc9675ec97bf42a4b9a4407cdf6f92356dc5099bfeac4bb9e3fa4cfca4",
+  "cap_h": 2.0,
+  "user": "sumeetnadkarni"
+ },
+ "I8_JR4": {
+  "model": "OpenGVLab/InternVL3-8B",
+  "revision": "853e3a797a661694b1b8ece0cb72dc2b23e3dac9",
+  "source": [
+   "internvl/jaad_ivl/8b/jobs/jobs_I8JR4_all.jsonl"
+  ],
+  "part": "1/1",
+  "data": "jaad",
+  "n": 11184,
+  "n_video": 0,
+  "n_peds": 233,
+  "sha256": "c3e4cc125421e33b7b008160070bff10044e487046b96a1fddb9dc93b38dfee9",
+  "cap_h": 2.5,
+  "user": "siddheshnadkarni"
+ },
+ "I2_JR4": {
+  "model": "OpenGVLab/InternVL3-2B",
+  "revision": "899155015275a9b7338c7f4677e19c784e0e5a21",
+  "source": [
+   "internvl/jaad_ivl/2b/jobs/jobs_I2JR4_all.jsonl"
+  ],
+  "part": "1/1",
+  "data": "jaad",
+  "n": 11184,
+  "n_video": 0,
+  "n_peds": 233,
+  "sha256": "a6076e5fbd67a535990bd9aac12e87654a03af0e642a47c092f28a13c3bb0393",
+  "cap_h": 1.0,
+  "user": "sumeetnadkarni"
+ }
+}

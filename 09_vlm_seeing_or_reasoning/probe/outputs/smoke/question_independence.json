@@ -1,0 +1,382 @@
+[
+ {
+  "ped": "5_1_1739",
+  "view": "full",
+  "a": "5_1_1739|PR|crosswalk|full|YN",
+  "b": "5_1_1739|PR|intersection|full|YN",
+  "max_abs_ENC": 0.0,
+  "max_abs_VIS": 0.0,
+  "max_abs_VIS_by_layer": {
+   "4": 0.0,
+   "9": 0.0,
+   "14": 0.0,
+   "18": 0.0,
+   "23": 0.0,
+   "27": 0.0,
+   "32": 0.0,
+   "36": 0.0
+  },
+  "mean_abs_VIS_level": 2.4701380729675293
+ },
+ {
+  "ped": "5_1_1739",
+  "view": "person",
+  "a": "5_1_1739|PR|looking|person|YN",
+  "b": "5_1_1739|PR|walking|person|YN",
+  "max_abs_ENC": 0.0,
+  "max_abs_VIS": 0.0,
+  "max_abs_VIS_by_layer": {
+   "4": 0.0,
+   "9": 0.0,
+   "14": 0.0,
+   "18": 0.0,
+   "23": 0.0,
+   "27": 0.0,
+   "32": 0.0,
+   "36": 0.0
+  },
+  "mean_abs_VIS_level": 2.625030040740967
+ },
+ {
+  "ped": "6_1_1754",
+  "view": "full",
+  "a": "6_1_1754|PR|crosswalk|full|YN",
+  "b": "6_1_1754|PR|intersection|full|YN",
+  "max_abs_ENC": 0.0,
+  "max_abs_VIS": 0.0,
+  "max_abs_VIS_by_layer": {
+   "4": 0.0,
+   "9": 0.0,
+   "14": 0.0,
+   "18": 0.0,
+   "23": 0.0,
+   "27": 0.0,
+   "32": 0.0,
+   "36": 0.0
+  },
+  "mean_abs_VIS_level": 2.3931031227111816
+ },
+ {
+  "ped": "6_1_1754",
+  "view": "person",
+  "a": "6_1_1754|PR|looking|person|YN",
+  "b": "6_1_1754|PR|walking|person|YN",
+  "max_abs_ENC": 0.0,
+  "max_abs_VIS": 0.0,
+  "max_abs_VIS_by_layer": {
+   "4": 0.0,
+   "9": 0.0,
+   "14": 0.0,
+   "18": 0.0,
+   "23": 0.0,
+   "27": 0.0,
+   "32": 0.0,
+   "36": 0.0
+  },
+  "mean_abs_VIS_level": 2.534813642501831
+ },
+ {
+  "ped": "6_2_1804",
+  "view": "full",
+  "a": "6_2_1804|PR|crosswalk|full|YN",
+  "b": "6_2_1804|PR|intersection|full|YN",
+  "max_abs_ENC": 0.0,
+  "max_abs_VIS": 0.0,
+  "max_abs_VIS_by_layer": {
+   "4": 0.0,
+   "9": 0.0,
+   "14": 0.0,
+   "18": 0.0,
+   "23": 0.0,
+   "27": 0.0,
+   "32": 0.0,
+   "36": 0.0
+  },
+  "mean_abs_VIS_level": 2.5460267066955566
+ },
+ {
+  "ped": "6_2_1804",
+  "view": "person",
+  "a": "6_2_1804|PR|looking|person|YN",
+  "b": "6_2_1804|PR|walking|person|YN",
+  "max_abs_ENC": 0.0,
+  "max_abs_VIS": 0.0,
+  "max_abs_VIS_by_layer": {
+   "4": 0.0,
+   "9": 0.0,
+   "14": 0.0,
+   "18": 0.0,
+   "23": 0.0,
+   "27": 0.0,
+   "32": 0.0,
+   "36": 0.0
+  },
+  "mean_abs_VIS_level": 2.4192252159118652
+ },
+ {
+  "ped": "6_5_1864",
+  "view": "full",
+  "a": "6_5_1864|PR|crosswalk|full|YN",
+  "b": "6_5_1864|PR|intersection|full|YN",
+  "max_abs_ENC": 0.0,
+  "max_abs_VIS": 0.0,
+  "max_abs_VIS_by_layer": {
+   "4": 0.0,
+   "9": 0.0,
+   "14": 0.0,
+   "18": 0.0,
+   "23": 0.0,
+   "27": 0.0,
+   "32": 0.0,
+   "36": 0.0
+  },
+  "mean_abs_VIS_level": 2.568953514099121
+ },
+ {
+  "ped": "6_5_1864",
+  "view": "person",
+  "a": "6_5_1864|PR|looking|person|YN",
+  "b": "6_5_1864|PR|walking|person|YN",
+  "max_abs_ENC": 0.0,
+  "max_abs_VIS": 0.0,
+  "max_abs_VIS_by_layer": {
+   "4": 0.0,
+   "9": 0.0,
+   "14": 0.0,
+   "18": 0.0,
+   "23": 0.0,
+   "27": 0.0,
+   "32": 0.0,
+   "36": 0.0
+  },
+  "mean_abs_VIS_level": 2.531447410583496
+ },
+ {
+  "ped": "6_9_1943",
+  "view": "full",
+  "a": "6_9_1943|PR|crosswalk|full|YN",
+  "b": "6_9_1943|PR|intersection|full|YN",
+  "max_abs_ENC": 0.0,
+  "max_abs_VIS": 0.0,
+  "max_abs_VIS_by_layer": {
+   "4": 0.0,
+   "9": 0.0,
+   "14": 0.0,
+   "18": 0.0,
+   "23": 0.0,
+   "27": 0.0,
+   "32": 0.0,
+   "36": 0.0
+  },
+  "mean_abs_VIS_level": 2.4864532947540283
+ },
+ {
+  "ped": "6_9_1943",
+  "view": "person",
+  "a": "6_9_1943|PR|looking|person|YN",
+  "b": "6_9_1943|PR|walking|person|YN",
+  "max_abs_ENC": 0.0,
+  "max_abs_VIS": 0.0,
+  "max_abs_VIS_by_layer": {
+   "4": 0.0,
+   "9": 0.0,
+   "14": 0.0,
+   "18": 0.0,
+   "23": 0.0,
+   "27": 0.0,
+   "32": 0.0,
+   "36": 0.0
+  },
+  "mean_abs_VIS_level": 2.541811943054199
+ },
+ {
+  "ped": "5_1_1746",
+  "view": "full",
+  "a": "5_1_1746|PR|crosswalk|full|YN",
+  "b": "5_1_1746|PR|intersection|full|YN",
+  "max_abs_ENC": 0.00390625,
+  "max_abs_VIS": 0.125,
+  "max_abs_VIS_by_layer": {
+   "4": 0.0078125,
+   "9": 0.015625,
+   "14": 0.03125,
+   "18": 0.015625,
+   "23": 0.03125,
+   "27": 0.03125,
+   "32": 0.0625,
+   "36": 0.125
+  },
+  "mean_abs_VIS_level": 2.285491466522217
+ },
+ {
+  "ped": "5_1_1746",
+  "view": "person",
+  "a": "5_1_1746|PR|looking|person|YN",
+  "b": "5_1_1746|PR|walking|person|YN",
+  "max_abs_ENC": 0.0,
+  "max_abs_VIS": 0.0,
+  "max_abs_VIS_by_layer": {
+   "4": 0.0,
+   "9": 0.0,
+   "14": 0.0,
+   "18": 0.0,
+   "23": 0.0,
+   "27": 0.0,
+   "32": 0.0,
+   "36": 0.0
+  },
+  "mean_abs_VIS_level": 2.548067569732666
+ },
+ {
+  "ped": "6_2_1779",
+  "view": "full",
+  "a": "6_2_1779|PR|crosswalk|full|YN",
+  "b": "6_2_1779|PR|intersection|full|YN",
+  "max_abs_ENC": 0.0,
+  "max_abs_VIS": 0.0,
+  "max_abs_VIS_by_layer": {
+   "4": 0.0,
+   "9": 0.0,
+   "14": 0.0,
+   "18": 0.0,
+   "23": 0.0,
+   "27": 0.0,
+   "32": 0.0,
+   "36": 0.0
+  },
+  "mean_abs_VIS_level": 2.5229928493499756
+ },
+ {
+  "ped": "6_2_1779",
+  "view": "person",
+  "a": "6_2_1779|PR|looking|person|YN",
+  "b": "6_2_1779|PR|walking|person|YN",
+  "max_abs_ENC": 0.0,
+  "max_abs_VIS": 0.0,
+  "max_abs_VIS_by_layer": {
+   "4": 0.0,
+   "9": 0.0,
+   "14": 0.0,
+   "18": 0.0,
+   "23": 0.0,
+   "27": 0.0,
+   "32": 0.0,
+   "36": 0.0
+  },
+  "mean_abs_VIS_level": 2.7234134674072266
+ },
+ {
+  "ped": "6_3_1815",
+  "view": "full",
+  "a": "6_3_1815|PR|crosswalk|full|YN",
+  "b": "6_3_1815|PR|intersection|full|YN",
+  "max_abs_ENC": 0.0,
+  "max_abs_VIS": 0.0,
+  "max_abs_VIS_by_layer": {
+   "4": 0.0,
+   "9": 0.0,
+   "14": 0.0,
+   "18": 0.0,
+   "23": 0.0,
+   "27": 0.0,
+   "32": 0.0,
+   "36": 0.0
+  },
+  "mean_abs_VIS_level": 2.463182210922241
+ },
+ {
+  "ped": "6_3_1815",
+  "view": "person",
+  "a": "6_3_1815|PR|looking|person|YN",
+  "b": "6_3_1815|PR|walking|person|YN",
+  "max_abs_ENC": 0.0,
+  "max_abs_VIS": 0.0,
+  "max_abs_VIS_by_layer": {
+   "4": 0.0,
+   "9": 0.0,
+   "14": 0.0,
+   "18": 0.0,
+   "23": 0.0,
+   "27": 0.0,
+   "32": 0.0,
+   "36": 0.0
+  },
+  "mean_abs_VIS_level": 2.328317165374756
+ },
+ {
+  "ped": "6_7_1895",
+  "view": "full",
+  "a": "6_7_1895|PR|crosswalk|full|YN",
+  "b": "6_7_1895|PR|intersection|full|YN",
+  "max_abs_ENC": 0.0,
+  "max_abs_VIS": 0.0,
+  "max_abs_VIS_by_layer": {
+   "4": 0.0,
+   "9": 0.0,
+   "14": 0.0,
+   "18": 0.0,
+   "23": 0.0,
+   "27": 0.0,
+   "32": 0.0,
+   "36": 0.0
+  },
+  "mean_abs_VIS_level": 2.5210165977478027
+ },
+ {
+  "ped": "6_7_1895",
+  "view": "person",
+  "a": "6_7_1895|PR|looking|person|YN",
+  "b": "6_7_1895|PR|walking|person|YN",
+  "max_abs_ENC": 0.0,
+  "max_abs_VIS": 0.0,
+  "max_abs_VIS_by_layer": {
+   "4": 0.0,
+   "9": 0.0,
+   "14": 0.0,
+   "18": 0.0,
+   "23": 0.0,
+   "27": 0.0,
+   "32": 0.0,
+   "36": 0.0
+  },
+  "mean_abs_VIS_level": 2.3026108741760254
+ },
+ {
+  "ped": "6_9_1944",
+  "view": "full",
+  "a": "6_9_1944|PR|crosswalk|full|YN",
+  "b": "6_9_1944|PR|intersection|full|YN",
+  "max_abs_ENC": 0.0,
+  "max_abs_VIS": 0.0,
+  "max_abs_VIS_by_layer": {
+   "4": 0.0,
+   "9": 0.0,
+   "14": 0.0,
+   "18": 0.0,
+   "23": 0.0,
+   "27": 0.0,
+   "32": 0.0,
+   "36": 0.0
+  },
+  "mean_abs_VIS_level": 2.4743103981018066
+ },
+ {
+  "ped": "6_9_1944",
+  "view": "person",
+  "a": "6_9_1944|PR|looking|person|YN",
+  "b": "6_9_1944|PR|walking|person|YN",
+  "max_abs_ENC": 0.0,
+  "max_abs_VIS": 0.0,
+  "max_abs_VIS_by_layer": {
+   "4": 0.0,
+   "9": 0.0,
+   "14": 0.0,
+   "18": 0.0,
+   "23": 0.0,
+   "27": 0.0,
+   "32": 0.0,
+   "36": 0.0
+  },
+  "mean_abs_VIS_level": 2.6758289337158203
+ }
+]

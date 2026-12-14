@@ -1,0 +1,15 @@
+{
+ "alpha_star": 2.0,
+ "r_bar": 111.65921096801758,
+ "val_mean_intended_shift": {
+  "md|0.25": NaN,
+  "lr|0.25": NaN,
+  "md|0.5": NaN,
+  "lr|0.5": NaN,
+  "md|1.0": NaN,
+  "lr|1.0": NaN,
+  "md|2.0": NaN,
+  "lr|2.0": NaN
+ },
+ "n_val": 60
+}

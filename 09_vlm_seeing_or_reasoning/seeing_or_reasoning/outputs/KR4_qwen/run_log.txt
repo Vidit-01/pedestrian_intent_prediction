@@ -1,0 +1,125 @@
+KR4_qwen: 10116 jobs from /kaggle/input/datasets/siddheshnadkarni/pid-vlm-sor-jobs/jobs_R4_train.jsonl; kinds {'text': 10116}; views {None: 10116}
+torch 2.11.0+cu130 GPU 0: Tesla T4 (UUID: GPU-4302c35c-142a-4d72-cf7a-5dd94a4a9f5b)
+GPU 1: Tesla T4 (UUID: GPU-ecbf0f6d-2195-278a-ab58-2feed9bb8a45)
+
+transformers 4.51.3
+[gpu1] 5052 jobs, 0 already done; deterministic settings True
+[gpu0] 5064 jobs, 0 already done; deterministic settings True
+[gpu0] warm-up done
+[gpu1] warm-up done
+=== [gpu0] example prompt ===
+<|im_start|>system
+You are the perception module of a car with a front-facing camera.<|im_end|>
+<|im_start|>user
+A pedestrian is visible from the car's front camera. What is known about the pedestrian and the place:
+The pedestrian is standing still. The pedestrian does not look towards the car. The pedestrian is at a road intersection. There is a marked crosswalk or pedestrian-crossing sign here. The crossing is controlled by a traffic light or a stop sign.
+Will this pedestrian start crossing the road in front of the car within the next 2 seconds?
+Options: No / Yes. Answer with one word.<|im_end|>
+<|im_start|>assistant
+
+=== n_tok 127 logits dtype torch.float32
+[gpu0] 0/5064 0.0 min s=-1.168 mass=0.994 top='No' 0.10s/pass
+=== [gpu1] example prompt ===
+<|im_start|>system
+You are the perception module of a car with a front-facing camera.<|im_end|>
+<|im_start|>user
+A pedestrian is visible from the car's front camera. What is known about the pedestrian and the place:
+The pedestrian is walking. The pedestrian does not look towards the car. The pedestrian is at a road intersection. There is a marked crosswalk or pedestrian-crossing sign here. The crossing is controlled by a traffic light or a stop sign.
+Will this pedestrian start crossing the road in front of the car within the next 2 seconds?
+Options: No / Yes. Answer with one word.<|im_end|>
+<|im_start|>assistant
+
+=== n_tok 126 logits dtype torch.float32
+[gpu1] 0/5052 0.0 min s=-0.384 mass=0.991 top='No' 0.10s/pass
+progress 273/10116 passes (11:10:14)
+[gpu1] 200/5052 0.3 min s=-1.465 mass=0.996 top='No' 0.10s/pass
+[gpu0] 200/5064 0.3 min s=-1.465 mass=0.996 top='No' 0.11s/pass
+[gpu1] 400/5052 0.7 min s=-0.875 mass=0.994 top='No' 0.09s/pass
+[gpu0] 400/5064 0.7 min s=-1.141 mass=0.995 top='No' 0.09s/pass
+[gpu1] 600/5052 1.0 min s=-0.887 mass=0.995 top='No' 0.11s/pass
+[gpu0] 600/5064 1.1 min s=-0.384 mass=0.991 top='No' 0.10s/pass
+progress 1402/10116 passes (11:11:14)
+[gpu1] 800/5052 1.4 min s=-1.168 mass=0.994 top='No' 0.09s/pass
+[gpu0] 800/5064 1.5 min s=-1.168 mass=0.994 top='No' 0.09s/pass
+[gpu1] 1000/5052 1.7 min s=-0.325 mass=0.993 top='No' 0.09s/pass
+[gpu0] 1000/5064 1.8 min s=-0.829 mass=0.995 top='No' 0.12s/pass
+[gpu1] 1200/5052 2.0 min s=-1.141 mass=0.995 top='No' 0.09s/pass
+[gpu0] 1200/5064 2.2 min s=-0.325 mass=0.993 top='No' 0.09s/pass
+progress 2538/10116 passes (11:12:14)
+[gpu1] 1400/5052 2.4 min s=-1.168 mass=0.994 top='No' 0.09s/pass
+[gpu0] 1400/5064 2.6 min s=-0.337 mass=0.993 top='No' 0.12s/pass
+[gpu1] 1600/5052 2.7 min s=-0.384 mass=0.991 top='No' 0.09s/pass
+[gpu0] 1600/5064 2.9 min s=-0.138 mass=0.991 top='No' 0.09s/pass
+[gpu1] 1800/5052 3.1 min s=-1.437 mass=0.996 top='No' 0.09s/pass
+progress 3655/10116 passes (11:13:14)
+[gpu0] 1800/5064 3.3 min s=-1.177 mass=0.995 top='No' 0.12s/pass
+[gpu1] 2000/5052 3.4 min s=-1.465 mass=0.996 top='No' 0.11s/pass
+[gpu0] 2000/5064 3.7 min s=-1.465 mass=0.996 top='No' 0.12s/pass
+[gpu1] 2200/5052 3.8 min s=-0.875 mass=0.994 top='No' 0.09s/pass
+[gpu0] 2200/5064 4.1 min s=-1.168 mass=0.994 top='No' 0.09s/pass
+[gpu1] 2400/5052 4.1 min s=-0.325 mass=0.993 top='No' 0.10s/pass
+progress 4744/10116 passes (11:14:14)
+[gpu1] 2600/5052 4.4 min s=-0.384 mass=0.991 top='No' 0.09s/pass
+[gpu0] 2400/5064 4.5 min s=-1.437 mass=0.996 top='No' 0.09s/pass
+[gpu1] 2800/5052 4.8 min s=-0.829 mass=0.995 top='No' 0.11s/pass
+[gpu0] 2600/5064 4.8 min s=-1.168 mass=0.994 top='No' 0.09s/pass
+[gpu1] 3000/5052 5.1 min s=-0.325 mass=0.993 top='No' 0.09s/pass
+[gpu0] 2800/5064 5.2 min s=-1.114 mass=0.995 top='No' 0.12s/pass
+progress 5866/10116 passes (11:15:14)
+[gpu1] 3200/5052 5.5 min s=-1.465 mass=0.996 top='No' 0.11s/pass
+[gpu0] 3000/5064 5.6 min s=-0.647 mass=0.993 top='No' 0.09s/pass
+[gpu1] 3400/5052 5.8 min s=-1.465 mass=0.996 top='No' 0.11s/pass
+[gpu0] 3200/5064 6.0 min s=-0.325 mass=0.993 top='No' 0.09s/pass
+[gpu1] 3600/5052 6.2 min s=-0.887 mass=0.995 top='No' 0.11s/pass
+progress 6961/10116 passes (11:16:14)
+[gpu0] 3400/5064 6.3 min s=-1.138 mass=0.996 top='No' 0.12s/pass
+[gpu1] 3800/5052 6.5 min s=-1.033 mass=0.995 top='No' 0.13s/pass
+[gpu0] 3600/5064 6.7 min s=-1.177 mass=0.995 top='No' 0.12s/pass
+[gpu1] 4000/5052 6.9 min s=-1.168 mass=0.994 top='No' 0.09s/pass
+[gpu0] 3800/5064 7.1 min s=-1.033 mass=0.995 top='No' 0.12s/pass
+[gpu1] 4200/5052 7.2 min s=-1.141 mass=0.995 top='No' 0.09s/pass
+progress 8086/10116 passes (11:17:14)
+[gpu0] 4000/5064 7.4 min s=-1.168 mass=0.994 top='No' 0.09s/pass
+[gpu1] 4400/5052 7.5 min s=-1.168 mass=0.994 top='No' 0.09s/pass
+[gpu0] 4200/5064 7.8 min s=-1.141 mass=0.995 top='No' 0.09s/pass
+[gpu1] 4600/5052 7.9 min s=-1.168 mass=0.994 top='No' 0.09s/pass
+[gpu0] 4400/5064 8.2 min s=-1.168 mass=0.994 top='No' 0.09s/pass
+[gpu1] 4800/5052 8.2 min s=-0.145 mass=0.992 top='No' 0.09s/pass
+progress 9226/10116 passes (11:18:14)
+[gpu0] 4600/5064 8.5 min s=-0.384 mass=0.991 top='No' 0.09s/pass
+[gpu1] 5000/5052 8.6 min s=-1.141 mass=0.995 top='No' 0.09s/pass
+[gpu0] 4800/5064 8.9 min s=-0.325 mass=0.993 top='No' 0.09s/pass
+progress 10019/10116 passes (11:19:14)
+[gpu0] 5000/5064 9.3 min s=-1.141 mass=0.995 top='No' 0.09s/pass
+determinism max |ds| = 0.0
+progress 10116/10116 passes (11:20:14)
+worker exit codes [0, 0]
+{
+ "run": "KR4_qwen",
+ "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+ "revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+ "family": "qwen",
+ "n_passes": 10116,
+ "expected": 10116,
+ "exit_codes": [
+  0,
+  0
+ ],
+ "secs_mean": 0.10598797197632283,
+ "n_tok_mean": 141.82265717674971,
+ "n_nan": 0,
+ "n_retry": 0,
+ "mass_median": 0.995164155960083,
+ "mass_min": 0.9824990630149841,
+ "top_tokens": {
+  "No": 9332,
+  "Yes": 784
+ },
+ "logits_dtype": {
+  "torch.float32": 10116
+ },
+ "sd_s": 0.6513380520537606,
+ "yes_rate": 0.077500988533017,
+ "determinism_max_abs_ds": 0.0
+}
+DONE /kaggle/working/sor_results_KR4_qwen.zip

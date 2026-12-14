@@ -1,0 +1,68 @@
+{
+ "pilot": "RF-JEPA minimum pilot (Sukuna/pilot.md)",
+ "smoke": false,
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "env": {
+  "size": 64,
+  "entities": 6,
+  "kappa": 0.8,
+  "types": [
+   "exo",
+   "follower",
+   "avoider",
+   "yielder"
+  ],
+  "yielder": {
+   "c0": -5.0,
+   "c1": 0.1,
+   "c2": 1.5
+  }
+ },
+ "n_episodes": 1000,
+ "n_extra": 500,
+ "episode_len": 200,
+ "n_graded": 100,
+ "cf_states": 300,
+ "H": 8,
+ "train": {
+  "steps": 2400,
+  "steps_global": 6000,
+  "batch": 64,
+  "lr": 0.0003,
+  "wd": 0.001,
+  "probe_batches": 40
+ },
+ "eval": {
+  "M": 16,
+  "batch": 32
+ },
+ "n_boot": 2000,
+ "p0_steps": 4000,
+ "thresholds": {
+  "G1": {
+   "min_ratio": 1.5
+  },
+  "G2": {
+   "max_ratio": 0.8,
+   "exo_tolerance": 0.05
+  },
+  "G3": {
+   "max_ratio": 0.85
+  },
+  "G4": {
+   "min_auroc": 0.85,
+   "ci_lo": 0.8
+  },
+  "G5": {
+   "min_gap": 0.1
+  },
+  "G6": {
+   "non_inferiority_points": 5,
+   "repro_tolerance_points": 5
+  }
+ }
+}

@@ -1,0 +1,49 @@
+V7_D5: 956 jobs; conds {'R4': 956}; views {None: 956}; GPUs GPU 0: Tesla T4 (UUID: GPU-ecde2179-2315-3042-d463-687be6d2149d)
+GPU 1: Tesla T4 (UUID: GPU-2a635841-d59a-d666-d709-abd696314477)
+torch 2.11.0+cu130 transformers 4.51.3
+device map {'0': 13, '1': 20} head on cuda:1 inputs to cuda:0
+956 jobs to score, 0 already done
+0/956 0.0 min s=-2.223 mass=0.906 top='No' 0.21s/pass
+200/956 0.7 min s=-1.588 mass=0.869 top='No' 0.15s/pass
+400/956 1.3 min s=-2.906 mass=0.938 top='No' 0.16s/pass
+600/956 2.1 min s=-3.317 mass=0.960 top='No' 0.24s/pass
+800/956 2.8 min s=-3.317 mass=0.960 top='No' 0.22s/pass
+determinism max |ds| = 0.0
+{
+ "run": "V7_D5",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+ "family": "qwen",
+ "n_passes": 956,
+ "expected": 956,
+ "n_missing": 0,
+ "stopped_by_time_guard": false,
+ "secs_mean": 0.21116422409791827,
+ "secs_by_view": {
+  "None": 0.21116422409791827
+ },
+ "n_tok_mean": 143.80125523012552,
+ "n_nan": 0,
+ "n_retry": 0,
+ "mass_median": 0.9304358959197998,
+ "mass_min": 0.845235288143158,
+ "top_tokens": {
+  "No": 956
+ },
+ "logits_dtype": {
+  "torch.float32": 956
+ },
+ "sd_s": 0.6523658936691528,
+ "yes_rate": 0.0,
+ "peak_alloc_gb": {
+  "cuda:0": 7.18,
+  "cuda:1": 11.44
+ },
+ "device_map_counts": {
+  "0": 13,
+  "1": 20
+ },
+ "kernel_hours": 0.10312895304626889,
+ "determinism_max_abs_ds": 0.0
+}
+DONE

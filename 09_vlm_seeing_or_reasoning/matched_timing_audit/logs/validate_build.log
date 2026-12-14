@@ -1,0 +1,17 @@
+{"windows_sha_ok": true, "samples_sha_ok": true, "revision": "66285546d2b821cf421d4f5eb2576359d3770cd3", "revision_matches_probe": true, "ids_equal": true, "labels_equal": true, "n_windows": 694, "crossers": 197, "noncrossers": 497, "resampled_windows": 494, "unchanged_windows": 200, "unchanged_noncrossers": 3, "resampled_all_noncrossers": true, "pm_samples_rows": 504, "manifest_n_rows": 504, "manifest_n_new": 494, "manifest_anchors": 10, "frames_differ_for_resampled": true, "frames_equal_for_unchanged": true, "ok": true}
+person ENC {'max_rel_l2': 0.0021916928235441446, 'min_cos': 0.9999972581863403, 'n_bit_identical': 7, 'pass_V2': True, 'changed_median_rel_l2': 0.5343221426010132, 'pass_V3': True}
+person VIS@4 {'max_rel_l2': 0.001902115996927023, 'min_cos': 0.9999977350234985, 'n_bit_identical': 7, 'pass_V2': True, 'changed_median_rel_l2': 0.43187813460826874, 'pass_V3': True}
+person VIS@9 {'max_rel_l2': 0.001991561846807599, 'min_cos': 0.9999980330467224, 'n_bit_identical': 7, 'pass_V2': True, 'changed_median_rel_l2': 0.4131688177585602, 'pass_V3': True}
+person VIS@14 {'max_rel_l2': 0.0019341198494657874, 'min_cos': 0.9999980926513672, 'n_bit_identical': 7, 'pass_V2': True, 'changed_median_rel_l2': 0.3120546340942383, 'pass_V3': True}
+person VIS@18 {'max_rel_l2': 0.0022999600041657686, 'min_cos': 0.9999971985816956, 'n_bit_identical': 7, 'pass_V2': True, 'changed_median_rel_l2': 0.32019931077957153, 'pass_V3': True}
+person VIS@23 {'max_rel_l2': 0.003128510434180498, 'min_cos': 0.9999949932098389, 'n_bit_identical': 7, 'pass_V2': True, 'changed_median_rel_l2': 0.28453993797302246, 'pass_V3': True}
+person VIS@27 {'max_rel_l2': 0.004663942847400904, 'min_cos': 0.9999891519546509, 'n_bit_identical': 7, 'pass_V2': True, 'changed_median_rel_l2': 0.25276410579681396, 'pass_V3': True}
+scene ENC {'max_rel_l2': 0.00386149063706398, 'min_cos': 0.9999924302101135, 'n_bit_identical': 7, 'pass_V2': True, 'changed_median_rel_l2': 0.36886586248874664, 'pass_V3': True}
+scene VIS@4 {'max_rel_l2': 0.0030582796316593885, 'min_cos': 0.9999951720237732, 'n_bit_identical': 7, 'pass_V2': True, 'changed_median_rel_l2': 0.2935910075902939, 'pass_V3': True}
+scene VIS@9 {'max_rel_l2': 0.0031755748204886913, 'min_cos': 0.9999948740005493, 'n_bit_identical': 7, 'pass_V2': True, 'changed_median_rel_l2': 0.2856726497411728, 'pass_V3': True}
+scene VIS@14 {'max_rel_l2': 0.0026628044433891773, 'min_cos': 0.9999963045120239, 'n_bit_identical': 7, 'pass_V2': True, 'changed_median_rel_l2': 0.2131488174200058, 'pass_V3': True}
+scene VIS@18 {'max_rel_l2': 0.0034391041845083237, 'min_cos': 0.9999939203262329, 'n_bit_identical': 7, 'pass_V2': True, 'changed_median_rel_l2': 0.22152376919984818, 'pass_V3': True}
+scene VIS@23 {'max_rel_l2': 0.004321156069636345, 'min_cos': 0.9999904036521912, 'n_bit_identical': 7, 'pass_V2': True, 'changed_median_rel_l2': 0.20059045404195786, 'pass_V3': True}
+scene VIS@27 {'max_rel_l2': 0.005988019518554211, 'min_cos': 0.9999821782112122, 'n_bit_identical': 7, 'pass_V2': True, 'changed_median_rel_l2': 0.19103270024061203, 'pass_V3': True}
+eligible ['ENC', 'VIS@4', 'VIS@9', 'VIS@14', 'VIS@18', 'VIS@23', 'VIS@27']
+built

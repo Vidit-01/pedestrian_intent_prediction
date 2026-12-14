@@ -1,0 +1,312 @@
+{
+ "test": {
+  "primary": {
+   "crossers_in_S1": 132,
+   "encounters": 6,
+   "unique_B": 3,
+   "pairs": 8,
+   "clips": 2,
+   "encounters_per_clip": {
+    "min": 1,
+    "median": 3.0,
+    "max": 5
+   },
+   "largest_clip_share": 0.8333333333333334,
+   "largest_clip": "video_0223",
+   "Bs_per_encounter": {
+    "min": 1,
+    "median": 1.0,
+    "max": 2
+   },
+   "cue_disagree_weighted": {
+    "walking": 0.16666666666666666,
+    "looking": 0.16666666666666666,
+    "crosswalk": 0.0,
+    "signal": 0.0,
+    "intersection": 0.0,
+    "control2": 0.0,
+    "control3": 0.0
+   },
+   "walking_differs_encounter_weight": 1.0,
+   "f_oracle_3L": 0.8333333333333334,
+   "f_oracle_2L": 0.8333333333333334,
+   "ceiling_R1_R2_3L": 0.5833333333333333,
+   "ceiling_R1_R2_2L": 0.5833333333333333,
+   "h_ratio_B_over_A": {
+    "median": 0.6753596644900992,
+    "q25": 0.5634009140982069,
+    "q75": 0.7903133903133903
+   },
+   "centre_dist_px": {
+    "median": 898.8169198335215,
+    "q25": 155.56429002853037,
+    "q75": 1167.4738028365334
+   },
+   "hB_px": {
+    "median": 147.5,
+    "q25": 107.25,
+    "q75": 190.5
+   },
+   "hA_px": {
+    "median": 228.5,
+    "q25": 133.0,
+    "q75": 334.25
+   },
+   "occlusion_B_t15": {
+    "1": 4,
+    "0": 2,
+    "2": 2
+   }
+  },
+  "sensitivity": {
+   "crossers_in_S1": 132,
+   "encounters": 6,
+   "unique_B": 3,
+   "pairs": 8,
+   "clips": 2,
+   "encounters_per_clip": {
+    "min": 1,
+    "median": 3.0,
+    "max": 5
+   },
+   "largest_clip_share": 0.8333333333333334,
+   "largest_clip": "video_0223",
+   "Bs_per_encounter": {
+    "min": 1,
+    "median": 1.0,
+    "max": 2
+   },
+   "cue_disagree_weighted": {
+    "walking": 0.16666666666666666,
+    "looking": 0.16666666666666666,
+    "crosswalk": 0.0,
+    "signal": 0.0,
+    "intersection": 0.0,
+    "control2": 0.0,
+    "control3": 0.0
+   },
+   "walking_differs_encounter_weight": 1.0,
+   "f_oracle_3L": 0.8333333333333334,
+   "f_oracle_2L": 0.8333333333333334,
+   "ceiling_R1_R2_3L": 0.5833333333333333,
+   "ceiling_R1_R2_2L": 0.5833333333333333,
+   "h_ratio_B_over_A": {
+    "median": 0.6753596644900992,
+    "q25": 0.5634009140982069,
+    "q75": 0.7903133903133903
+   },
+   "centre_dist_px": {
+    "median": 898.8169198335215,
+    "q25": 155.56429002853037,
+    "q75": 1167.4738028365334
+   },
+   "hB_px": {
+    "median": 147.5,
+    "q25": 107.25,
+    "q75": 190.5
+   },
+   "hA_px": {
+    "median": 228.5,
+    "q25": 133.0,
+    "q75": 334.25
+   },
+   "occlusion_B_t15": {
+    "1": 4,
+    "0": 2,
+    "2": 2
+   }
+  },
+  "irrelevant_pool": {
+   "pairs": 31
+  },
+  "gate_if_used_alone": "STOP",
+  "sha256_primary": "edc18e7a578f06b06208d2fc2a61b3f6210c17d4e90748608079c61ab1f53bb3"
+ },
+ "train": {
+  "primary": {
+   "crossers_in_S1": 185,
+   "encounters": 5,
+   "unique_B": 4,
+   "pairs": 6,
+   "clips": 3,
+   "encounters_per_clip": {
+    "min": 1,
+    "median": 1.0,
+    "max": 3
+   },
+   "largest_clip_share": 0.6,
+   "largest_clip": "video_0331",
+   "Bs_per_encounter": {
+    "min": 1,
+    "median": 1.0,
+    "max": 2
+   },
+   "cue_disagree_weighted": {
+    "walking": 0.3,
+    "looking": 0.8,
+    "crosswalk": 0.2,
+    "signal": 0.0,
+    "intersection": 0.0,
+    "control2": 0.2,
+    "control3": 0.2
+   },
+   "walking_differs_encounter_weight": 1.5,
+   "f_oracle_3L": 0.2,
+   "f_oracle_2L": 0.2,
+   "ceiling_R1_R2_3L": 0.9,
+   "ceiling_R1_R2_2L": 0.9,
+   "h_ratio_B_over_A": {
+    "median": 0.9761445118587976,
+    "q25": 0.7755102040816326,
+    "q75": 1.090384457405734
+   },
+   "centre_dist_px": {
+    "median": 69.29681899056196,
+    "q25": 44.00303057120734,
+    "q75": 723.2531040246668
+   },
+   "hB_px": {
+    "median": 268.0,
+    "q25": 228.0,
+    "q75": 301.25
+   },
+   "hA_px": {
+    "median": 270.5,
+    "q25": 226.75,
+    "q75": 291.0
+   },
+   "occlusion_B_t15": {
+    "0": 5,
+    "2": 1
+   }
+  },
+  "sensitivity": {
+   "crossers_in_S1": 185,
+   "encounters": 8,
+   "unique_B": 4,
+   "pairs": 9,
+   "clips": 3,
+   "encounters_per_clip": {
+    "min": 1,
+    "median": 2.0,
+    "max": 5
+   },
+   "largest_clip_share": 0.625,
+   "largest_clip": "video_0331",
+   "Bs_per_encounter": {
+    "min": 1,
+    "median": 1.0,
+    "max": 2
+   },
+   "cue_disagree_weighted": {
+    "walking": 0.5625,
+    "looking": 0.875,
+    "crosswalk": 0.25,
+    "signal": 0.0,
+    "intersection": 0.0,
+    "control2": 0.25,
+    "control3": 0.25
+   },
+   "walking_differs_encounter_weight": 4.5,
+   "f_oracle_3L": 0.125,
+   "f_oracle_2L": 0.125,
+   "ceiling_R1_R2_3L": 0.9375,
+   "ceiling_R1_R2_2L": 0.9375,
+   "h_ratio_B_over_A": {
+    "median": 0.9024390243902439,
+    "q25": 0.7448979591836735,
+    "q75": 1.0921985815602837
+   },
+   "centre_dist_px": {
+    "median": 86.49277426467485,
+    "q25": 52.100863716449076,
+    "q75": 298.10610527126073
+   },
+   "hB_px": {
+    "median": 281.0,
+    "q25": 219.0,
+    "q75": 317.0
+   },
+   "hA_px": {
+    "median": 294.0,
+    "q25": 259.0,
+    "q75": 305.0
+   },
+   "occlusion_B_t15": {
+    "0": 8,
+    "2": 1
+   }
+  },
+  "irrelevant_pool": {
+   "pairs": 6
+  }
+ },
+ "val": {
+  "primary": {
+   "encounters": 0,
+   "unique_B": 0,
+   "pairs": 0,
+   "clips": 0,
+   "crossers_in_S1": 20
+  },
+  "sensitivity": {
+   "crossers_in_S1": 20,
+   "encounters": 1,
+   "unique_B": 2,
+   "pairs": 2,
+   "clips": 1,
+   "encounters_per_clip": {
+    "min": 1,
+    "median": 1.0,
+    "max": 1
+   },
+   "largest_clip_share": 1.0,
+   "largest_clip": "video_0340",
+   "Bs_per_encounter": {
+    "min": 2,
+    "median": 2.0,
+    "max": 2
+   },
+   "cue_disagree_weighted": {
+    "walking": 0.5,
+    "looking": 0.5,
+    "crosswalk": 0.0,
+    "signal": 0.0,
+    "intersection": 0.0,
+    "control2": 0.0,
+    "control3": 0.0
+   },
+   "walking_differs_encounter_weight": 0.5,
+   "f_oracle_3L": 0.5,
+   "f_oracle_2L": 0.5,
+   "ceiling_R1_R2_3L": 0.75,
+   "ceiling_R1_R2_2L": 0.75,
+   "h_ratio_B_over_A": {
+    "median": 0.7949438202247191,
+    "q25": 0.7626404494382022,
+    "q75": 0.827247191011236
+   },
+   "centre_dist_px": {
+    "median": 499.45885632746547,
+    "q25": 456.78391978369257,
+    "q75": 542.1337928712385
+   },
+   "hB_px": {
+    "median": 141.5,
+    "q25": 135.75,
+    "q75": 147.25
+   },
+   "hA_px": {
+    "median": 178.0,
+    "q25": 178.0,
+    "q75": 178.0
+   },
+   "occlusion_B_t15": {
+    "0": 2
+   }
+  },
+  "irrelevant_pool": {
+   "pairs": 3
+  }
+ }
+}

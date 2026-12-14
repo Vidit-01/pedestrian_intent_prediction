@@ -1,0 +1,47 @@
+{
+ "J7a": {
+  "sources": [
+   "jaad/jobs/jobs_JP_test_a.jsonl",
+   "scale_7b/jaad7b/jobs/jobs_J7base_train.jsonl[first half]"
+  ],
+  "n": 3170,
+  "n_peds": 214,
+  "sha256": "2d1df3e87b6f5393ee32a34e8a0f07d62299b0b13a56469d04f1e44ac2e9f7bd",
+  "cap_h": 9.0,
+  "user": "sumeetnadkarni"
+ },
+ "J7b": {
+  "sources": [
+   "jaad/jobs/jobs_JP_test_b.jsonl",
+   "scale_7b/jaad7b/jobs/jobs_J7base_train.jsonl[second half]"
+  ],
+  "n": 3180,
+  "n_peds": 215,
+  "sha256": "f3cba202bb7041aa76029ef7d8e4b403cb63997ad8f5fc722d365b558ffb5a15",
+  "cap_h": 9.0,
+  "user": "sumeetnadkarni"
+ },
+ "J7c": {
+  "sources": [
+   "jaad/jobs/jobs_JV_val.jsonl",
+   "jaad/jobs/jobs_JR0R2_test.jsonl",
+   "jaad/jobs/jobs_JPM_test.jsonl"
+  ],
+  "n": 7360,
+  "n_peds": 307,
+  "sha256": "81b03ebeab0eb51db6868866fbc3c7ac6342b42ffb4a897f2b8ffb3d598a0871",
+  "cap_h": 8.0,
+  "user": "sumeetnadkarni"
+ },
+ "J7R4": {
+  "sources": [
+   "scale_7b/jaad7b/jobs/jobs_J7R4_test.jsonl",
+   "scale_7b/jaad7b/jobs/jobs_J7R4_val.jsonl"
+  ],
+  "n": 11184,
+  "n_peds": 233,
+  "sha256": "103c79cebf60706073c6a81e1cd575b429b42e494c540c626738248168a512c6",
+  "cap_h": 3.0,
+  "user": "sumeetnadkarni"
+ }
+}

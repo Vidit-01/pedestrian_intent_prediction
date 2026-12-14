@@ -1,0 +1,29 @@
+{
+ "G1": {
+  "a_pass": true,
+  "b_pass": true,
+  "G1": true
+ },
+ "G2": {
+  "noninferior": false,
+  "gain_auc": false,
+  "brier_lower": true,
+  "G2": false
+ },
+ "G3": {
+  "passed": false,
+  "loss_cause1": -0.039086878299713135,
+  "loss_cause2": -0.0068582892417907715
+ },
+ "G4": {
+  "passed": false,
+  "n": 2182,
+  "AJ_CIF_cross_3s": 0.07678644082380214,
+  "naive_prop_3s": 0.06874427131072411,
+  "diff_pp": 0.8042169513078026,
+  "lo_pp": 0.6450501215297517,
+  "hi_pp": 0.9857992330257144,
+  "AJ_CIF_pass_3s": 0.3007226885103024,
+  "frac_censored_before_3s": 0.16086159486709442
+ }
+}

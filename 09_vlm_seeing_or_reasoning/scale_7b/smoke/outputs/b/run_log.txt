@@ -1,0 +1,557 @@
+GPUs ['GPU 0: Tesla T4 (UUID: GPU-ef2fd145-0e50-0dce-a22c-9997b736b559)', 'GPU 1: Tesla T4 (UUID: GPU-a4a5b120-5e7b-31d8-0a27-c5cf3c60958e)']
+180 base jobs {'P': 100, 'R2': 40, 'R0': 40}; R4 table 960
+download 1.22 min; disk {'/tmp': {'free_gb': 2680.18, 'total_gb': 8758.39}, '/kaggle/working': {'free_gb': 20.94, 'total_gb': 20.96}}
+loaded 0.78 min; layers {'0': [0, 10, 11], '1': [11, 27, 17]} ; mem {'cuda:0': {'alloc_gb': 7.05, 'max_alloc_gb': 7.05, 'reserved_gb': 7.05, 'free_gb': 7.39, 'total_gb': 14.56}, 'cuda:1': {'alloc_gb': 9.41, 'max_alloc_gb': 11.44, 'reserved_gb': 11.45, 'free_gb': 3.0, 'total_gb': 14.56}}
+pass pass1: 220 jobs in 12.8 min; bad 0; nan-first 0
+top5 [
+ {
+  "key": "6_2_1780|P|walking|person|YN",
+  "top5": [
+   [
+    "No",
+    0.594
+   ],
+   [
+    "Yes",
+    0.405
+   ],
+   [
+    "yes",
+    0.0001
+   ],
+   [
+    "no",
+    0.0
+   ],
+   [
+    "NO",
+    0.0
+   ]
+  ],
+  "yes_no_in_top5": true
+ },
+ {
+  "key": "6_2_1780|R0|C1|full|YN",
+  "top5": [
+   [
+    "Yes",
+    0.6532
+   ],
+   [
+    "No",
+    0.3455
+   ],
+   [
+    "Maybe",
+    0.0002
+   ],
+   [
+    "yes",
+    0.0001
+   ],
+   [
+    "NO",
+    0.0
+   ]
+  ],
+  "yes_no_in_top5": true
+ },
+ {
+  "key": "6_2_1782|P|walking|person|YN",
+  "top5": [
+   [
+    "Yes",
+    0.799
+   ],
+   [
+    "No",
+    0.2004
+   ],
+   [
+    "Walking",
+    0.0001
+   ],
+   [
+    "yes",
+    0.0001
+   ],
+   [
+    "YES",
+    0.0
+   ]
+  ],
+  "yes_no_in_top5": true
+ },
+ {
+  "key": "6_2_1782|R0|C1|full|YN",
+  "top5": [
+   [
+    "No",
+    0.5125
+   ],
+   [
+    "Yes",
+    0.4861
+   ],
+   [
+    "Maybe",
+    0.0002
+   ],
+   [
+    "NO",
+    0.0001
+   ],
+   [
+    "yes",
+    0.0
+   ]
+  ],
+  "yes_no_in_top5": true
+ },
+ {
+  "key": "6_6_1883|P|walking|person|YN",
+  "top5": [
+   [
+    "No",
+    0.8959
+   ],
+   [
+    "Yes",
+    0.1032
+   ],
+   [
+    "Not",
+    0.0001
+   ],
+   [
+    "NO",
+    0.0001
+   ],
+   [
+    "no",
+    0.0001
+   ]
+  ],
+  "yes_no_in_top5": true
+ },
+ {
+  "key": "6_6_1883|R0|C1|full|YN",
+  "top5": [
+   [
+    "No",
+    0.7739
+   ],
+   [
+    "Yes",
+    0.2241
+   ],
+   [
+    "Maybe",
+    0.0004
+   ],
+   [
+    "NO",
+    0.0001
+   ],
+   [
+    "N",
+    0.0001
+   ]
+  ],
+  "yes_no_in_top5": true
+ }
+]
+pass pass2: 220 jobs in 12.9 min; bad 0; nan-first 0
+{
+ "session": "b",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+ "gpus": [
+  "GPU 0: Tesla T4 (UUID: GPU-ef2fd145-0e50-0dce-a22c-9997b736b559)",
+  "GPU 1: Tesla T4 (UUID: GPU-a4a5b120-5e7b-31d8-0a27-c5cf3c60958e)"
+ ],
+ "torch": "2.11.0+cu130",
+ "disk_before_download": {
+  "/tmp": {
+   "free_gb": 2698.25,
+   "total_gb": 8758.39
+  },
+  "/kaggle/working": {
+   "free_gb": 20.94,
+   "total_gb": 20.96
+  }
+ },
+ "download_min": 1.22,
+ "disk_after_download": {
+  "/tmp": {
+   "free_gb": 2680.18,
+   "total_gb": 8758.39
+  },
+  "/kaggle/working": {
+   "free_gb": 20.94,
+   "total_gb": 20.96
+  }
+ },
+ "transformers": "4.51.3",
+ "tie_word_embeddings": false,
+ "config_torch_dtype": "torch.bfloat16",
+ "load_min": 0.78,
+ "device_map_counts": {
+  "0": 13,
+  "1": 20
+ },
+ "device_map": {
+  "visual": "0",
+  "model.embed_tokens": "0",
+  "model.layers.0": "0",
+  "model.layers.1": "0",
+  "model.layers.2": "0",
+  "model.layers.3": "0",
+  "model.layers.4": "0",
+  "model.layers.5": "0",
+  "model.layers.6": "0",
+  "model.layers.7": "0",
+  "model.layers.8": "0",
+  "model.layers.9": "0",
+  "model.layers.10": "0",
+  "model.layers.11": "1",
+  "model.layers.12": "1",
+  "model.layers.13": "1",
+  "model.layers.14": "1",
+  "model.layers.15": "1",
+  "model.layers.16": "1",
+  "model.layers.17": "1",
+  "model.layers.18": "1",
+  "model.layers.19": "1",
+  "model.layers.20": "1",
+  "model.layers.21": "1",
+  "model.layers.22": "1",
+  "model.layers.23": "1",
+  "model.layers.24": "1",
+  "model.layers.25": "1",
+  "model.layers.26": "1",
+  "model.layers.27": "1",
+  "model.norm": "1",
+  "model.rotary_emb": "1",
+  "lm_head": "1"
+ },
+ "offloaded": [],
+ "lm_layers_by_device": {
+  "0": [
+   0,
+   10,
+   11
+  ],
+  "1": [
+   11,
+   27,
+   17
+  ]
+ },
+ "head_shares_embedding_storage": false,
+ "head_device": "cuda:1",
+ "embed_device": "cuda:0",
+ "visual_device": "cuda:0",
+ "mem_after_load": {
+  "cuda:0": {
+   "alloc_gb": 7.05,
+   "max_alloc_gb": 7.05,
+   "reserved_gb": 7.05,
+   "free_gb": 7.39,
+   "total_gb": 14.56
+  },
+  "cuda:1": {
+   "alloc_gb": 9.41,
+   "max_alloc_gb": 11.44,
+   "reserved_gb": 11.45,
+   "free_gb": 3.0,
+   "total_gb": 14.56
+  }
+ },
+ "token_ids": {
+  "Yes": [
+   9454
+  ],
+  "No": [
+   2753
+  ]
+ },
+ "mem_after_pass1": {
+  "cuda:0": {
+   "alloc_gb": 7.08,
+   "max_alloc_gb": 7.16,
+   "reserved_gb": 11.16,
+   "free_gb": 3.25,
+   "total_gb": 14.56
+  },
+  "cuda:1": {
+   "alloc_gb": 9.44,
+   "max_alloc_gb": 9.52,
+   "reserved_gb": 13.04,
+   "free_gb": 1.37,
+   "total_gb": 14.56
+  }
+ },
+ "top5": [
+  {
+   "key": "6_2_1780|P|walking|person|YN",
+   "top5": [
+    [
+     "No",
+     0.594
+    ],
+    [
+     "Yes",
+     0.405
+    ],
+    [
+     "yes",
+     0.0001
+    ],
+    [
+     "no",
+     0.0
+    ],
+    [
+     "NO",
+     0.0
+    ]
+   ],
+   "yes_no_in_top5": true
+  },
+  {
+   "key": "6_2_1780|R0|C1|full|YN",
+   "top5": [
+    [
+     "Yes",
+     0.6532
+    ],
+    [
+     "No",
+     0.3455
+    ],
+    [
+     "Maybe",
+     0.0002
+    ],
+    [
+     "yes",
+     0.0001
+    ],
+    [
+     "NO",
+     0.0
+    ]
+   ],
+   "yes_no_in_top5": true
+  },
+  {
+   "key": "6_2_1782|P|walking|person|YN",
+   "top5": [
+    [
+     "Yes",
+     0.799
+    ],
+    [
+     "No",
+     0.2004
+    ],
+    [
+     "Walking",
+     0.0001
+    ],
+    [
+     "yes",
+     0.0001
+    ],
+    [
+     "YES",
+     0.0
+    ]
+   ],
+   "yes_no_in_top5": true
+  },
+  {
+   "key": "6_2_1782|R0|C1|full|YN",
+   "top5": [
+    [
+     "No",
+     0.5125
+    ],
+    [
+     "Yes",
+     0.4861
+    ],
+    [
+     "Maybe",
+     0.0002
+    ],
+    [
+     "NO",
+     0.0001
+    ],
+    [
+     "yes",
+     0.0
+    ]
+   ],
+   "yes_no_in_top5": true
+  },
+  {
+   "key": "6_6_1883|P|walking|person|YN",
+   "top5": [
+    [
+     "No",
+     0.8959
+    ],
+    [
+     "Yes",
+     0.1032
+    ],
+    [
+     "Not",
+     0.0001
+    ],
+    [
+     "NO",
+     0.0001
+    ],
+    [
+     "no",
+     0.0001
+    ]
+   ],
+   "yes_no_in_top5": true
+  },
+  {
+   "key": "6_6_1883|R0|C1|full|YN",
+   "top5": [
+    [
+     "No",
+     0.7739
+    ],
+    [
+     "Yes",
+     0.2241
+    ],
+    [
+     "Maybe",
+     0.0004
+    ],
+    [
+     "NO",
+     0.0001
+    ],
+    [
+     "N",
+     0.0001
+    ]
+   ],
+   "yes_no_in_top5": true
+  }
+ ],
+ "total_scoring_min": 26.19,
+ "by_type": {
+  "P_full": {
+   "n": 80,
+   "secs_mean": 7.958,
+   "secs_max": 8.292,
+   "n_tok_mean": 2749.0,
+   "nan_first": 0,
+   "bad_after_retry": 0,
+   "peak_alloc_gb": {
+    "cuda:0": 8.79,
+    "cuda:1": 11.13
+   }
+  },
+  "P_person": {
+   "n": 80,
+   "secs_mean": 0.831,
+   "secs_max": 1.211,
+   "n_tok_mean": 421.8,
+   "nan_first": 0,
+   "bad_after_retry": 0,
+   "peak_alloc_gb": {
+    "cuda:0": 7.46,
+    "cuda:1": 9.77
+   }
+  },
+  "P_scene": {
+   "n": 40,
+   "secs_mean": 4.045,
+   "secs_max": 5.102,
+   "n_tok_mean": 1654.6,
+   "nan_first": 0,
+   "bad_after_retry": 0,
+   "peak_alloc_gb": {
+    "cuda:0": 8.33,
+    "cuda:1": 10.66
+   }
+  },
+  "R0": {
+   "n": 80,
+   "secs_mean": 8.063,
+   "secs_max": 8.224,
+   "n_tok_mean": 2771.2,
+   "nan_first": 0,
+   "bad_after_retry": 0,
+   "peak_alloc_gb": {
+    "cuda:0": 8.82,
+    "cuda:1": 11.15
+   }
+  },
+  "R2": {
+   "n": 80,
+   "secs_mean": 0.21,
+   "secs_max": 0.245,
+   "n_tok_mean": 141.9,
+   "nan_first": 0,
+   "bad_after_retry": 0,
+   "peak_alloc_gb": {
+    "cuda:0": 7.23,
+    "cuda:1": 9.54
+   }
+  },
+  "R4": {
+   "n": 80,
+   "secs_mean": 0.208,
+   "secs_max": 0.245,
+   "n_tok_mean": 142.8,
+   "nan_first": 0,
+   "bad_after_retry": 0,
+   "peak_alloc_gb": {
+    "cuda:0": 7.23,
+    "cuda:1": 9.54
+   }
+  }
+ },
+ "within_session_max_abs_ds": 0.0,
+ "within_session_by_type": {
+  "R0": 0.0,
+  "P_full": 0.0,
+  "P_person": 0.0,
+  "R2": 0.0,
+  "R4": 0.0,
+  "P_scene": 0.0
+ },
+ "mass_median": 0.9981215000152588,
+ "mass_min": 0.1367359161376953,
+ "top_tokens": {
+  "No": 180,
+  "Yes": 34,
+  "Traffic": 6
+ },
+ "logits_dtype": {
+  "torch.float32": 220
+ },
+ "mem_end": {
+  "cuda:0": {
+   "alloc_gb": 7.13,
+   "max_alloc_gb": 7.21,
+   "reserved_gb": 11.16,
+   "free_gb": 3.25,
+   "total_gb": 14.56
+  },
+  "cuda:1": {
+   "alloc_gb"
+DONE

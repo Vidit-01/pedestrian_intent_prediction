@@ -1,0 +1,17 @@
+{
+ "id": "rushabh26/pid-vlm-ivl-i8-tr0a1-top",
+ "title": "pid-vlm-ivl-i8-tr0a1-top",
+ "code_file": "pid-vlm-ivl-i8-tr0a1-top.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": true,
+ "enable_gpu": true,
+ "enable_internet": true,
+ "dataset_sources": [],
+ "kernel_sources": [
+  "rushabh26/pid-vlm-pilot-data-test"
+ ],
+ "competition_sources": [],
+ "model_sources": [],
+ "machine_shape": "NvidiaTeslaT4"
+}

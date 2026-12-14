@@ -1,0 +1,37 @@
+18:34:55 PIE train 843, PIE test 694 (19 clips), JAAD test 206 (93 clips)
+18:34:55 mismatched passes: test 43 jaad 8
+18:34:56 [SCR] data ok: train 843, val 239 (11 clips), test 694, JAAD 206
+18:34:58 [SCR] features train: walking (843, 2048), signal (843, 2048), crosswalk (843, 2048), looking (843, 2048), intersection (843, 2048) | 0.0 min
+18:34:59 [SCR] features val: walking (239, 2048), signal (239, 2048), crosswalk (239, 2048) | 0.0 min
+18:35:00 [SCR] features test: walking (694, 2048), signal (694, 2048), crosswalk (694, 2048) | 0.0 min
+18:35:01 [SCR] features jaad_all: walking (206, 2048), signal (206, 2048), crosswalk (206, 2048) | 0.0 min
+18:35:01 [SCR] frozen probes reproduce stored PIE test and JAAD primary predictions
+18:35:17 [SCR] cross-fitted train probe probabilities reproduce A3 (stage6 oof_probe_train.csv); looking/intersection added
+18:35:22 [SCR] anchored walking: lambda* 1000 (val AUC 0.8607; native 0.8028, frozen probe 0.8548) | a 0.890 |beta| 0.213 | conv True / folds [True, True, True, True, True] | OOF train AUC 0.837
+18:35:25 [SCR] anchored signal: lambda* 1000 (val AUC 0.8849; native 0.8472, frozen probe 0.8828) | a 1.133 |beta| 0.314 | conv True / folds [True, True, True, True, True] | OOF train AUC 0.911
+18:35:29 [SCR] anchored crosswalk: lambda* 278.256 (val AUC 0.9331; native 0.8005, frozen probe 0.9401) | a 1.649 |beta| 0.537 | conv True / folds [True, True, True, True, True] | OOF train AUC 0.948
+18:35:29 [SCR] reader SCR_probe_3B (train): C 0.01 cv 0.699 | std coef walking +0.26, signal +0.19, crosswalk +0.33, looking -0.08, intersection -0.01 | sign vs truth disagrees: ['intersection']
+18:35:29 [SCR] reader SCR_probe_all_3B (train): C 0.0316228 cv 0.712 | std coef walking +0.41, signal +0.13, crosswalk +0.31, looking -0.16, intersection +0.31 | sign vs truth disagrees: []
+18:35:30 [SCR] reader SCR_native_3B (train): C 0.01 cv 0.640 | std coef walking +0.24, signal +0.12, crosswalk +0.11, looking -0.08, intersection +0.08 | sign vs truth disagrees: []
+18:35:30 [SCR] reader SCR_anchored_3B (train): C 0.0316228 cv 0.692 | std coef walking +0.36, signal +0.24, crosswalk +0.46, looking -0.10, intersection -0.12 | sign vs truth disagrees: ['intersection']
+18:35:30 [SCR] reader SCR_native_7B (val): C 0.001 cv nan | std coef walking +0.01, signal +0.00, crosswalk -0.01, looking -0.01, intersection +0.02 | sign vs truth disagrees: ['crosswalk']
+18:35:32 [SCR] A3 readers rebuilt; PIE test AUCs reproduce §21.6 exactly
+09:17:59 PIE train 843, PIE test 694 (19 clips), JAAD test 206 (93 clips)
+09:17:59 mismatched passes: test 43 jaad 8
+09:17:59 [SCR] data ok: train 843, val 239 (11 clips), test 694, JAAD 206
+09:18:01 [SCR] features train: walking (843, 2048), signal (843, 2048), crosswalk (843, 2048), looking (843, 2048), intersection (843, 2048) | 0.0 min
+09:18:02 [SCR] features val: walking (239, 2048), signal (239, 2048), crosswalk (239, 2048) | 0.0 min
+09:18:03 [SCR] features test: walking (694, 2048), signal (694, 2048), crosswalk (694, 2048) | 0.0 min
+09:18:03 [SCR] features jaad_all: walking (206, 2048), signal (206, 2048), crosswalk (206, 2048) | 0.0 min
+09:18:03 [SCR] frozen probes reproduce stored PIE test and JAAD primary predictions
+09:18:17 [SCR] cross-fitted train probe probabilities reproduce A3 (stage6 oof_probe_train.csv); looking/intersection added
+09:18:21 [SCR] anchored walking: lambda* 1000 (val AUC 0.8607; native 0.8028, frozen probe 0.8548) | a 0.890 |beta| 0.213 | conv True / folds [True, True, True, True, True] | OOF train AUC 0.837
+09:18:25 [SCR] anchored signal: lambda* 1000 (val AUC 0.8849; native 0.8472, frozen probe 0.8828) | a 1.133 |beta| 0.314 | conv True / folds [True, True, True, True, True] | OOF train AUC 0.911
+09:18:28 [SCR] anchored crosswalk: lambda* 278.256 (val AUC 0.9331; native 0.8005, frozen probe 0.9401) | a 1.649 |beta| 0.537 | conv True / folds [True, True, True, True, True] | OOF train AUC 0.948
+09:18:28 [SCR] reader SCR_probe_3B (train): C 0.01 cv 0.699 | std coef walking +0.26, signal +0.19, crosswalk +0.33, looking -0.08, intersection -0.01 | sign vs truth disagrees: ['intersection']
+09:18:29 [SCR] reader SCR_probe_all_3B (train): C 0.0316228 cv 0.712 | std coef walking +0.41, signal +0.13, crosswalk +0.31, looking -0.16, intersection +0.31 | sign vs truth disagrees: []
+09:18:30 [SCR] reader SCR_native_3B (train): C 0.01 cv 0.640 | std coef walking +0.24, signal +0.12, crosswalk +0.11, looking -0.08, intersection +0.08 | sign vs truth disagrees: []
+09:18:30 [SCR] reader SCR_anchored_3B (train): C 0.0316228 cv 0.692 | std coef walking +0.36, signal +0.24, crosswalk +0.46, looking -0.10, intersection -0.12 | sign vs truth disagrees: ['intersection']
+09:18:30 [SCR] reader SCR_native_7B (val): C 0.001 cv nan | std coef walking +0.01, signal +0.00, crosswalk -0.01, looking -0.01, intersection +0.02 | sign vs truth disagrees: ['crosswalk']
+09:18:32 [SCR] A3 readers rebuilt; PIE test AUCs reproduce §21.6 exactly
+09:18:32 [PM] validity: {"n_passes": 6048, "expected": 6048, "missing": 0, "nan_logits": 0, "feat_nonfinite": 0, "retries": 32, "max_d_hook": 0.0, "determinism": {"n": 0, "max_ds": null, "Q": null, "ENC": null, "VIS": null}, "kernel_hours": 3.808339160415861, "secs_by_view": {"full": 5.863, "person": 0.523, "scene": 3.264}, "anchor_max_d_cached": 0.020078659057617188, "anchor_d_cached_by_cond": {"P": 0.020078659057617188, "PR": 0.01779937744140625, "R0": 0.0026187896728515625}, "anchor_n_over_2e-2": 2}

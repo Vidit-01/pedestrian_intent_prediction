@@ -1,0 +1,166 @@
+{
+ "pie_repo_commit": "7ffa27bcc9743ae242429bc37bdd886fcdf4ee45",
+ "local_parser_vs_official_mismatches": {
+  "frames": 0,
+  "bbox": 0,
+  "cross": 0,
+  "crossing": 0,
+  "crossing_point": 0,
+  "intention_prob": 0,
+  "obd_speed": 0
+ },
+ "test_S1": {
+  "n": 694,
+  "pos": 197,
+  "clips": 19,
+  "irrelevant": 133,
+  "tracks_with_missing_speed": 0,
+  "tte": {
+   "30": 136,
+   "36": 116,
+   "42": 113,
+   "48": 102,
+   "54": 102,
+   "60": 125
+  },
+  "log": {
+   "noncross_cp_minus_last=-2": 508,
+   "noncontiguous_window": 0,
+   "neg_start_window_dropped": 317,
+   "no_valid_window": 25,
+   "noncross_cp_minus_last=-1": 3,
+   "noncross_cp_minus_last=0": 1
+  }
+ },
+ "crosscheck_test": {
+  "ours": 694,
+  "generator": 717,
+  "common": 694,
+  "event_mismatches": 0,
+  "label_mismatches": 0,
+  "window_not_in_benchmark_candidates": 0,
+  "tte_mismatches": 0,
+  "only_ours": 0,
+  "only_generator": 23
+ },
+ "extraction": {
+  "set03/video_0001": {
+   "needed": 443,
+   "written": 443,
+   "clip_frames": 18000,
+   "secs": 138
+  },
+  "set03/video_0002": {
+   "needed": 458,
+   "written": 458,
+   "clip_frames": 15300,
+   "secs": 111
+  },
+  "set03/video_0003": {
+   "needed": 388,
+   "written": 388,
+   "clip_frames": 20700,
+   "secs": 156
+  },
+  "set03/video_0004": {
+   "needed": 412,
+   "written": 412,
+   "clip_frames": 16200,
+   "secs": 127
+  },
+  "set03/video_0005": {
+   "needed": 522,
+   "written": 522,
+   "clip_frames": 18300,
+   "secs": 151
+  },
+  "set03/video_0006": {
+   "needed": 481,
+   "written": 481,
+   "clip_frames": 18000,
+   "secs": 143
+  },
+  "set03/video_0007": {
+   "needed": 568,
+   "written": 568,
+   "clip_frames": 18000,
+   "secs": 138
+  },
+  "set03/video_0008": {
+   "needed": 556,
+   "written": 556,
+   "clip_frames": 18000,
+   "secs": 140
+  },
+  "set03/video_0009": {
+   "needed": 574,
+   "written": 574,
+   "clip_frames": 16200,
+   "secs": 140
+  },
+  "set03/video_0010": {
+   "needed": 769,
+   "written": 769,
+   "clip_frames": 18060,
+   "secs": 152
+  },
+  "set03/video_0011": {
+   "needed": 340,
+   "written": 340,
+   "clip_frames": 17940,
+   "secs": 138
+  },
+  "set03/video_0012": {
+   "needed": 821,
+   "written": 821,
+   "clip_frames": 18000,
+   "secs": 152
+  },
+  "set03/video_0013": {
+   "needed": 151,
+   "written": 151,
+   "clip_frames": 20700,
+   "secs": 170
+  },
+  "set03/video_0014": {
+   "needed": 139,
+   "written": 139,
+   "clip_frames": 18000,
+   "secs": 118
+  },
+  "set03/video_0015": {
+   "needed": 825,
+   "written": 825,
+   "clip_frames": 16200,
+   "secs": 139
+  },
+  "set03/video_0016": {
+   "needed": 695,
+   "written": 695,
+   "clip_frames": 18000,
+   "secs": 133
+  },
+  "set03/video_0017": {
+   "needed": 314,
+   "written": 314,
+   "clip_frames": 18000,
+   "secs": 114
+  },
+  "set03/video_0018": {
+   "needed": 276,
+   "written": 276,
+   "clip_frames": 18000,
+   "secs": 153
+  },
+  "set03/video_0019": {
+   "needed": 194,
+   "written": 194,
+   "clip_frames": 11100,
+   "secs": 89
+  }
+ },
+ "all_frames_written": true,
+ "sha256": {
+  "samples_test_S1.jsonl": "cb02d817eb8c5fd42a3b831ed8732ca8418551eb258c505ca604c8b0eb9e3619"
+ }
+}

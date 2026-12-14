@@ -1,0 +1,5 @@
+local: python 3.13.7 | numpy 2.2.6 | pandas 2.3.2 | scipy 1.16.2 | matplotlib 3.10.6
+step 0.1  scripts/s01_obd_resolution.py  input: official aras62/PIE annotations/annotations_vehicle.zip (53 videos); seconds: ~20; no randomness
+step 0.2  scripts/s02_visual_lag.py  Kaggle kernel rushabh26/pilot-v2-step0-lag v1 (CPU, opencv Farneback); clip seed 42; per-clip runtimes in step0_lag/lag_per_clip.csv (column 'seconds'); full stdout in step0_lag/pilot-v2-step0-lag.log
+status    STOPPED at step 0.3 (see obd_resolution_report.md section 3). No config.json / deviations.md / gates written yet. v1 outputs untouched.
+step 0 A1  scripts/s03_A1_homography_lag.py  Kaggle rushabh26/pilot-v2-a1-homography-lag v1; clip seed 4242; boot seed 20261101; result FAIL -> A3 (GPS provisional, shift 0)

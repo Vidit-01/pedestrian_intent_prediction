@@ -1,0 +1,19 @@
+# Deviations log
+- D1: Occlusion rule follows experimental_setup 2.1 (full occlusion over last 3 frames); the idea.md audit table's JAAD 'occluded' share appears to use any occlusion tag. Counts differ slightly.
+- D2: Border = within 3% of any of the four image edges (reproduces the audit counts exactly).
+- D3: JAAD per-frame cross labels are used for onset only if crossing_point is missing; attribute non-crossers stay non-crossers.
+- D4: G0 (P0b manual verification) not run: needs human labelling and PIE videos. Provisional typing used downstream.
+- D5: Bootstrap B=1000, 3 seeds. Extra baseline B-lm-2s added (not in frozen config). G2 Brier criterion evaluated at 4 s.
+- D6: E-LR hazard heads hit the 80-epoch cap (under-trained); gates evaluated on E-GRU as pre-specified in config.
+- D7: P-phase control is my reimplementation and was not verified against the temporal-validity repository.
+- D8: WACV windows built without WACV's extra filters; counts differ from published window counts.
+- D9: Concordance is unweighted Wolbers-type at tau=H; JAAD G4 uses entry-time origin on all JAAD pedestrians.
+- D10: D7 resolved. Reference cloned (ref_tv/), reproduced to 4 decimals; my original P-phase evaluation was invalid (train/test mismatch) and is withdrawn; see results_P5_phase_control.md.
+- D11: G0 done by a model rater (not the author), blind to heuristic columns; no intra-rater kappa. Frozen rule failed (65%/0.31); repaired rule (border-only pass for all non-crossers, irrelevant by end rule, no PIE speed condition) passed a fresh PIE re-check (90%/0.80, n=30). Downstream P1-P5 results still use the OLD rule and have not been re-run.
+- D12: P1-P3 re-run with typing variant 'rep' (see D11). Same config otherwise; old outputs in old_typing/. CR F2 seed instability resolved in the re-run (not necessarily due to typing).
+- D13: Phase-2 work started. No conda on this machine: third-party repos get isolated `python -m venv` environments instead (same isolation intent). phase2_config.json frozen (SHA-256 in phase2_config.sha256) before any new modelling.
+- D14: Gate-C baseline defined as max over {M2, M3 CR head, M3 window head}; GATE A evaluated on F2 features (F0/F1 reported). Both fixed in the config before running.
+- D15: Phase 2 external models BLOCKED (no scores, nothing substituted): no set03 imagery/keypoints locally; set03 videos ~27 GB at 2.9 MB/s (~2.6 h) vs 23 GB free disk; PG+ Drive sample has only set01/set02 and 3D keypoints from an unreleased pipeline; PIEPredict is Keras 2.2.1/TF1 needing VGG16 context features. Details in results_P9_external_models.md. All five checkpoints load with weights_only=True.
+- D16: Phase 3 not run because GATE A failed under the frozen rule (B-lm S3-S1 = 0.015 [-0.010, 0.040]).
+- D17: Human G0 kit built (p0b_human_blind.csv, 80 shuffled tracks, columns track_id/montage_path/true_end_reason only; key in p0b_human_key.csv which the rater must not open). Not labelled by the agent.
+- D18: Matched-window sets rebuilt by p8_build_matched.py with the same rule/rng as p5b (identical counts and nuisance AUCs 0.759/0.727/0.823). Scoring uses mean-of-5-seed logits for binary heads; CR scored by F1 at 2 s (landmarks) and 4 s (windows), as in the pilot.

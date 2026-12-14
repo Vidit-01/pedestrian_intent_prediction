@@ -1,0 +1,31 @@
+{
+ "chat": "<|im_start|>system\nYou are the perception module of a car with a front-facing camera.<|im_end|>\n<|im_start|>user\n<|vision_start|><|video_pad|><|vision_end|>The pedestrian of interest is marked with a red box.\nWill this pedestrian start crossing the road in front of the car within the next 2 seconds?\nOptions: Yes / No. Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+ "video_pos_min": 23,
+ "video_pos_max": 2710,
+ "n_video_tok": 2688,
+ "question_first_tok": 2722,
+ "n_tok": 2758,
+ "grid": {
+  "T": 8,
+  "H": 28,
+  "W": 48,
+  "Hm": 14,
+  "Wm": 24,
+  "patch": 14,
+  "merge": 2,
+  "temporal_patch": 2,
+  "cell_px": 28,
+  "resized_hw": [
+   392,
+   672
+  ],
+  "canvas_hw": [
+   378,
+   672
+  ],
+  "sy": 1.037037037037037,
+  "sx": 1.0
+ },
+ "text_before_video": "<|im_start|>system\nYou are the perception module of a car with a front-facing camera.<|im_end|>\n<|im_start|>user\n<|vision_start|>",
+ "text_after_video": "<|vision_end|>The pedestrian of interest is marked with a red box.\nWill this pedestrian start crossing the road in front of the car within the next 2 seconds?\nOptions: Yes / No. Answer with one word.<|im_end|>\n<|im_start|>assistant\n"
+}

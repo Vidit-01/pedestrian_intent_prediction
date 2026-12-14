@@ -1,0 +1,25 @@
+{
+ "worker": 1,
+ "stopped_by_time_guard": false,
+ "peak_alloc_gb": {
+  "cuda:0": 5.19
+ },
+ "params_by_device": {
+  "cuda:0": 685
+ },
+ "samples_sha256": null,
+ "answer_ids": {
+  "Yes": [
+   9454
+  ],
+  "No": [
+   2753
+  ]
+ },
+ "gpu_uuid": [
+  "GPU-94de7c08-58df-816f-49fe-6a196ead424d",
+  "GPU-75f5e432-b8bd-60d7-e310-76f5f7a2f08d"
+ ],
+ "num_image_token": 256,
+ "template": "internvl2_5"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "sumeetnadkarni/pid-vlm-probe-repro-train",
+ "title": "pid-vlm-probe-repro-train",
+ "code_file": "pid-vlm-probe-repro-train.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": true,
+ "enable_gpu": true,
+ "enable_internet": true,
+ "dataset_sources": [],
+ "kernel_sources": [
+  "sumeetnadkarni/pid-vlm-pilot-data-train",
+  "sumeetnadkarni/pid-vlm-sor-crops-train"
+ ],
+ "competition_sources": [],
+ "model_sources": [],
+ "machine_shape": "NvidiaTeslaT4"
+}

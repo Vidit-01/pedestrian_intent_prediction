@@ -1,0 +1,65 @@
+[2026-11-01 15:19:37] python 3.13.15 | numpy 2.1.3 | pandas 2.3.3 | scipy 1.16.3 | sklearn 1.6.1 | statsmodels 0.15.0
+[2026-11-01 15:19:45] config.json written, sha256 = 60e3543174bc12bd914c029c17a5f692050718c7e2db9036d68ed99d5f2ae744
+[2026-11-01 15:19:45] DEVIATION: Event = crossing_point for every pedestrian, as the official loader (pie_data._get_crossing) truncates; pilot.md N1.2 mentions track end for non-crossers. Tracks whose crossing_point is not an annotated frame are dropped.
+[2026-11-01 15:19:45] DEVIATION: Windows whose start would precede the first annotated frame are dropped (WACV'21 code slices with negative indices there); min_track_size = 16 as in configs_default.yaml.
+[2026-11-01 15:19:45] DEVIATION: Ego-lane signal = any visible regular traffic light in red/yellow within 0.5 s before onset; lead vehicle = car/truck/bus box centred in the central 30% of the image with height >= 10% of the image. PIE annotates neither the ego lane nor a near zone.
+[2026-11-01 15:19:45] Cloning aras62/PIE (needs internet) ...
+[2026-11-01 15:21:06] [time] load PIE database: 81.5 s
+[2026-11-01 15:21:06] sets: ['set01', 'set02', 'set03', 'set04', 'set05', 'set06'] | videos: 53 | pedestrians: 1842
+[2026-11-01 15:21:08] [time] track table: 1.5 s
+[2026-11-01 15:21:08] tracks: 1842 kept, 0 dropped (crossing_point not annotated), 63 with frame gaps (windows use list positions, as WACV'21)
+[2026-11-01 15:21:08] [time] onset detection: 0.3 s
+[2026-11-01 15:21:08] stratum      non-reacting  reacting  stationary
+split label                                    
+test  0               258       169          85
+      1                62        35         110
+train 0               232       295          96
+      1               103        73          81
+val   0                94        75          19
+      1                18        28           9
+[2026-11-01 15:21:08] online detection delay (frames), reacting tracks: {'count': 150.0, 'mean': 73.5, 'std': 76.2, 'min': -43.0, '25%': 27.0, '50%': 52.0, '75%': 101.0, 'max': 417.0}
+[2026-11-01 15:21:08] annotation sheets: 120 validation tracks, 354 attribution onsets
+[2026-11-01 15:21:08] DEVIATION: OBD-video lag not measured (needs full video, not available on Kaggle); no shift applied. Attach obd_video_lag.json to apply one.
+[2026-11-01 15:21:08] DEVIATION: No attribution labels: ped_hi is unavailable; primary analyses fall back to ped_any (provisional).
+[2026-11-01 15:21:09] validation: {"status": "pending", "notes": [], "lag_shift_applied_frames": 0, "onset_interval_widened_by_frames": 0}
+[2026-11-01 15:21:09] attribution: {"status": "pending"}
+[2026-11-01 15:21:09] pseudo-onsets: {'train': {'positive_onset_rate': 0.4323, 'n_neg_nonstationary': 520, 'n_pseudo': 225}, 'val': {'positive_onset_rate': 0.6, 'n_neg_nonstationary': 167, 'n_pseudo': 100}, 'test': {'positive_onset_rate': 0.3977, 'n_neg_nonstationary': 412, 'n_pseudo': 164}}
+[2026-11-01 15:21:09] onsets.parquet: (1842, 39)
+[2026-11-01 15:21:12] [time] window index: 2.4 s
+[2026-11-01 15:21:12] windows: 10290 from 1776 tracks
+[2026-11-01 15:21:12] label     0     1
+split            
+test   2875  1122
+train  3635  1272
+val    1087   299
+[2026-11-01 15:21:12] [time] matching: 0.1 s
+[2026-11-01 15:21:12] split  subset                  set  n_windows  n_tracks  pos_share  speed_end_ms  box_h_end_px  signalized_share  intersection_share  crosswalk_share
+ test ped_any standard (unmatched)       3997       694      0.281         4.515       151.813             0.761               0.751            0.758
+ test ped_any   standard (matched)       1149       222      0.976         1.230       169.164             0.926               0.926            0.926
+ test ped_any        pre (matched)        303        65      0.974         2.204       149.498             0.868               0.838            0.868
+ test ped_any   straddle (matched)         16         7      1.000         5.730        87.779             0.938               0.875            0.938
+[2026-11-01 15:21:12] windows.parquet: (10290, 76)
+[2026-11-01 15:21:12] G0: PASS rho=0.165
+[2026-11-01 15:21:12] G1: FAIL {'coverage_ped_any_test': 0.17766497461928935, 'coverage_ped_hi_test': None}
+[2026-11-01 15:21:22] G2: FAIL {"primary": {"n_windows": 1149, "n_tracks": 222, "auc_base": 1.0, "auc_full": 0.9986312706900943, "delta_auc": -0.0013687293099057252, "delta_auc_ci": [-0.004651033775043889, 0.0], "delta_auc_boot_se": 0.0012804358738137233, "ll_improvement_per_window": -0.020904394719786324, "ll_improvement_ci": [-0.0491741459801245, -0.002404233177218879]}, "gee_p": NaN, "probes": {"has_onset_auc_nonstationary": 0.4966280340942252, "has_onset_auc_all": 0.5782538944431528, "mask_leak_auc": 0.5658240719212586}}
+[2026-11-01 15:21:22] G3: FAIL {'subset': 'ped_any', 'crossing_tracks_pre': 57, 'crossing_tracks_straddle': 7, 'mde_paired_delta_auc': nan, 'g2_effect_delta_auc': -0.0013687293099057252, 'status': 'FAIL'}
+[2026-11-01 15:21:54] G4: FAIL compare step at pedestrian vs placebo onsets: speed_only: ped 0.135 vs placebo -0.091; box_only: ped -0.048 vs placebo -0.109; box_speed: ped 0.009 vs placebo -0.115
+[2026-11-01 15:21:55] GATES: {'G0': 'PASS', 'G1': 'FAIL', 'G2': 'FAIL', 'G3': 'FAIL', 'G4': 'FAIL'} | proceed to features: False
+[2026-11-01 15:21:55] wrote gate_failure_memo.md
+[2026-11-01 15:21:55] feature extraction: SKIPPED
+[2026-11-01 15:21:55] outputs:
+[2026-11-01 15:21:55]   __notebook__.ipynb  0.3 MB
+[2026-11-01 15:21:55]   config.json  0.0 MB
+[2026-11-01 15:21:55]   config.sha256  0.0 MB
+[2026-11-01 15:21:55]   deviations.md  0.0 MB
+[2026-11-01 15:21:55]   g4_leakage_curves.png  0.2 MB
+[2026-11-01 15:21:55]   gate_failure_memo.md  0.0 MB
+[2026-11-01 15:21:55]   gates.json  0.0 MB
+[2026-11-01 15:21:55]   matching_composition.csv  0.0 MB
+[2026-11-01 15:21:55]   matching_log.csv  0.0 MB
+[2026-11-01 15:21:55]   n1_log.txt  0.0 MB
+[2026-11-01 15:21:55]   onset_attribution.parquet  0.0 MB
+[2026-11-01 15:21:55]   onset_validation.json  0.0 MB
+[2026-11-01 15:21:55]   onsets.parquet  0.1 MB
+[2026-11-01 15:21:55]   windows.parquet  3.0 MB
+[2026-11-01 15:21:55] GATES: {'G0': 'PASS', 'G1': 'FAIL', 'G2': 'FAIL', 'G3': 'FAIL', 'G4': 'FAIL'} | provisional: True

@@ -1,0 +1,9 @@
+dataset,variant,recipe,acc,bench_auc,auc,f1,precision,recall
+all,ours2,small,0.847,0.744,0.849,0.573,0.575,0.586
+all,ours4,large,0.83,0.735,0.819,0.544,0.52,0.59
+all,ours4,small,0.851,0.741,0.839,0.573,0.574,0.572
+all,ours6,small,0.825,0.5,0.549,0.0,0.0,0.0
+beh,ours2,small,0.507,0.472,0.472,0.594,0.606,0.611
+beh,ours4,large,0.629,0.524,0.546,0.76,0.639,0.939
+beh,ours4,small,0.56,0.494,0.48,0.682,0.621,0.758
+beh,ours6,small,0.626,0.5,0.536,0.77,0.626,1.0

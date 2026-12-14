@@ -1,0 +1,115 @@
+{
+ "candidates": [
+  "Q@27",
+  "Q@23",
+  "Q@18",
+  "Q@14",
+  "Q@9",
+  "Q@4",
+  "ENC",
+  "VIS@27",
+  "VIS@23",
+  "VIS@18",
+  "VIS@14",
+  "VIS@9",
+  "VIS@4"
+ ],
+ "folds": [
+  {
+   "fold": 0,
+   "n_train": 674,
+   "n_heldout": 169,
+   "heldout_clips": [
+    "set02/video_0001",
+    "set04/video_0001",
+    "set04/video_0011",
+    "set04/video_0012"
+   ],
+   "src": "Q@27",
+   "C": 0.00031622776601683794,
+   "inner_cv_auc": 0.8256875789248985,
+   "heldout_auc": 0.8560446186312933
+  },
+  {
+   "fold": 1,
+   "n_train": 672,
+   "n_heldout": 171,
+   "heldout_clips": [
+    "set01/video_0001",
+    "set01/video_0002",
+    "set04/video_0003",
+    "set04/video_0007"
+   ],
+   "src": "Q@23",
+   "C": 0.00031622776601683794,
+   "inner_cv_auc": 0.8398496584385624,
+   "heldout_auc": 0.7983352803738317
+  },
+  {
+   "fold": 2,
+   "n_train": 680,
+   "n_heldout": 163,
+   "heldout_clips": [
+    "set01/video_0004",
+    "set04/video_0002",
+    "set04/video_0006",
+    "set04/video_0008",
+    "set04/video_0013"
+   ],
+   "src": "Q@27",
+   "C": 0.001,
+   "inner_cv_auc": 0.8289324241719888,
+   "heldout_auc": 0.8455108359133126
+  },
+  {
+   "fold": 3,
+   "n_train": 675,
+   "n_heldout": 168,
+   "heldout_clips": [
+    "set01/video_0003",
+    "set02/video_0003",
+    "set04/video_0009",
+    "set04/video_0014",
+    "set04/video_0015"
+   ],
+   "src": "Q@27",
+   "C": 0.001,
+   "inner_cv_auc": 0.8425551958399145,
+   "heldout_auc": 0.8034790109258194
+  },
+  {
+   "fold": 4,
+   "n_train": 671,
+   "n_heldout": 172,
+   "heldout_clips": [
+    "set02/video_0002",
+    "set04/video_0004",
+    "set04/video_0005",
+    "set04/video_0010",
+    "set04/video_0016"
+   ],
+   "src": "Q@27",
+   "C": 0.001,
+   "inner_cv_auc": 0.8266510475077082,
+   "heldout_auc": 0.8565400843881856
+  }
+ ],
+ "final": {
+  "src": "Q@27",
+  "C": 0.001,
+  "inner_cv_auc": 0.8339360353165239
+ },
+ "platt": {
+  "coef": 1.0262058610522011,
+  "intercept": -0.005697224871382284
+ },
+ "mu": -0.4471418506178708,
+ "sd": 1.5664878172858483,
+ "oof_train_auc": 0.8304069443153295,
+ "oof_train_brier": 0.1615307263941143,
+ "val_auc": 0.8598643848886018,
+ "val_brier": 0.13645808610173996,
+ "n_train_pos": 347,
+ "n_val_pos": 76,
+ "final_pickle_sha256": "fde60911b30e0fdca26019b0915a7c7ac438f9cdd4838168222d5e8de43c1bd7"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "siddheshnadkarni242/mech-pilot-a-probes",
+ "title": "mech-pilot-a-probes",
+ "code_file": "mech-pilot-a-probes.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": true,
+ "enable_gpu": false,
+ "enable_internet": true,
+ "dataset_sources": [
+  "siddheshnadkarni242/mech-pilot-labels"
+ ],
+ "kernel_sources": [
+  "siddheshnadkarni242/mech-pilot-a"
+ ],
+ "competition_sources": [],
+ "model_sources": []
+}

@@ -1,0 +1,90 @@
+MODE=smoke WIDTH=672 jobs=800 notes={} by cond={'C1': 80, 'C2': 80, 'C3': 80, 'C4': 80, 'C5': 80, 'C6': 240, 'C7': 80, 'C8': 80}
+torch 2.11.0+cu130 GPUs: GPU 0: Tesla T4 (UUID: GPU-c0211873-f075-da2f-bdbe-ba7646a0b7ec)
+GPU 1: Tesla T4 (UUID: GPU-d9878eb6-c5b7-a754-88eb-278775a67856)
+
+transformers 4.51.3
+[gpu1] 400 jobs to run, 0 already done
+[gpu0] 400 jobs to run, 0 already done
+=== example prompt ===
+<|im_start|>system
+You are the perception module of a car with a front-facing camera.<|im_end|>
+<|im_start|>user
+Frame1: <image>
+Frame2: <image>
+Frame3: <image>
+Frame4: <image>
+Frame5: <image>
+Frame6: <image>
+Frame7: <image>
+Frame8: <image>
+Frame9: <image>
+Frame10: <image>
+Frame11: <image>
+Frame12: <image>
+Frame13: <image>
+Frame14: <image>
+Frame15: <image>
+Frame16: <image>
+The pedestrian of interest is marked with a red box.
+Over the last 0.5 seconds, the car's speed changed from 18 km/h to 18 km/h.
+Will this pedestrian start crossing the road in front of the car within the next 2 seconds?
+Options: Yes / No. Answer with one word.<|im_end|>
+<|im_start|>assistant
+
+input shapes {'input_ids': [1, 4310], 'attention_mask': [1, 4310], 'pixel_values': [16, 3, 448, 448]} video_grid_thw None second_per_grid_ts None
+[gpu0] 0/400 0.1 min, last s=0.000 mass=1.000 top='No' 5.32s/pass
+[gpu1] 0/400 0.1 min, last s=-1.391 mass=1.000 top='No' 5.39s/pass
+progress 21/800 passes  (11:54:18)
+progress 73/800 passes  (11:55:18)
+progress 123/800 passes  (11:56:18)
+progress 173/800 passes  (11:57:18)
+[gpu0] 100/400 3.7 min, last s=-2.812 mass=0.999 top='No' 1.97s/pass
+[gpu1] 100/400 4.3 min, last s=-1.891 mass=0.999 top='No' 2.38s/pass
+progress 223/800 passes  (11:58:18)
+progress 273/800 passes  (11:59:18)
+progress 323/800 passes  (12:00:18)
+[gpu0] 200/400 7.4 min, last s=-0.188 mass=1.000 top='No' 1.99s/pass
+progress 374/800 passes  (12:01:18)
+progress 424/800 passes  (12:02:18)
+[gpu1] 200/400 8.7 min, last s=-1.188 mass=1.000 top='No' 2.40s/pass
+progress 474/800 passes  (12:03:18)
+progress 524/800 passes  (12:04:18)
+[gpu0] 300/400 11.1 min, last s=-0.734 mass=1.000 top='No' 2.00s/pass
+progress 574/800 passes  (12:05:18)
+progress 624/800 passes  (12:06:18)
+[gpu1] 300/400 13.0 min, last s=-0.641 mass=1.000 top='No' 2.38s/pass
+progress 674/800 passes  (12:07:18)
+progress 724/800 passes  (12:08:18)
+determinism max |ds| = 0.0
+progress 756/800 passes  (12:09:18)
+progress 779/800 passes  (12:10:18)
+progress 800/800 passes  (12:11:18)
+worker exit codes [0, 0]
+{
+ "mode": "smoke",
+ "width": 672,
+ "model": "OpenGVLab/InternVL3-2B",
+ "revision": "899155015275a9b7338c7f4677e19c784e0e5a21",
+ "n_passes": 800,
+ "expected_passes": 800,
+ "worker_exit_codes": [
+  0,
+  0
+ ],
+ "secs_per_pass_mean": 2.1841259083151816,
+ "secs_per_pass_p95": 2.405305063724518,
+ "n_tok_mean": 4301.575,
+ "any_nan": false,
+ "n_nan": 0,
+ "n_fp32_vision_retry": 0,
+ "yes_no_mass_median": 0.9997818470001221,
+ "yes_no_mass_min": 0.9986040592193604,
+ "top_tokens": {
+  "No": 730,
+  "Yes": 70
+ },
+ "C1_sd_s_final": 0.68252451889945,
+ "C1_yes_rate": 0.125,
+ "order_effect_mean_abs": 0.3049218757450581,
+ "determinism_max_abs_ds": 0.0
+}

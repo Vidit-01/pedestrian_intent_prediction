@@ -1,0 +1,2 @@
+track_id,split,reason
+6_3_1810,val,"target box looks like construction barrels at 672 px (probably heavily occluded pedestrian); kept, excluded in sensitivity lines"

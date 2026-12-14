@@ -1,0 +1,18 @@
+I2_JP: 2060/4120 jobs, 103 peds; conds {'P': 2060}; views {'full': 1030, 'person': 412, 'scene': 618}; GPUs ['GPU-48740fc1-025d-4d89-6c22-64f311e717c7', 'GPU-4641cfaf-b35c-ce3e-f26d-d5600e1a9982']
+data: /kaggle/input/notebooks/siddheshnadkarni/pid-vlm-jaad-data/samples_jaad_all_S1.jsonl sha256 15227cd704bd0eaa rows 530
+torch 2.11.0+cu130 transformers 4.51.3
+loaded; params by device {'cuda:0': 685} template internvl2_5 num_image_token 256
+2060 jobs to score, 0 already done
+0/2060 0.0 min s=0.995 mass=1.000 top='Yes' 2.23s/pass
+200/2060 9.8 min s=-1.236 mass=1.000 top='No' 2.76s/pass
+400/2060 19.7 min s=-0.435 mass=1.000 top='No' 2.77s/pass
+600/2060 29.6 min s=-4.041 mass=1.000 top='No' 2.76s/pass
+800/2060 39.5 min s=-3.426 mass=1.000 top='No' 2.76s/pass
+1000/2060 49.3 min s=2.908 mass=1.000 top='Yes' 2.74s/pass
+1200/2060 59.2 min s=-3.486 mass=1.000 top='No' 2.75s/pass
+1400/2060 69.1 min s=3.299 mass=1.000 top='Yes' 2.77s/pass
+1600/2060 79.0 min s=-3.243 mass=1.000 top='No' 2.76s/pass
+1800/2060 88.8 min s=-4.919 mass=1.000 top='No' 2.78s/pass
+2000/2060 98.7 min s=-0.028 mass=1.000 top='No' 2.77s/pass
+determinism max |ds| = 0.0
+DONE

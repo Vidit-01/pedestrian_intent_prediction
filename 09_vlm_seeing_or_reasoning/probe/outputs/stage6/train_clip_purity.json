@@ -1,0 +1,35 @@
+{
+ "note": "PIE train clip purity (where the within-clip shuffle is applied); descriptive, A4.4",
+ "cues": {
+  "walking": {
+   "n_clips": 23,
+   "frac_constant": 0.0,
+   "majority_share_track_weighted": 0.6441281138790036,
+   "clip_mean_auc_in_sample": 0.6783518871432556
+  },
+  "signal_S": {
+   "n_clips": 23,
+   "frac_constant": 0.08695652173913043,
+   "majority_share_track_weighted": 0.7259786476868327,
+   "clip_mean_auc_in_sample": 0.7788469601677148
+  },
+  "crosswalk_C": {
+   "n_clips": 23,
+   "frac_constant": 0.08695652173913043,
+   "majority_share_track_weighted": 0.730723606168446,
+   "clip_mean_auc_in_sample": 0.7833671033985531
+  },
+  "looking": {
+   "n_clips": 23,
+   "frac_constant": 0.0,
+   "majority_share_track_weighted": 0.7236061684460261,
+   "clip_mean_auc_in_sample": 0.5777949764300289
+  },
+  "intersection": {
+   "n_clips": 23,
+   "frac_constant": 0.08695652173913043,
+   "majority_share_track_weighted": 0.7236061684460261,
+   "clip_mean_auc_in_sample": 0.7569815412281165
+  }
+ }
+}

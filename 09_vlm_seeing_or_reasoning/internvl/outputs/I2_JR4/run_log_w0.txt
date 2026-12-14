@@ -1,0 +1,35 @@
+I2_JR4: 5616/11184 jobs, 117 peds; conds {'R4': 5616}; views {None: 5616}; GPUs ['GPU-f39a87a2-2d84-0b51-7b6f-85a798430ab7', 'GPU-1c8132aa-2580-1b31-af55-d95bc0593f30']
+torch 2.11.0+cu130 transformers 4.51.3
+loaded; params by device {'cuda:0': 685} template internvl2_5 num_image_token 256
+5616 jobs to score, 0 already done
+0/5616 0.0 min s=-0.943 mass=0.988 top='No' 0.07s/pass
+200/5616 0.2 min s=-2.130 mass=0.993 top='No' 0.06s/pass
+400/5616 0.5 min s=-1.712 mass=0.989 top='No' 0.06s/pass
+600/5616 0.7 min s=-1.712 mass=0.989 top='No' 0.06s/pass
+800/5616 0.9 min s=-1.764 mass=0.992 top='No' 0.06s/pass
+1000/5616 1.1 min s=-0.943 mass=0.988 top='No' 0.06s/pass
+1200/5616 1.4 min s=-1.727 mass=0.991 top='No' 0.07s/pass
+1400/5616 1.6 min s=-1.764 mass=0.992 top='No' 0.07s/pass
+1600/5616 1.8 min s=-1.712 mass=0.989 top='No' 0.07s/pass
+1800/5616 2.1 min s=-1.712 mass=0.989 top='No' 0.07s/pass
+2000/5616 2.3 min s=-0.943 mass=0.988 top='No' 0.06s/pass
+2200/5616 2.5 min s=-1.727 mass=0.991 top='No' 0.07s/pass
+2400/5616 2.7 min s=-0.943 mass=0.988 top='No' 0.06s/pass
+2600/5616 3.0 min s=-2.130 mass=0.993 top='No' 0.06s/pass
+2800/5616 3.2 min s=-1.764 mass=0.992 top='No' 0.06s/pass
+3000/5616 3.4 min s=-2.320 mass=0.994 top='No' 0.06s/pass
+3200/5616 3.7 min s=0.372 mass=0.986 top='Yes' 0.06s/pass
+3400/5616 3.9 min s=-1.712 mass=0.989 top='No' 0.07s/pass
+3600/5616 4.1 min s=-1.764 mass=0.992 top='No' 0.06s/pass
+3800/5616 4.3 min s=-1.764 mass=0.992 top='No' 0.06s/pass
+4000/5616 4.6 min s=-0.943 mass=0.988 top='No' 0.06s/pass
+4200/5616 4.8 min s=-0.943 mass=0.988 top='No' 0.06s/pass
+4400/5616 5.0 min s=-1.712 mass=0.989 top='No' 0.06s/pass
+4600/5616 5.2 min s=-1.727 mass=0.991 top='No' 0.06s/pass
+4800/5616 5.5 min s=-2.320 mass=0.994 top='No' 0.06s/pass
+5000/5616 5.7 min s=-1.348 mass=0.990 top='No' 0.06s/pass
+5200/5616 5.9 min s=-2.257 mass=0.993 top='No' 0.07s/pass
+5400/5616 6.1 min s=-0.943 mass=0.988 top='No' 0.06s/pass
+5600/5616 6.4 min s=-0.720 mass=0.988 top='No' 0.06s/pass
+determinism max |ds| = 0.0
+DONE

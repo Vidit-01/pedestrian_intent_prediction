@@ -1,0 +1,29 @@
+[{"stream_name":"stdout","time":4.24235639,"data":"694 tracks; clips: /kaggle/input/datasets/trnhuminhtr/pedestrian-intention-estimation-pie/PIE/PIE_clips\n"}
+,{"stream_name":"stdout","time":160.377421124,"data":"set03 video_0001 36 tracks 156s\n"}
+,{"stream_name":"stdout","time":285.398300323,"data":"set03 video_0002 34 tracks 125s\n"}
+,{"stream_name":"stdout","time":467.111819737,"data":"set03 video_0003 27 tracks 182s\n"}
+,{"stream_name":"stdout","time":611.367584451,"data":"set03 video_0004 30 tracks 144s\n"}
+,{"stream_name":"stdout","time":776.257025143,"data":"set03 video_0005 36 tracks 165s\n"}
+,{"stream_name":"stdout","time":938.624009363,"data":"set03 video_0006 41 tracks 162s\n"}
+,{"stream_name":"stdout","time":1099.220438924,"data":"set03 video_0007 42 tracks 161s\n"}
+,{"stream_name":"stdout","time":1259.950396869,"data":"set03 video_0008 37 tracks 161s\n"}
+,{"stream_name":"stdout","time":1409.203939885,"data":"set03 video_0009 58 tracks 149s\n"}
+,{"stream_name":"stdout","time":1577.58405565,"data":"set03 video_0010 59 tracks 168s\n"}
+,{"stream_name":"stdout","time":1739.455798475,"data":"set03 video_0011 27 tracks 162s\n"}
+,{"stream_name":"stdout","time":1911.077915228,"data":"set03 video_0012 75 tracks 172s\n"}
+,{"stream_name":"stdout","time":2101.765784148,"data":"set03 video_0013 10 tracks 191s\n"}
+,{"stream_name":"stdout","time":2236.071362172,"data":"set03 video_0014 11 tracks 134s\n"}
+,{"stream_name":"stdout","time":2394.027672043,"data":"set03 video_0015 68 tracks 158s\n"}
+,{"stream_name":"stdout","time":2546.455048441,"data":"set03 video_0016 50 tracks 152s\n"}
+,{"stream_name":"stdout","time":2666.895883001,"data":"set03 video_0017 21 tracks 120s\n"}
+,{"stream_name":"stdout","time":2830.062361553,"data":"set03 video_0018 19 tracks 163s\n"}
+,{"stream_name":"stdout","time":2933.100167136,"data":"set03 video_0019 13 tracks 103s\n"}
+,{"stream_name":"stdout","time":2933.186911799,"data":"validity: True [] {'person': {'w_median': 107.0, 'h_median': 336.0, 'upscaled': 483}, 'scene': {'w_median': 227.0, 'h_median': 672.0, 'upscaled': 301}}\n"}
+,{"stream_name":"stdout","time":2951.778683886,"data":"DONE crops.tar 685.78304 MB\n"}
+,{"stream_name":"stderr","time":2955.458537524,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":2955.458580186,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":2955.887633266,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":2955.887666834,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":2958.114605286,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":2959.606890774,"data":"[NbConvertApp] Writing 316364 bytes to __results__.html\n"}
+]

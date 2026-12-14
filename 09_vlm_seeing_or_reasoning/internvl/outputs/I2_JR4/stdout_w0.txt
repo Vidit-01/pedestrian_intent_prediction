@@ -1,0 +1,38 @@
+[w0] I2_JR4: 5616/11184 jobs, 117 peds; conds {'R4': 5616}; views {None: 5616}; GPUs ['GPU-f39a87a2-2d84-0b51-7b6f-85a798430ab7', 'GPU-1c8132aa-2580-1b31-af55-d95bc0593f30']
+[w0] torch 2.11.0+cu130 transformers 4.51.3
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797145582.557066     128 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+FlashAttention2 is not installed.
+[w0] loaded; params by device {'cuda:0': 685} template internvl2_5 num_image_token 256
+[w0] 5616 jobs to score, 0 already done
+[w0] 0/5616 0.0 min s=-0.943 mass=0.988 top='No' 0.07s/pass
+[w0] 200/5616 0.2 min s=-2.130 mass=0.993 top='No' 0.06s/pass
+[w0] 400/5616 0.5 min s=-1.712 mass=0.989 top='No' 0.06s/pass
+[w0] 600/5616 0.7 min s=-1.712 mass=0.989 top='No' 0.06s/pass
+[w0] 800/5616 0.9 min s=-1.764 mass=0.992 top='No' 0.06s/pass
+[w0] 1000/5616 1.1 min s=-0.943 mass=0.988 top='No' 0.06s/pass
+[w0] 1200/5616 1.4 min s=-1.727 mass=0.991 top='No' 0.07s/pass
+[w0] 1400/5616 1.6 min s=-1.764 mass=0.992 top='No' 0.07s/pass
+[w0] 1600/5616 1.8 min s=-1.712 mass=0.989 top='No' 0.07s/pass
+[w0] 1800/5616 2.1 min s=-1.712 mass=0.989 top='No' 0.07s/pass
+[w0] 2000/5616 2.3 min s=-0.943 mass=0.988 top='No' 0.06s/pass
+[w0] 2200/5616 2.5 min s=-1.727 mass=0.991 top='No' 0.07s/pass
+[w0] 2400/5616 2.7 min s=-0.943 mass=0.988 top='No' 0.06s/pass
+[w0] 2600/5616 3.0 min s=-2.130 mass=0.993 top='No' 0.06s/pass
+[w0] 2800/5616 3.2 min s=-1.764 mass=0.992 top='No' 0.06s/pass
+[w0] 3000/5616 3.4 min s=-2.320 mass=0.994 top='No' 0.06s/pass
+[w0] 3200/5616 3.7 min s=0.372 mass=0.986 top='Yes' 0.06s/pass
+[w0] 3400/5616 3.9 min s=-1.712 mass=0.989 top='No' 0.07s/pass
+[w0] 3600/5616 4.1 min s=-1.764 mass=0.992 top='No' 0.06s/pass
+[w0] 3800/5616 4.3 min s=-1.764 mass=0.992 top='No' 0.06s/pass
+[w0] 4000/5616 4.6 min s=-0.943 mass=0.988 top='No' 0.06s/pass
+[w0] 4200/5616 4.8 min s=-0.943 mass=0.988 top='No' 0.06s/pass
+[w0] 4400/5616 5.0 min s=-1.712 mass=0.989 top='No' 0.06s/pass
+[w0] 4600/5616 5.2 min s=-1.727 mass=0.991 top='No' 0.06s/pass
+[w0] 4800/5616 5.5 min s=-2.320 mass=0.994 top='No' 0.06s/pass
+[w0] 5000/5616 5.7 min s=-1.348 mass=0.990 top='No' 0.06s/pass
+[w0] 5200/5616 5.9 min s=-2.257 mass=0.993 top='No' 0.07s/pass
+[w0] 5400/5616 6.1 min s=-0.943 mass=0.988 top='No' 0.06s/pass
+[w0] 5600/5616 6.4 min s=-0.720 mass=0.988 top='No' 0.06s/pass
+[w0] determinism max |ds| = 0.0
+[w0] DONE

@@ -1,0 +1,4 @@
+model,success,seeds,plan_sec,params,per_seed
+"LeWM (official weights, 224 px)",88.0,1,1.0542263672000072,18034478,
+"LeWM (trained here, 112 px)",36.00000000000001,3,0.9676770935645645,17997614,"[34.0, 46.0, 28.0]"
+"RF-JEPA (trained here, 112 px)",36.00000000000001,3,1.0329957288835574,8655620,"[18.0, 44.0, 46.0]"

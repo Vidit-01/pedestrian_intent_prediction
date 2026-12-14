@@ -1,0 +1,6 @@
+[data] train usable 38717; pool 1500; contrast pool 3000; Q 872 (pos 444)
+[gate] {"accuracy": 0.930045871559633, "acc_by_order": {"0": 0.9334862385321101, "1": 0.926605504587156}, "acc_by_label": {"0": 0.9626168224299065, "1": 0.8986486486486487}, "frac_pred_A": 0.5172018348623854, "mean_F_AB": 2.3902487098623855, "prompts_per_s": 25.838891384672777, "margin_sent": 24.979363672960343, "margin_AB_letter": 24.94054615825688, "passed": true}
+[acts] 233s
+[grads] 242s
+[edits] estimated full-Q edit time 74.2 min -> using 872 prompts
+[L8] s=10.2635 |h|=34.7 |beta_c|=0.17 |beta_z|=0.01 e(beta_c) {'AB': -0.004434087215553179, 'sent': -0.0009770493324491587} e(beta_z) {'AB': -0.00015593592733456128, 'sent': -8.167384407448505e-06} rho_sent -0.000 rho_letter -0.000 |I|/|bc| 2.762

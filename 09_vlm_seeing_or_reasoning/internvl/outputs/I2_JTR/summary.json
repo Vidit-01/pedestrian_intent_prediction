@@ -1,0 +1,87 @@
+{
+ "run": "I2_JTR",
+ "n_passes": 2230,
+ "expected": 2230,
+ "n_missing": 0,
+ "exit_codes": [
+  0,
+  0
+ ],
+ "stopped_by_time_guard": [
+  false,
+  false
+ ],
+ "determinism_max_abs_ds": 0.0,
+ "kernel_hours": 0.9524524872170554,
+ "workers": [
+  {
+   "worker": 0,
+   "stopped_by_time_guard": false,
+   "peak_alloc_gb": {
+    "cuda:0": 6.86
+   },
+   "params_by_device": {
+    "cuda:0": 685
+   },
+   "samples_sha256": "15227cd704bd0eaa56c586c510e8ca9dc67ed43e3b5d57cbf5e597345da9ef9a",
+   "answer_ids": {
+    "Yes": [
+     9454
+    ],
+    "No": [
+     2753
+    ]
+   },
+   "gpu_uuid": [
+    "GPU-d57607f3-a723-82c2-6e92-9885e88b6cd9",
+    "GPU-e74b00d8-aae0-f702-bfdd-d432c8048160"
+   ],
+   "num_image_token": 256,
+   "template": "internvl2_5"
+  },
+  {
+   "worker": 1,
+   "stopped_by_time_guard": false,
+   "peak_alloc_gb": {
+    "cuda:0": 6.86
+   },
+   "params_by_device": {
+    "cuda:0": 685
+   },
+   "samples_sha256": "15227cd704bd0eaa56c586c510e8ca9dc67ed43e3b5d57cbf5e597345da9ef9a",
+   "answer_ids": {
+    "Yes": [
+     9454
+    ],
+    "No": [
+     2753
+    ]
+   },
+   "gpu_uuid": [
+    "GPU-d57607f3-a723-82c2-6e92-9885e88b6cd9",
+    "GPU-e74b00d8-aae0-f702-bfdd-d432c8048160"
+   ],
+   "num_image_token": 256,
+   "template": "internvl2_5"
+  }
+ ],
+ "secs_mean": 2.572112493985437,
+ "secs_by_kind_view": {
+  "('video', 'full')": 2.5752694266437595,
+  "('video', 'person')": 2.5673770949979535
+ },
+ "n_tok_mean": 4272.4,
+ "n_nan": 0,
+ "n_retry": 0,
+ "mass_median": 0.9998664557933807,
+ "mass_min": 0.726298451423645,
+ "top_tokens": {
+  "No": 1307,
+  "Yes": 923
+ },
+ "sd_s": 3.468996182174343,
+ "yes_rate": 0.4139013452914798,
+ "gpus": {
+  "GPU-d57607f3-a723-82c2-6e92-9885e88b6cd9": 2230
+ }
+}

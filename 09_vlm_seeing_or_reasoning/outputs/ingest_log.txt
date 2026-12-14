@@ -1,0 +1,70 @@
+outputs/pid_vlm_results_full-qwen-w672.zip -> outputs/full-qwen-w672/ (8 files)
+> C:\Program Files\Python313\python.exe C:\Users\Siddhesh\OneDrive\Desktop\Sweden\VLM\PID_vlm_audit\pilot\src\analysis.py --data C:\Users\Siddhesh\OneDrive\Desktop\Sweden\VLM\PID_vlm_audit\pilot\outputs\data\pie_val --scores C:\Users\Siddhesh\OneDrive\Desktop\Sweden\VLM\PID_vlm_audit\pilot\outputs\full-qwen-w672\scores_full.parquet --out C:\Users\Siddhesh\OneDrive\Desktop\Sweden\VLM\PID_vlm_audit\pilot\outputs\full-qwen-w672\analysis --label Qwen2.5-VL-3B, 672 px --smoke_summary C:\Users\Siddhesh\OneDrive\Desktop\Sweden\VLM\PID_vlm_audit\pilot\outputs\smoke\g0_summary_smoke.json --full_summary C:\Users\Siddhesh\OneDrive\Desktop\Sweden\VLM\PID_vlm_audit\pilot\outputs\full-qwen-w672\g0_summary_full.json
+{
+ "n_S1": {
+  "n": 239,
+  "pos": 53,
+  "pos_rate": 0.2218,
+  "clips": 11
+ },
+ "n_S2": {
+  "n": 243,
+  "pos": 55,
+  "pos_rate": 0.2263,
+  "clips": 11
+ },
+ "n_S3": {
+  "n": 137,
+  "pos": 29,
+  "pos_rate": 0.2117,
+  "clips": 11
+ },
+ "auc_point": {
+  "C1": 0.599310204909718,
+  "C2": 0.5259687563400284,
+  "C3": 0.5846013390139988,
+  "C4": 0.5,
+  "C5": 0.6210184621627105,
+  "C6": 0.6018969364982756,
+  "BLR": 0.9079935078109149,
+  "C7": 0.7857833655705996,
+  "C8": 0.7285783365570597,
+  "C1@S3": 0.6505427841634739,
+  "C2@S3": 0.5747126436781609
+ },
+ "contrasts_point": {
+  "A": -0.014708865895719181,
+  "B": -0.019121525664434924,
+  "V": 0.025968756340028376,
+  "G_S1": 0.0733414485696896,
+  "G_S2": 0.057205029013539854,
+  "G_S3": 0.075830140485313,
+  "D": 0.30868330290119694
+ },
+ "gates": {
+  "G1": false,
+  "G1_auc": 0.599310204909718,
+  "G1_ci_lo_cluster": 0.41258684631527626,
+  "signals": {
+   "A": true,
+   "B+": false,
+   "B-": false,
+   "C": false,
+   "D": true
+  },
+  "n_story_signals": 1,
+  "borderline": {
+   "G1_auc": true,
+   "A": false,
+   "B+": false,
+   "B-_V": false,
+   "B-_B": false,
+   "C_G_S1": false,
+   "C_half_S2": false,
+   "C_half_S3": false
+  },
+  "decision_provisional": "NO-GO (G1 failed) - remediations (a) InternVL3-2B / (b) 896 px are allowed before final NO-GO"
+ }
+}
+> C:\Program Files\Python313\python.exe C:\Users\Siddhesh\OneDrive\Desktop\Sweden\VLM\PID_vlm_audit\pilot\src\make_report.py --out C:\Users\Siddhesh\OneDrive\Desktop\Sweden\VLM\PID_vlm_audit\pilot\pilot_report.md --deviations C:\Users\Siddhesh\OneDrive\Desktop\Sweden\VLM\PID_vlm_audit\pilot\deviations.md --render_checks C:\Users\Siddhesh\OneDrive\Desktop\Sweden\VLM\PID_vlm_audit\pilot\outputs\qa_review\render_checks.json --run C:\Users\Siddhesh\OneDrive\Desktop\Sweden\VLM\PID_vlm_audit\pilot\outputs\full-qwen-w672\analysis
+wrote C:\Users\Siddhesh\OneDrive\Desktop\Sweden\VLM\PID_vlm_audit\pilot\pilot_report.md | PENDING: G1 failed; 2 remediation(s) still allowed ((a) InternVL3-2B, (b) 896 px, chosen on the smoke subset)

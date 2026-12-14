@@ -1,0 +1,13 @@
+20:18:35 PIE train 843, PIE test 694 (19 clips), JAAD test 206 (93 clips)
+20:18:35 mismatched passes: test 43 jaad 8
+20:29:38 [walking] PIE test primary 0.862 vs native 0.771 | JAAD 0.890 vs 0.863 | 11.0 min
+20:38:56 [signal] PIE test primary 0.938 vs native 0.841 | JAAD 0.528 vs 0.507 | 9.3 min
+20:48:30 [crosswalk] PIE test primary 0.949 vs native 0.882 | JAAD 0.673 vs 0.790 | 9.6 min
+20:58:29 [looking] PIE test primary 0.731 vs native 0.660 | JAAD 0.774 vs 0.763 | 10.0 min
+21:08:15 [intersection] PIE test primary 0.939 vs native 0.835 | JAAD 0.792 vs 0.786 | 9.8 min
+21:08:16 H1/H2 written
+Traceback (most recent call last):
+  File "C:\Users\Siddhesh\OneDrive\Desktop\Sweden\VLM\PID_vlm_audit\pilot\probe\stage5_eval.py", line 311, in <module>
+    assert ta2 == c2l[f"{pid}|R4|perceived2|sp{int(speed)}|{order}"], pid
+                  ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: '3_1_220|R4|perceived2|sp1|YN'

@@ -1,0 +1,28 @@
+{
+ "run": "TC_qwen",
+ "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+ "revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+ "family": "qwen",
+ "n_passes": 16656,
+ "expected": 16656,
+ "exit_codes": [
+  0,
+  0
+ ],
+ "secs_mean": 0.10936479528115187,
+ "n_tok_mean": 142.89289145052834,
+ "n_nan": 0,
+ "n_retry": 0,
+ "mass_median": 0.995182603597641,
+ "mass_min": 0.9824990630149841,
+ "top_tokens": {
+  "No": 15537,
+  "Yes": 1119
+ },
+ "logits_dtype": {
+  "torch.float32": 16656
+ },
+ "sd_s": 0.6378055444139101,
+ "yes_rate": 0.06718299711815562,
+ "determinism_max_abs_ds": 0.0
+}

@@ -1,0 +1,17 @@
+{
+ "id": "siddheshnadkarni/pid-vlm-7b-t7-r0r",
+ "title": "pid-vlm-7b-t7-r0r",
+ "code_file": "pid-vlm-7b-t7-r0r.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": true,
+ "enable_gpu": true,
+ "enable_internet": true,
+ "dataset_sources": [],
+ "kernel_sources": [
+  "siddheshnadkarni/pid-vlm-pilot-data-test"
+ ],
+ "competition_sources": [],
+ "model_sources": [],
+ "machine_shape": "NvidiaTeslaT4"
+}

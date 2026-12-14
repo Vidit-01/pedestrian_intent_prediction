@@ -1,0 +1,27 @@
+{
+ "worker": 0,
+ "stopped_by_time_guard": false,
+ "peak_alloc_gb": {
+  "cuda:0": 10.59,
+  "cuda:1": 8.39
+ },
+ "params_by_device": {
+  "cuda:0": 469,
+  "cuda:1": 216
+ },
+ "samples_sha256": "15227cd704bd0eaa56c586c510e8ca9dc67ed43e3b5d57cbf5e597345da9ef9a",
+ "answer_ids": {
+  "Yes": [
+   9454
+  ],
+  "No": [
+   2753
+  ]
+ },
+ "gpu_uuid": [
+  "GPU-0f8b9574-b61f-c808-aa08-c9df0a7f98e9",
+  "GPU-eb45ee58-a4db-7d02-cd34-6b11f97e4fa6"
+ ],
+ "num_image_token": 256,
+ "template": "internvl2_5"
+}

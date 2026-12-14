@@ -1,0 +1,99 @@
+[{"stream_name":"stdout","time":4.765828387,"data":"annotations: /kaggle/input/datasets/trnhuminhtr/pedestrian-intention-estimation-pie/PIE/annotations | vehicle: /kaggle/input/datasets/trnhuminhtr/pedestrian-intention-estimation-pie/PIE/annotations_vehicle | clips: /kaggle/input/datasets/trnhuminhtr/pedestrian-intention-estimation-pie/PIE/PIE_clips\n"}
+,{"stream_name":"stdout","time":16.311644601,"data":"52 videos with a clear braking event; picked 10: [('set01', 'video_0004', 582), ('set02', 'video_0001', 2583), ('set03', 'video_0004', 239), ('set03', 'video_0015', 5372), ('set04', 'video_0005', 314), ('set04', 'video_0010', 429), ('set05', 'video_0001', 399), ('set06', 'video_0004', 340), ('set06', 'video_0007', 1259), ('set06', 'video_0009', 166)]\n"}
+,{"stream_name":"stdout","time":33.454687982,"data":"{'set': 'set01', 'video': 'video_0004', 'obd_onset_frame': 582, 'clip_start': 492, 'clip_end': 701, 'video_frames': 9840, 'annotation_frames': 9840, 'seconds': 17.1, 'OBD_speed_lag': 30, 'OBD_speed_peak_r': 0.5977380028556777, 'OBD_speed_r_at_0': 0.4248345264343123, 'OBD_speed_vs_visual_speed_r': 0.7862448232059246, 'GPS_speed_lag': 29, 'GPS_speed_peak_r': 0.3939030833563073, 'GPS_speed_r_at_0': 0.17822291802792334, 'GPS_speed_vs_visual_speed_r': 0.6810577463901459, 'accX_lag': 3, 'accX_peak_r': 0.36704681969128994, 'accX_r_at_0': 0.32624628481288076, 'accY_lag': 29, 'accY_peak_r': 0.6645926638544603, 'accY_r_at_0': 0.4811625070271701, 'accZ_lag': 38, 'accZ_peak_r': 0.6359047884818089, 'accZ_r_at_0': 0.16926996123595883}\n"}
+,{"stream_name":"stdout","time":65.606422849,"data":"{'set': 'set02', 'video': 'video_0001', 'obd_onset_frame': 2583, 'clip_start': 2493, 'clip_end': 2702, 'video_frames': 18000, 'annotation_frames': 18000, 'seconds': 32.1, 'OBD_speed_lag': -3, 'OBD_speed_peak_r': 0.6109909536502063, 'OBD_speed_r_at_0': 0.5887735083347682, 'OBD_speed_vs_visual_speed_r': 0.9629469516701623, 'GPS_speed_lag': 15, 'GPS_speed_peak_r': 0.699909130744051, 'GPS_speed_r_at_0': 0.5088875354252828, 'GPS_speed_vs_visual_speed_r': 0.9741333407121021, 'accX_lag': 0, 'accX_peak_r': 0.5191637753918238, 'accX_r_at_0': 0.5191637753918238, 'accY_lag': 8, 'accY_peak_r': 0.6664098724184601, 'accY_r_at_0': 0.4834927132772095, 'accZ_lag': 11, 'accZ_peak_r': 0.7485535288225654, 'accZ_r_at_0': 0.5920059122318284}\n"}
+,{"stream_name":"stdout","time":80.362887553,"data":"{'set': 'set03', 'video': 'video_0004', 'obd_onset_frame': 239, 'clip_start': 149, 'clip_end': 358, 'video_frames': 16200, 'annotation_frames': 16200, 'seconds': 14.7, 'OBD_speed_lag': 26, 'OBD_speed_peak_r': 0.559273682830582, 'OBD_speed_r_at_0': 0.15905717125765143, 'OBD_speed_vs_visual_speed_r': 0.9082269021201926, 'GPS_speed_lag': -45, 'GPS_speed_peak_r': 0.43599879849619844, 'GPS_speed_r_at_0': 0.3705556618865315, 'GPS_speed_vs_visual_speed_r': 0.9153120450795194, 'accX_lag': -10, 'accX_peak_r': 0.42283751250840845, 'accX_r_at_0': 0.12362518661639313, 'accY_lag': -25, 'accY_peak_r': 0.3626186199294492, 'accY_r_at_0': 0.2271515722377368, 'accZ_lag': 21, 'accZ_peak_r': 0.4941120044138929, 'accZ_r_at_0': 0.27929648253493294}\n"}
+,{"stream_name":"stdout","time":141.155771774,"data":"{'set': 'set03', 'video': 'video_0015', 'obd_onset_frame': 5372, 'clip_start': 5282, 'clip_end': 5491, 'video_frames': 16200, 'annotation_frames': 16200, 'seconds': 60.7, 'OBD_speed_lag': 20, 'OBD_speed_peak_r': 0.2710795014714399, 'OBD_speed_r_at_0': 0.12818424587687738, 'OBD_speed_vs_visual_speed_r': 0.04023191686708643, 'GPS_speed_lag': 22, 'GPS_speed_peak_r': 0.2843374842244821, 'GPS_speed_r_at_0': -0.13641856674612152, 'GPS_speed_vs_visual_speed_r': 0.03343491932133976, 'accX_lag': 4, 'accX_peak_r': 0.332875817866836, 'accX_r_at_0': 0.2521848037232985, 'accY_lag': 9, 'accY_peak_r': 0.454547569816372, 'accY_r_at_0': -0.061069734723444825, 'accZ_lag': -16, 'accZ_peak_r': 0.3500877516954566, 'accZ_r_at_0': 0.2825011367319164}\n"}
+,{"stream_name":"stdout","time":156.582558675,"data":"{'set': 'set04', 'video': 'video_0005', 'obd_onset_frame': 314, 'clip_start': 224, 'clip_end': 433, 'video_frames': 16200, 'annotation_frames': 16200, 'seconds': 15.4, 'OBD_speed_lag': -30, 'OBD_speed_peak_r': 0.5480978258537877, 'OBD_speed_r_at_0': 0.3228422519700263, 'OBD_speed_vs_visual_speed_r': 0.590326413390883, 'GPS_speed_lag': 40, 'GPS_speed_peak_r': 0.3870067296618154, 'GPS_speed_r_at_0': 0.36621351471579544, 'GPS_speed_vs_visual_speed_r': 0.6354600328137631, 'accX_lag': 19, 'accX_peak_r': 0.4905846305936775, 'accX_r_at_0': 0.10941412095731097, 'accY_lag': 45, 'accY_peak_r': 0.3436741642379336, 'accY_r_at_0': 0.23418070314866746, 'accZ_lag': 26, 'accZ_peak_r': 0.4889643678244263, 'accZ_r_at_0': 0.2589257411202201}\n"}
+,{"stream_name":"stdout","time":172.993255877,"data":"{'set': 'set04', 'video': 'video_0010', 'obd_onset_frame': 429, 'clip_start': 339, 'clip_end': 548, 'video_frames': 18000, 'annotation_frames': 18000, 'seconds': 16.4, 'OBD_speed_lag': 10, 'OBD_speed_peak_r': 0.599926836171517, 'OBD_speed_r_at_0': 0.14884761890227383, 'OBD_speed_vs_visual_speed_r': 0.7891912245599192, 'GPS_speed_lag': 24, 'GPS_speed_peak_r': 0.41323099833844634, 'GPS_speed_r_at_0': 0.17288995187809736, 'GPS_speed_vs_visual_speed_r': 0.7200415468922543, 'accX_lag': 1, 'accX_peak_r': 0.15852352666380468, 'accX_r_at_0': 0.1487679839299045, 'accY_lag': 34, 'accY_peak_r': 0.46257553171587856, 'accY_r_at_0': 0.2022611773582804, 'accZ_lag': 23, 'accZ_peak_r': 0.6101043270704946, 'accZ_r_at_0': 0.21317670539007982}\n"}
+,{"stream_name":"stdout","time":188.735178186,"data":"{'set': 'set05', 'video': 'video_0001', 'obd_onset_frame': 399, 'clip_start': 309, 'clip_end': 518, 'video_frames': 18000, 'annotation_frames': 18000, 'seconds': 15.7, 'OBD_speed_lag': -29, 'OBD_speed_peak_r': 0.3702935203150874, 'OBD_speed_r_at_0': 0.27593432680582214, 'OBD_speed_vs_visual_speed_r': 0.7696656474381319, 'GPS_speed_lag': -35, 'GPS_speed_peak_r': 0.5312240664773125, 'GPS_speed_r_at_0': 0.09630602399847449, 'GPS_speed_vs_visual_speed_r': 0.603001834292385, 'accX_lag': 1, 'accX_peak_r': 0.44027802750194917, 'accX_r_at_0': 0.4347598056891691, 'accY_lag': 32, 'accY_peak_r': 0.19329441011297052, 'accY_r_at_0': 0.10169928911135209, 'accZ_lag': -24, 'accZ_peak_r': 0.42036214411348694, 'accZ_r_at_0': 0.07301118766271268}\n"}
+,{"stream_name":"stdout","time":204.282139005,"data":"{'set': 'set06', 'video': 'video_0004', 'obd_onset_frame': 340, 'clip_start': 250, 'clip_end': 459, 'video_frames': 16200, 'annotation_frames': 16200, 'seconds': 15.5, 'OBD_speed_lag': -41, 'OBD_speed_peak_r': 0.6695234898680436, 'OBD_speed_r_at_0': 0.25649467776714024, 'OBD_speed_vs_visual_speed_r': 0.0139132478929702, 'GPS_speed_lag': -37, 'GPS_speed_peak_r': 0.6572831005472655, 'GPS_speed_r_at_0': 0.41532857193322287, 'GPS_speed_vs_visual_speed_r': 0.007784905342131344, 'accX_lag': 9, 'accX_peak_r': 0.5263811390053462, 'accX_r_at_0': 0.12379769074077018, 'accY_lag': -22, 'accY_peak_r': 0.4646017293720468, 'accY_r_at_0': -0.11516747249834657, 'accZ_lag': -37, 'accZ_peak_r': 0.74109611579184, 'accZ_r_at_0': 0.3492114617353434}\n"}
+,{"stream_name":"stdout","time":227.564953096,"data":"{'set': 'set06', 'video': 'video_0007', 'obd_onset_frame': 1259, 'clip_start': 1169, 'clip_end': 1378, 'video_frames': 19800, 'annotation_frames': 19800, 'seconds': 23.2, 'OBD_speed_lag': 11, 'OBD_speed_peak_r': 0.5489702873724178, 'OBD_speed_r_at_0': 0.2477628279165884, 'OBD_speed_vs_visual_speed_r': 0.9095778123010635, 'GPS_speed_lag': -34, 'GPS_speed_peak_r': 0.6555347991751871, 'GPS_speed_r_at_0': 0.5004807013504144, 'GPS_speed_vs_visual_speed_r': 0.9239113571991463, 'accX_lag': -7, 'accX_peak_r': 0.24368675182212843, 'accX_r_at_0': 0.20902396447176122, 'accY_lag': -19, 'accY_peak_r': 0.5154597410465178, 'accY_r_at_0': 0.27788448738972976, 'accZ_lag': -36, 'accZ_peak_r': 0.6249407020724846, 'accZ_r_at_0': 0.4324537264494754}\n"}
+,{"stream_name":"stdout","time":241.970447786,"data":"{'set': 'set06', 'video': 'video_0009', 'obd_onset_frame': 166, 'clip_start': 76, 'clip_end': 285, 'video_frames': 18000, 'annotation_frames': 18000, 'seconds': 14.3, 'OBD_speed_lag': 32, 'OBD_speed_peak_r': 0.3815377993521716, 'OBD_speed_r_at_0': -0.018800951468109416, 'OBD_speed_vs_visual_speed_r': 0.8500372542536572, 'GPS_speed_lag': 18, 'GPS_speed_peak_r': 0.20806009812734663, 'GPS_speed_r_at_0': 0.008565355481266301, 'GPS_speed_vs_visual_speed_r': 0.847508670464467, 'accX_lag': 28, 'accX_peak_r': 0.2791589612116911, 'accX_r_at_0': 0.05066336813560861, 'accY_lag': -3, 'accY_peak_r': 0.599995475831131, 'accY_r_at_0': 0.46623254437022216, 'accZ_lag': 12, 'accZ_peak_r': 0.16635094297257869, 'accZ_r_at_0': 0.1579990027372355}\n"}
+,{"stream_name":"stdout","time":241.985785217,"data":"{\n"}
+,{"stream_name":"stdout","time":241.985814451,"data":" \"lag_convention\": \"positive lag = sensor lags video (frames)\",\n"}
+,{"stream_name":"stdout","time":241.985819428,"data":" \"n_clips\": 10,\n"}
+,{"stream_name":"stdout","time":241.985822896,"data":" \"frame_count_mismatch_clips\": 0,\n"}
+,{"stream_name":"stdout","time":241.985826261,"data":" \"OBD_speed\": {\n"}
+,{"stream_name":"stdout","time":241.985829436,"data":"  \"pooled_peak_lag_frames\": -6,\n"}
+,{"stream_name":"stdout","time":241.985832751,"data":"  \"pooled_peak_r\": 0.2734503783123839,\n"}
+,{"stream_name":"stdout","time":241.985835849,"data":"  \"pooled_r_at_lag0\": 0.2533930203797351,\n"}
+,{"stream_name":"stdout","time":241.985839065,"data":"  \"pooled_lags_within_90pct_of_peak\": [\n"}
+,{"stream_name":"stdout","time":241.985842501,"data":"   -12,\n"}
+,{"stream_name":"stdout","time":241.985845435,"data":"   31\n"}
+,{"stream_name":"stdout","time":241.985848243,"data":"  ],\n"}
+,{"stream_name":"stdout","time":241.985851169,"data":"  \"per_clip_lag_median\": 10.5,\n"}
+,{"stream_name":"stdout","time":241.985854519,"data":"  \"per_clip_lag_iqr\": [\n"}
+,{"stream_name":"stdout","time":241.985859075,"data":"   -22.5,\n"}
+,{"stream_name":"stdout","time":241.985863343,"data":"   24.5\n"}
+,{"stream_name":"stdout","time":241.9858677,"data":"  ],\n"}
+,{"stream_name":"stdout","time":241.985871932,"data":"  \"per_clip_peak_r_median\": 0.5541219851014999\n"}
+,{"stream_name":"stdout","time":241.985876539,"data":" },\n"}
+,{"stream_name":"stdout","time":241.985880531,"data":" \"GPS_speed\": {\n"}
+,{"stream_name":"stdout","time":241.985884873,"data":"  \"pooled_peak_lag_frames\": -36,\n"}
+,{"stream_name":"stdout","time":241.985914563,"data":"  \"pooled_peak_r\": 0.26898686476336936,\n"}
+,{"stream_name":"stdout","time":241.985922098,"data":"  \"pooled_r_at_lag0\": 0.24810316679508868,\n"}
+,{"stream_name":"stdout","time":241.985926803,"data":"  \"pooled_lags_within_90pct_of_peak\": [\n"}
+,{"stream_name":"stdout","time":241.985931398,"data":"   -40,\n"}
+,{"stream_name":"stdout","time":241.985935719,"data":"   5\n"}
+,{"stream_name":"stdout","time":241.985940013,"data":"  ],\n"}
+,{"stream_name":"stdout","time":241.985944903,"data":"  \"per_clip_lag_median\": 16.5,\n"}
+,{"stream_name":"stdout","time":241.98594805,"data":"  \"per_clip_lag_iqr\": [\n"}
+,{"stream_name":"stdout","time":241.985951023,"data":"   -34.75,\n"}
+,{"stream_name":"stdout","time":241.985953889,"data":"   23.5\n"}
+,{"stream_name":"stdout","time":241.985957803,"data":"  ],\n"}
+,{"stream_name":"stdout","time":241.985962238,"data":"  \"per_clip_peak_r_median\": 0.42461489841732236\n"}
+,{"stream_name":"stdout","time":241.985966966,"data":" },\n"}
+,{"stream_name":"stdout","time":241.985971108,"data":" \"accX\": {\n"}
+,{"stream_name":"stdout","time":241.985975453,"data":"  \"pooled_peak_lag_frames\": 3,\n"}
+,{"stream_name":"stdout","time":241.985979795,"data":"  \"pooled_peak_r\": 0.25105972614465877,\n"}
+,{"stream_name":"stdout","time":241.985995156,"data":"  \"pooled_r_at_lag0\": 0.2297646984468921,\n"}
+,{"stream_name":"stdout","time":241.986000222,"data":"  \"pooled_lags_within_90pct_of_peak\": [\n"}
+,{"stream_name":"stdout","time":241.986004756,"data":"   0,\n"}
+,{"stream_name":"stdout","time":241.986009002,"data":"   5\n"}
+,{"stream_name":"stdout","time":241.986013275,"data":"  ],\n"}
+,{"stream_name":"stdout","time":241.98601757,"data":"  \"per_clip_lag_median\": 2.0,\n"}
+,{"stream_name":"stdout","time":241.986022086,"data":"  \"per_clip_lag_iqr\": [\n"}
+,{"stream_name":"stdout","time":241.986026623,"data":"   0.25,\n"}
+,{"stream_name":"stdout","time":241.986030958,"data":"   7.75\n"}
+,{"stream_name":"stdout","time":241.986035352,"data":"  ],\n"}
+,{"stream_name":"stdout","time":241.986039783,"data":"  \"per_clip_peak_r_median\": 0.3949421660998492\n"}
+,{"stream_name":"stdout","time":241.986043595,"data":" },\n"}
+,{"stream_name":"stdout","time":241.986046465,"data":" \"accY\": {\n"}
+,{"stream_name":"stdout","time":241.986049326,"data":"  \"pooled_peak_lag_frames\": 1,\n"}
+,{"stream_name":"stdout","time":241.986052271,"data":"  \"pooled_peak_r\": 0.23043543177275935,\n"}
+,{"stream_name":"stdout","time":241.986055586,"data":"  \"pooled_r_at_lag0\": 0.2297827786698577,\n"}
+,{"stream_name":"stdout","time":241.986059896,"data":"  \"pooled_lags_within_90pct_of_peak\": [\n"}
+,{"stream_name":"stdout","time":241.98606453,"data":"   -3,\n"}
+,{"stream_name":"stdout","time":241.986068596,"data":"   7\n"}
+,{"stream_name":"stdout","time":241.986072555,"data":"  ],\n"}
+,{"stream_name":"stdout","time":241.986076402,"data":"  \"per_clip_lag_median\": 8.5,\n"}
+,{"stream_name":"stdout","time":241.986080885,"data":"  \"per_clip_lag_iqr\": [\n"}
+,{"stream_name":"stdout","time":241.986085166,"data":"   -15.0,\n"}
+,{"stream_name":"stdout","time":241.986089512,"data":"   31.25\n"}
+,{"stream_name":"stdout","time":241.986093921,"data":"  ],\n"}
+,{"stream_name":"stdout","time":241.986098241,"data":"  \"per_clip_peak_r_median\": 0.4635886305439627\n"}
+,{"stream_name":"stdout","time":241.986102753,"data":" },\n"}
+,{"stream_name":"stdout","time":241.98610701,"data":" \"accZ\": {\n"}
+,{"stream_name":"stdout","time":241.986111399,"data":"  \"pooled_peak_lag_frames\": 16,\n"}
+,{"stream_name":"stdout","time":241.986115869,"data":"  \"pooled_peak_r\": 0.31890928820152753,\n"}
+,{"stream_name":"stdout","time":241.986120373,"data":"  \"pooled_r_at_lag0\": 0.2807851317829703,\n"}
+,{"stream_name":"stdout","time":241.986124926,"data":"  \"pooled_lags_within_90pct_of_peak\": [\n"}
+,{"stream_name":"stdout","time":241.986129611,"data":"   2,\n"}
+,{"stream_name":"stdout","time":241.986134048,"data":"   20\n"}
+,{"stream_name":"stdout","time":241.986138331,"data":"  ],\n"}
+,{"stream_name":"stdout","time":241.986142666,"data":"  \"per_clip_lag_median\": 11.5,\n"}
+,{"stream_name":"stdout","time":241.986156902,"data":"  \"per_clip_lag_iqr\": [\n"}
+,{"stream_name":"stdout","time":241.986161195,"data":"   -22.0,\n"}
+,{"stream_name":"stdout","time":241.986165583,"data":"   22.5\n"}
+,{"stream_name":"stdout","time":241.986169763,"data":"  ],\n"}
+,{"stream_name":"stdout","time":241.986179893,"data":"  \"per_clip_peak_r_median\": 0.5521081657421938\n"}
+,{"stream_name":"stdout","time":241.986184613,"data":" }\n"}
+,{"stream_name":"stdout","time":241.986188882,"data":"}\n"}
+,{"stream_name":"stderr","time":245.078482372,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":245.078519,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":245.445278071,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":245.445309579,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":247.205957433,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":248.525621679,"data":"[NbConvertApp] Writing 326987 bytes to __results__.html\n"}
+]

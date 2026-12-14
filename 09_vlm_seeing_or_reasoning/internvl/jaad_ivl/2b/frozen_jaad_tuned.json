@@ -1,0 +1,60 @@
+{
+ "view": {
+  "walking": "person",
+  "looking": "person",
+  "crosswalk": "full",
+  "signal": "full",
+  "intersection": "full"
+ },
+ "t": {
+  "walking": -0.08947181701660156,
+  "looking": -3.790281295776367,
+  "crosswalk": -2.303908348083496,
+  "signal": -0.8259167969226837,
+  "intersection": 0.02519989013671875
+ },
+ "alpha": {
+  "walking": 0.8313897226715561,
+  "looking": 0.9820328534804336,
+  "crosswalk": 0.7207948177822764,
+  "signal": 0.8983000338568435,
+  "intersection": 0.32630812456394226
+ },
+ "beta": {
+  "walking": 0.4745944330767485,
+  "looking": 2.999160242341014,
+  "crosswalk": 1.839707222618829,
+  "signal": 0.5488237992044244,
+  "intersection": 0.3143379674622804
+ },
+ "source": {
+  "walking": "JAAD val",
+  "looking": "JAAD val",
+  "crosswalk": "JAAD val",
+  "signal": "PIE (val positives 1, negatives 26)",
+  "intersection": "JAAD val"
+ },
+ "val_auc": {
+  "walking": {
+   "full": 0.7282608695652174,
+   "person": 0.9456521739130435
+  },
+  "looking": {
+   "full": 0.4567901234567901,
+   "person": 0.7345679012345679
+  },
+  "crosswalk": {
+   "full": 0.8588235294117647,
+   "scene": 0.8
+  },
+  "signal": {
+   "full": 1.0,
+   "scene": 0.8461538461538461
+  },
+  "intersection": {
+   "full": 0.7039473684210527,
+   "scene": 0.6381578947368421
+  }
+ },
+ "note": "JAAD-tuned (secondary, prereg \u00a75): view = highest all-track JAAD-val AUC; t/alpha/beta refit on JAAD val by calib.cmd_fit; cues with < 3 positives or < 3 negatives on val keep the PIE view and parameters (DJ-06)."
+}

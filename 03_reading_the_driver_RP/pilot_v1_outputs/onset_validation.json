@@ -1,0 +1,11 @@
+{
+  "validation": {
+    "status": "pending",
+    "notes": [],
+    "lag_shift_applied_frames": 0,
+    "onset_interval_widened_by_frames": 0
+  },
+  "attribution": {
+    "status": "pending"
+  }
+}

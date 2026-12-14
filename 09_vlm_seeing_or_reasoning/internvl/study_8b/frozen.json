@@ -1,0 +1,40 @@
+{
+ "best_view": {
+  "walking": "person",
+  "looking": "person",
+  "crosswalk": "full",
+  "signal": "full",
+  "intersection": "full"
+ },
+ "tercile_edges_px": [
+  89.90999999999997,
+  132.35333333333335
+ ],
+ "t_balacc": 0.18269351153770308,
+ "U_frac": 0.3,
+ "combiners": {
+  "R2_sp1": {
+   "coef": [
+    0.9187343674405146,
+    0.7985229606824156
+   ],
+   "intercept": 0.7448427740124945
+  },
+  "R4_sp1": {
+   "coef": [
+    0.9382498796334832,
+    0.2111540856650771
+   ],
+   "intercept": 0.24374680806558943
+  },
+  "C1": {
+   "coef": [
+    0.9838644631531732,
+    0.31226288716911427
+   ],
+   "intercept": -0.11866935145842296
+  }
+ },
+ "perceived_control_rule": "2 if p_signal > 0.5 else (1 if p_crosswalk > 0.5 else 0)",
+ "note": "Frozen on val (Stage F). Never refit on test."
+}

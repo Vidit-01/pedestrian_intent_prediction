@@ -1,0 +1,73 @@
+[{"stream_name":"stderr","time":6.751659456,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":6.751698026,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":7.655508135,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.655536018,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.65553967,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.655542369,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.220596895,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.220624382,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.22062886,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.220632395,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":24.363007053,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+,{"stream_name":"stderr","time":24.36303097,"data":"gradio-client 2.7.2 requires huggingface-hub\u003c3.0,\u003e=1.16.0, but you have huggingface-hub 0.36.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":24.363037653,"data":"gradio 6.30.0 requires huggingface-hub\u003c3.0,\u003e=1.16.0, but you have huggingface-hub 0.36.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":24.363045161,"data":"gradio 6.30.0 requires pillow\u003c13.0,\u003e=8.0, but you have pillow 13.0.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":24.363047872,"data":"diffusers 0.42.0 requires huggingface-hub\u003c3.0,\u003e=1.32.0, but you have huggingface-hub 0.36.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":24.566090249,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+,{"stream_name":"stderr","time":24.566121608,"data":"gradio-client 2.7.2 requires huggingface-hub\u003c3.0,\u003e=1.16.0, but you have huggingface-hub 0.36.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":24.566127198,"data":"gradio 6.30.0 requires huggingface-hub\u003c3.0,\u003e=1.16.0, but you have huggingface-hub 0.36.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":24.566131558,"data":"gradio 6.30.0 requires pillow\u003c13.0,\u003e=8.0, but you have pillow 13.0.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":24.566136022,"data":"diffusers 0.42.0 requires huggingface-hub\u003c3.0,\u003e=1.32.0, but you have huggingface-hub 0.36.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":24.566139692,"data":"\n"}
+,{"stream_name":"stderr","time":24.566142877,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+,{"stream_name":"stderr","time":24.566146705,"data":"gradio-client 2.7.2 requires huggingface-hub\u003c3.0,\u003e=1.16.0, but you have huggingface-hub 0.36.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":24.566168548,"data":"gradio 6.30.0 requires huggingface-hub\u003c3.0,\u003e=1.16.0, but you have huggingface-hub 0.36.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":24.566172651,"data":"gradio 6.30.0 requires pillow\u003c13.0,\u003e=8.0, but you have pillow 13.0.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":24.566177796,"data":"diffusers 0.42.0 requires huggingface-hub\u003c3.0,\u003e=1.32.0, but you have huggingface-hub 0.36.2 which is incompatible.\n"}
+,{"stream_name":"stdout","time":31.550371179,"data":"TD3a_qwen: 4620 jobs from /kaggle/input/datasets/rushabh26/pid-vlm-sor-jobs/jobs_D3_test_a.jsonl; kinds {'video': 4620}; views {'full': 2310, 'person': 924, 'scene': 1386}\n"}
+,{"stream_name":"stderr","time":32.390598664,"data":"tar: /kaggle/input/datasets/rushabh26/pid-vlm-sor-jobs/frames.tar: Cannot open: No such file or directory\n"}
+,{"stream_name":"stderr","time":32.39063793,"data":"tar: Error is not recoverable: exiting now\n"}
+,{"stream_name":"stderr","time":32.399187647,"data":"tar: /kaggle/input/datasets/rushabh26/pid-vlm-sor-jobs/frames.tar: Cannot open: No such file or directory\n"}
+,{"stream_name":"stderr","time":32.399232158,"data":"tar: Error is not recoverable: exiting now\n"}
+,{"stream_name":"stderr","time":32.399236609,"data":"\n"}
+,{"stream_name":"stderr","time":32.399240208,"data":"tar: /kaggle/input/datasets/rushabh26/pid-vlm-sor-jobs/frames.tar: Cannot open: No such file or directory\n"}
+,{"stream_name":"stderr","time":32.399244161,"data":"tar: Error is not recoverable: exiting now\n"}
+,{"stream_name":"stderr","time":35.820633202,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":35.821250172,"data":"  File \"\u003cstring\u003e\", line 1, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":35.821263997,"data":"    import sys;import papermill as pm;pm.execute_notebook(\"__notebook__.ipynb\",\"__notebook__.ipynb\",progress_bar=False,log_output=True,stdout_file=sys.stdout,stderr_file=sys.stderr,allow_errors=False,timeout=43200)\n"}
+,{"stream_name":"stderr","time":35.821268967,"data":"                                      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":35.821273697,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 131, in execute_notebook\n"}
+,{"stream_name":"stderr","time":35.821277736,"data":"    raise_for_execution_errors(nb, output_path)\n"}
+,{"stream_name":"stderr","time":35.821281264,"data":"    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":35.821284585,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 251, in raise_for_execution_errors\n"}
+,{"stream_name":"stderr","time":35.821309721,"data":"    raise error\n"}
+,{"stream_name":"stderr","time":35.821314201,"data":"papermill.exceptions.PapermillExecutionError: \n"}
+,{"stream_name":"stderr","time":35.821323051,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":35.821327911,"data":"Exception encountered at \"In [3]\":\n"}
+,{"stream_name":"stderr","time":35.821331775,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":35.821336226,"data":"CalledProcessError                        Traceback (most recent call last)\n"}
+,{"stream_name":"stderr","time":35.821339892,"data":"/tmp/ipykernel_24/3654034529.py in \u003ccell line: 0\u003e()\n"}
+,{"stream_name":"stderr","time":35.821362377,"data":"     44         if not os.path.isdir(os.path.join(FR, \"frames\")):\n"}
+,{"stream_name":"stderr","time":35.821366265,"data":"     45             os.makedirs(FR, exist_ok=True)\n"}
+,{"stream_name":"stderr","time":35.821369815,"data":"---\u003e 46             subprocess.run([\"tar\", \"-xf\", tarp, \"-C\", FR], check=True)\n"}
+,{"stream_name":"stderr","time":35.821373907,"data":"     47         FR = os.path.join(FR, \"frames\")\n"}
+,{"stream_name":"stderr","time":35.821377403,"data":"     48     if any(j.get(\"view\") in (\"person\", \"scene\") for j in JOBS):\n"}
+,{"stream_name":"stderr","time":35.821381405,"data":"\n"}
+,{"stream_name":"stderr","time":35.821384728,"data":"/usr/lib/python3.13/subprocess.py in run(input, capture_output, timeout, check, *popenargs, **kwargs)\n"}
+,{"stream_name":"stderr","time":35.821388423,"data":"    576         retcode = process.poll()\n"}
+,{"stream_name":"stderr","time":35.821391703,"data":"    577         if check and retcode:\n"}
+,{"stream_name":"stderr","time":35.82139525,"data":"--\u003e 578             raise CalledProcessError(retcode, process.args,\n"}
+,{"stream_name":"stderr","time":35.821398667,"data":"    579                                      output=stdout, stderr=stderr)\n"}
+,{"stream_name":"stderr","time":35.821402255,"data":"    580     return CompletedProcess(process.args, retcode, stdout, stderr)\n"}
+,{"stream_name":"stderr","time":35.821405753,"data":"\n"}
+,{"stream_name":"stderr","time":35.821409011,"data":"CalledProcessError: Command '['tar', '-xf', '/kaggle/input/datasets/rushabh26/pid-vlm-sor-jobs/frames.tar', '-C', '/tmp/frames_root']' returned non-zero exit status 2.\n"}
+,{"stream_name":"stderr","time":35.821412959,"data":"\n"}
+,{"stream_name":"stderr","time":38.052161098,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":38.052186021,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":38.199257372,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":38.199284231,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":38.947024246,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":39.020262905,"data":"[NbConvertApp] Writing 53802 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":41.588169035,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":42.280229694,"data":"[NbConvertApp] Writing 505911 bytes to __results__.html\n"}
+]

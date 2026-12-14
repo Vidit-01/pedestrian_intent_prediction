@@ -1,0 +1,10 @@
+{
+ "chat": "<|im_start|>system\nYou are the perception module of a car with a front-facing camera.<|im_end|>\n<|im_start|>user\n<|vision_start|><|video_pad|><|vision_end|>Is there a marked crosswalk or a pedestrian-crossing sign where the person in the red box is?\nOptions: Yes / No. Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+ "n_tok": 2749,
+ "thw": [
+  8,
+  28,
+  48
+ ],
+ "vis_start": 23
+}

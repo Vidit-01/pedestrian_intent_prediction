@@ -1,8 +1,0 @@
-__pycache__/
-runs/
-logs/
-samples/
-JAAD/
-*.pt
-*.npy
-*.pkl

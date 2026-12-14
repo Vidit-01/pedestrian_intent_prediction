@@ -1,0 +1,25 @@
+{
+ "smoke": false,
+ "n_episodes": 3500,
+ "n_eval": 50,
+ "goal_offset": 25,
+ "eval_budget": 50,
+ "horizon": 5,
+ "receding": 5,
+ "cem_samples": 300,
+ "cem_iters": 30,
+ "cem_topk": 30,
+ "seed": 42,
+ "steps": 16000,
+ "lr": 0.0001,
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "published_lewm_success": 96.0,
+ "thresholds": {
+  "non_inferiority_points": 5,
+  "repro_tolerance_points": 5
+ }
+}

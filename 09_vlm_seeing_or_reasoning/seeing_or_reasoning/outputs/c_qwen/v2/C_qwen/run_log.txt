@@ -1,0 +1,95 @@
+C_qwen: 5736 jobs from /kaggle/input/datasets/siddheshnadkarni/pid-vlm-sor-jobs/jobs_C.jsonl; kinds {'text': 5736}; views {None: 5736}
+torch 2.11.0+cu130 GPU 0: Tesla T4 (UUID: GPU-8bbe22ad-47d3-9dd1-d84d-335510056005)
+GPU 1: Tesla T4 (UUID: GPU-25168a4e-fc15-142d-bb51-60bb975d2d39)
+
+transformers 4.51.3
+[gpu1] 2856 jobs, 0 already done
+[gpu0] 2880 jobs, 0 already done
+=== [gpu0] example prompt ===
+<|im_start|>system
+You are the perception module of a car with a front-facing camera.<|im_end|>
+<|im_start|>user
+A pedestrian is visible from the car's front camera. What is known about the pedestrian and the place:
+The pedestrian is walking. The pedestrian does not look towards the car. The pedestrian is at a road intersection. There is no marked crosswalk or pedestrian-crossing sign here. The crossing is not controlled by a traffic light or a stop sign.
+Will this pedestrian start crossing the road in front of the car within the next 2 seconds?
+Options: No / Yes. Answer with one word.<|im_end|>
+<|im_start|>assistant
+
+=== n_tok 127 logits dtype torch.float32
+[gpu0] 0/2880 0.0 min s=-0.647 mass=0.993 top='No' 1.60s/pass
+=== [gpu1] example prompt ===
+<|im_start|>system
+You are the perception module of a car with a front-facing camera.<|im_end|>
+<|im_start|>user
+A pedestrian is visible from the car's front camera. What is known about the pedestrian and the place:
+The pedestrian is standing still. At some point the pedestrian looks towards the car. The pedestrian is at a road intersection. There is no marked crosswalk or pedestrian-crossing sign here. The crossing is not controlled by a traffic light or a stop sign.
+Will this pedestrian start crossing the road in front of the car within the next 2 seconds?
+Options: No / Yes. Answer with one word.<|im_end|>
+<|im_start|>assistant
+
+=== n_tok 129 logits dtype torch.float32
+[gpu1] 0/2856 0.0 min s=-1.177 mass=0.995 top='No' 1.62s/pass
+[gpu0] 200/2880 0.3 min s=-1.033 mass=0.995 top='No' 0.09s/pass
+[gpu1] 200/2856 0.3 min s=-0.735 mass=0.994 top='No' 0.10s/pass
+progress 441/5736 passes (05:55:27)
+[gpu0] 400/2880 0.6 min s=-1.465 mass=0.996 top='No' 0.10s/pass
+[gpu1] 400/2856 0.6 min s=-0.384 mass=0.991 top='No' 0.07s/pass
+[gpu0] 600/2880 0.9 min s=-0.647 mass=0.993 top='No' 0.07s/pass
+[gpu1] 600/2856 0.9 min s=-1.437 mass=0.996 top='No' 0.07s/pass
+[gpu0] 800/2880 1.3 min s=-1.437 mass=0.996 top='No' 0.08s/pass
+[gpu1] 800/2856 1.3 min s=-1.033 mass=0.995 top='No' 0.10s/pass
+progress 1711/5736 passes (05:56:27)
+[gpu0] 1000/2880 1.6 min s=-0.384 mass=0.991 top='No' 0.08s/pass
+[gpu1] 1000/2856 1.6 min s=-0.697 mass=0.994 top='No' 0.11s/pass
+[gpu0] 1200/2880 2.0 min s=-1.437 mass=0.996 top='No' 0.08s/pass
+[gpu1] 1200/2856 2.0 min s=-1.437 mass=0.996 top='No' 0.09s/pass
+[gpu0] 1400/2880 2.3 min s=-0.735 mass=0.994 top='No' 0.11s/pass
+[gpu1] 1400/2856 2.3 min s=-0.300 mass=0.993 top='No' 0.11s/pass
+progress 2825/5736 passes (05:57:27)
+[gpu0] 1600/2880 2.7 min s=-0.697 mass=0.994 top='No' 0.11s/pass
+[gpu1] 1600/2856 2.7 min s=-1.465 mass=0.996 top='No' 0.11s/pass
+[gpu0] 1800/2880 3.0 min s=-1.437 mass=0.996 top='No' 0.08s/pass
+[gpu1] 1800/2856 3.1 min s=-0.829 mass=0.995 top='No' 0.11s/pass
+progress 3947/5736 passes (05:58:27)
+[gpu0] 2000/2880 3.4 min s=-0.647 mass=0.993 top='No' 0.08s/pass
+[gpu1] 2000/2856 3.4 min s=-1.437 mass=0.996 top='No' 0.08s/pass
+[gpu0] 2200/2880 3.8 min s=-0.697 mass=0.994 top='No' 0.11s/pass
+[gpu1] 2200/2856 3.8 min s=-0.485 mass=0.993 top='No' 0.08s/pass
+[gpu0] 2400/2880 4.1 min s=-0.337 mass=0.993 top='No' 0.11s/pass
+[gpu1] 2400/2856 4.1 min s=-1.437 mass=0.996 top='No' 0.08s/pass
+progress 5050/5736 passes (05:59:27)
+[gpu0] 2600/2880 4.5 min s=-0.735 mass=0.994 top='No' 0.11s/pass
+[gpu1] 2600/2856 4.5 min s=-0.735 mass=0.994 top='No' 0.11s/pass
+[gpu0] 2800/2880 4.8 min s=-0.138 mass=0.991 top='No' 0.09s/pass
+[gpu1] 2800/2856 4.9 min s=-0.384 mass=0.991 top='No' 0.08s/pass
+determinism max |ds| = 0.0
+progress 5736/5736 passes (06:00:27)
+worker exit codes [0, 0]
+{
+ "run": "C_qwen",
+ "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+ "revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+ "family": "qwen",
+ "n_passes": 5736,
+ "expected": 5736,
+ "exit_codes": [
+  0,
+  0
+ ],
+ "secs_mean": 0.10253353215327987,
+ "n_tok_mean": 143.36122733612274,
+ "n_nan": 0,
+ "n_retry": 0,
+ "mass_median": 0.9952887296676636,
+ "mass_min": 0.9824990630149841,
+ "top_tokens": {
+  "No": 5388,
+  "Yes": 348
+ },
+ "logits_dtype": {
+  "torch.float32": 5736
+ },
+ "sd_s": 0.6416239579565993,
+ "yes_rate": 0.060669456066945605,
+ "determinism_max_abs_ds": 0.0
+}

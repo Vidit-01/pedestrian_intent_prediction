@@ -1,0 +1,82 @@
+[{"stream_name":"stdout","time":15.356280305,"data":"52 candidate videos; 30 clips: [('set01', 'video_0001', 1807), ('set01', 'video_0002', 1733), ('set01', 'video_0003', 834), ('set02', 'video_0001', 2583), ('set02', 'video_0002', 402), ('set02', 'video_0003', 544), ('set03', 'video_0003', 413), ('set03', 'video_0004', 1710), ('set03', 'video_0005', 441), ('set03', 'video_0011', 306), ('set03', 'video_0012', 3399), ('set03', 'video_0014', 8448), ('set03', 'video_0015', 5372), ('set03', 'video_0016', 2082), ('set03', 'video_0019', 971), ('set04', 'video_0001', 2889), ('set04', 'video_0002', 411), ('set04', 'video_0003', 5715), ('set04', 'video_0008', 1582), ('set04', 'video_0009', 3932), ('set04', 'video_0010', 429), ('set04', 'video_0011', 681), ('set04', 'video_0014', 1594), ('set04', 'video_0015', 5462), ('set04', 'video_0016', 1140), ('set05', 'video_0001', 399), ('set06', 'video_0003', 1258), ('set06', 'video_0004', 340), ('set06', 'video_0008', 306), ('set06', 'video_0009', 2827)]\n"}
+,{"stream_name":"stdout","time":62.254886475,"data":"done ('set01', 'video_0003', 834, 33.6)\n"}
+,{"stream_name":"stdout","time":82.26919223,"data":"done ('set01', 'video_0001', 1807, 29.9)\n"}
+,{"stream_name":"stdout","time":82.454782915,"data":"done ('set01', 'video_0002', 1733, 29.4)\n"}
+,{"stream_name":"stdout","time":103.489653432,"data":"done ('set02', 'video_0002', 402, 33.7)\n"}
+,{"stream_name":"stdout","time":108.591918841,"data":"done ('set02', 'video_0001', 2583, 36.5)\n"}
+,{"stream_name":"stdout","time":123.981318802,"data":"done ('set03', 'video_0003', 413, 35.3)\n"}
+,{"stream_name":"stdout","time":124.003120448,"data":"done ('set02', 'video_0003', 544, 34.7)\n"}
+,{"stream_name":"stdout","time":146.320526183,"data":"done ('set03', 'video_0005', 441, 33.1)\n"}
+,{"stream_name":"stdout","time":159.625501711,"data":"done ('set03', 'video_0011', 306, 33.9)\n"}
+,{"stream_name":"stdout","time":175.331233336,"data":"done ('set03', 'video_0004', 1710, 32.9)\n"}
+,{"stream_name":"stdout","time":246.132192087,"data":"done ('set03', 'video_0012', 3399, 34.1)\n"}
+,{"stream_name":"stdout","time":259.921342105,"data":"done ('set03', 'video_0016', 2082, 33.4)\n"}
+,{"stream_name":"stdout","time":293.851809928,"data":"done ('set03', 'video_0019', 971, 31.6)\n"}
+,{"stream_name":"stdout","time":331.797889713,"data":"done ('set04', 'video_0002', 411, 32.7)\n"}
+,{"stream_name":"stdout","time":335.369903893,"data":"done ('set03', 'video_0015', 5372, 33.3)\n"}
+,{"stream_name":"stdout","time":363.355179905,"data":"done ('set04', 'video_0001', 2889, 30.9)\n"}
+,{"stream_name":"stdout","time":403.627538418,"data":"done ('set03', 'video_0014', 8448, 32.0)\n"}
+,{"stream_name":"stdout","time":405.023347018,"data":"done ('set04', 'video_0008', 1582, 33.4)\n"}
+,{"stream_name":"stdout","time":437.903268114,"data":"done ('set04', 'video_0010', 429, 29.2)\n"}
+,{"stream_name":"stdout","time":451.84496564,"data":"done ('set04', 'video_0011', 681, 35.1)\n"}
+,{"stream_name":"stdout","time":502.432096044,"data":"done ('set04', 'video_0009', 3932, 36.3)\n"}
+,{"stream_name":"stdout","time":509.057588204,"data":"done ('set04', 'video_0014', 1594, 34.5)\n"}
+,{"stream_name":"stdout","time":519.109858545,"data":"done ('set04', 'video_0003', 5715, 33.0)\n"}
+,{"stream_name":"stdout","time":545.487717291,"data":"done ('set05', 'video_0001', 399, 32.7)\n"}
+,{"stream_name":"stdout","time":561.859606006,"data":"done ('set04', 'video_0016', 1140, 36.4)\n"}
+,{"stream_name":"stdout","time":584.026211035,"data":"done ('set06', 'video_0003', 1258, 36.3)\n"}
+,{"stream_name":"stdout","time":584.235334014,"data":"done ('set06', 'video_0004', 340, 35.3)\n"}
+,{"stream_name":"stdout","time":590.593796493,"data":"done ('set06', 'video_0008', 306, 27.7)\n"}
+,{"stream_name":"stdout","time":609.180394121,"data":"done ('set04', 'video_0015', 5462, 17.2)\n"}
+,{"stream_name":"stdout","time":626.535626024,"data":"done ('set06', 'video_0009', 2827, 10.4)\n"}
+,{"stream_name":"stdout","time":627.314566134,"data":"{\n"}
+,{"stream_name":"stdout","time":627.314596122,"data":" \"lag_convention\": \"positive = sensor lags video (frames)\",\n"}
+,{"stream_name":"stdout","time":627.314600739,"data":" \"n_clips\": 30,\n"}
+,{"stream_name":"stdout","time":627.314604621,"data":" \"gps\": {\n"}
+,{"stream_name":"stdout","time":627.314609458,"data":"  \"pooled_peak_lag_frames\": 30,\n"}
+,{"stream_name":"stdout","time":627.314614582,"data":"  \"pooled_peak_r\": 0.39104234916594866,\n"}
+,{"stream_name":"stdout","time":627.314619504,"data":"  \"pooled_r_lag0\": 0.32396512290823964,\n"}
+,{"stream_name":"stdout","time":627.31462456,"data":"  \"peak_lag_boot95\": [\n"}
+,{"stream_name":"stdout","time":627.31462971,"data":"   20.0,\n"}
+,{"stream_name":"stdout","time":627.314634505,"data":"   30.0\n"}
+,{"stream_name":"stdout","time":627.314639348,"data":"  ],\n"}
+,{"stream_name":"stdout","time":627.314644591,"data":"  \"peak_width_boot95_frames\": 10.0,\n"}
+,{"stream_name":"stdout","time":627.314649641,"data":"  \"width_90pct_of_peak_frames_reported_only\": [\n"}
+,{"stream_name":"stdout","time":627.314654264,"data":"   10,\n"}
+,{"stream_name":"stdout","time":627.314658924,"data":"   30\n"}
+,{"stream_name":"stdout","time":627.314663478,"data":"  ],\n"}
+,{"stream_name":"stdout","time":627.314668086,"data":"  \"share_clips_r_lag0_ge_0.8\": 0.2,\n"}
+,{"stream_name":"stdout","time":627.314673156,"data":"  \"per_clip_peak_lag_median\": 17.5\n"}
+,{"stream_name":"stdout","time":627.314676356,"data":" },\n"}
+,{"stream_name":"stdout","time":627.314679476,"data":" \"obd\": {\n"}
+,{"stream_name":"stdout","time":627.314682584,"data":"  \"pooled_peak_lag_frames\": 30,\n"}
+,{"stream_name":"stdout","time":627.314685626,"data":"  \"pooled_peak_r\": 0.43976850674997525,\n"}
+,{"stream_name":"stdout","time":627.31468876,"data":"  \"pooled_r_lag0\": 0.389486111579728,\n"}
+,{"stream_name":"stdout","time":627.314691865,"data":"  \"peak_lag_boot95\": [\n"}
+,{"stream_name":"stdout","time":627.314695111,"data":"   16.0,\n"}
+,{"stream_name":"stdout","time":627.314698631,"data":"   30.0\n"}
+,{"stream_name":"stdout","time":627.314701783,"data":"  ],\n"}
+,{"stream_name":"stdout","time":627.314704988,"data":"  \"peak_width_boot95_frames\": 14.0,\n"}
+,{"stream_name":"stdout","time":627.31470966,"data":"  \"width_90pct_of_peak_frames_reported_only\": [\n"}
+,{"stream_name":"stdout","time":627.314714303,"data":"   3,\n"}
+,{"stream_name":"stdout","time":627.314719071,"data":"   30\n"}
+,{"stream_name":"stdout","time":627.31472364,"data":"  ],\n"}
+,{"stream_name":"stdout","time":627.314728452,"data":"  \"share_clips_r_lag0_ge_0.8\": 0.26666666666666666,\n"}
+,{"stream_name":"stdout","time":627.31473373,"data":"  \"per_clip_peak_lag_median\": 15.5\n"}
+,{"stream_name":"stdout","time":627.314738824,"data":" },\n"}
+,{"stream_name":"stdout","time":627.314743962,"data":" \"A1_pass\": false,\n"}
+,{"stream_name":"stdout","time":627.314748959,"data":" \"A1_pass_components\": {\n"}
+,{"stream_name":"stdout","time":627.314753821,"data":"  \"share_r0_ge_0.8\": 0.2,\n"}
+,{"stream_name":"stdout","time":627.314758871,"data":"  \"share_min\": 0.8,\n"}
+,{"stream_name":"stdout","time":627.31476388,"data":"  \"peak_width_boot95\": 10.0,\n"}
+,{"stream_name":"stdout","time":627.314768827,"data":"  \"width_max\": 7\n"}
+,{"stream_name":"stdout","time":627.314773731,"data":" },\n"}
+,{"stream_name":"stdout","time":627.314790113,"data":" \"rule_0_3_outcome\": \"A1 failed -\u003e A3: GPS provisional, decided by step-3 timing validation\"\n"}
+,{"stream_name":"stdout","time":627.314794171,"data":"}\n"}
+,{"stream_name":"stderr","time":630.360084642,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":630.360121632,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":630.754205912,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":630.754239838,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":632.536338599,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":633.879445468,"data":"[NbConvertApp] Writing 333578 bytes to __results__.html\n"}
+]

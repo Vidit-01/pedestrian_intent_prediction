@@ -1,0 +1,21 @@
+{
+ "id": "siddheshnadkarni/pid-vlm-mt-i2b-b-smoke",
+ "title": "pid-vlm-mt-i2b-b-smoke",
+ "code_file": "pid-vlm-mt-i2b-b-smoke.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": true,
+ "enable_gpu": true,
+ "enable_internet": true,
+ "dataset_sources": [],
+ "kernel_sources": [
+  "siddheshnadkarni/pid-vlm-pilot-data",
+  "siddheshnadkarni/pid-vlm-pilot-data-test",
+  "siddheshnadkarni/pid-vlm-scr-pm-data",
+  "siddheshnadkarni/pid-vlm-sor-crops",
+  "siddheshnadkarni/pid-vlm-sor-crops-test"
+ ],
+ "competition_sources": [],
+ "model_sources": [],
+ "machine_shape": "NvidiaTeslaT4"
+}
